@@ -1,16 +1,18 @@
 # AtlasFinalProject
 
-AtlasFinalProject is a PHP web application for Atlas & Lore. The project currently includes a style-guide foundation, a browser preview page, and shared header/footer PHP includes. Application APIs, database logic, JavaScript features, and production content are still being developed.
+AtlasFinalProject is a PHP web application for Atlas & Lore. The current implementation includes a globe-style homepage preview, a monochrome shared design system, and reusable PHP header/footer templates. Collections, interactive globe features, saved destinations, APIs, database logic, and production content are still in development.
 
 ## Project status
 
 | Area | Current state |
 | --- | --- |
-| Front end | PHP preview page and shared CSS foundation; JavaScript implementation is not present yet |
-| API and data | Placeholder directories only |
+| Front end | PHP homepage preview, shared CSS, and planned collection/page assets |
+| API | Placeholder API directory and saved-item endpoint file |
+| Data | Country and editorial JSON datasets are present |
 | Database | Placeholder directory only |
 | PHP includes | Shared header and footer are available |
-| Documentation and tests | Placeholder files/directories only; no test suite or test command is configured |
+| JavaScript | Placeholder implementation files |
+| Documentation and tests | Documentation and test directories are placeholders; no test suite or test command is configured |
 | Dependencies/build | No package manifest or build step; PHP is required to run the page |
 
 This README describes the repository as it exists now. When the application is implemented, update the setup and run instructions here to match its actual dependencies and entry points.
@@ -29,18 +31,32 @@ AtlasFinalProject/
 │   └── footer.php
 ├── public/
 │   ├── index.php
+│   ├── collection.php
 │   ├── api/
-│   │   └── .gitkeep
+│   │   ├── .gitkeep
+│   │   └── saved.php
 │   ├── assets/
 │   │   └── images/
 │   │       └── .gitkeep
 │   ├── css/
 │   │   ├── .gitkeep
-│   │   └── shared.css
+│   │   ├── shared.css
+│   │   ├── collection.css
+│   │   └── lumi.css
 │   ├── data/
-│   │   └── .gitkeep
+│   │   ├── .gitkeep
+│   │   ├── countries.json
+│   │   └── editorial/
+│   │       ├── index.json
+│   │       ├── GHA.json
+│   │       ├── GRC.json
+│   │       └── JPN.json
 │   └── js/
-│       └── .gitkeep
+│       ├── .gitkeep
+│       ├── api.js
+│       ├── collection.js
+│       ├── lumi.js
+│       └── storage.js
 └── tests/
     └── .gitkeep
 ```
@@ -53,14 +69,16 @@ AtlasFinalProject/
 | --- | --- |
 | `public/` | Browser-accessible application files. |
 | `public/index.php` | Atlas & Lore homepage preview with a globe-style hero section. |
+| `public/collection.php` | Planned collection page; not yet implemented. |
 | `public/css/shared.css` | Shared design tokens, base styles, layout helpers, reusable components, and accessibility helpers. |
-| `public/css/` | Stylesheets. The directory currently contains only the shared stylesheet and a placeholder. |
-| `public/js/` | Intended location for browser-side JavaScript; currently a placeholder. |
-| `public/api/` | Intended location for API-related files; currently a placeholder. |
+| `public/css/` | Shared, collection, and Lumi stylesheets. |
+| `public/js/` | Planned browser JavaScript modules for API access, collection behavior, Lumi, and local storage. |
+| `public/api/` | Intended location for API-related files; `saved.php` is currently a placeholder. |
 | `public/assets/images/` | Intended location for image assets; currently a placeholder. |
-| `public/data/` | Intended location for public/static data; currently a placeholder. |
+| `public/data/countries.json` | Country data used by the planned globe and destination features. |
+| `public/data/editorial/` | Editorial JSON entries for Ghana, Greece, and Japan. |
 | `database/` | Empty in the current local workspace and not included in the tracked Git tree. No schema or migrations are present. |
-| `includes/header.php` | Shared document head, font imports, stylesheet link, skip link, and page header. |
+| `includes/header.php` | Shared document head, metadata, font imports, stylesheet links, escape helper, skip link, brand, and main navigation. |
 | `includes/footer.php` | Shared closing HTML/footer markup. |
 | `docs/` | Reserved for project documentation; currently contains only `.gitkeep`. |
 | `tests/` | Reserved for tests; currently contains only `.gitkeep`, with no test runner configured. |
@@ -75,6 +93,7 @@ AtlasFinalProject/
 - Typography and spacing tokens, plus shared radius, shadow, motion, and layout values.
 - Base page, heading, paragraph, link, and image styles.
 - Layout helpers (`.container`, `.section`, `.stack`) and reusable button, card, chip, and field styles.
+- Shared site-header, brand, navigation, and mobile-navigation styles.
 - Keyboard focus, visually hidden text, skip-link, and reduced-motion helpers.
 
 The stylesheet uses Instrument Serif for display headings, Inter for body text, and IBM Plex Mono for small labels and eyebrows. Google Fonts provides these typefaces, with local serif and system font fallbacks.

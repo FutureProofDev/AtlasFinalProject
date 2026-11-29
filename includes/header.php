@@ -76,3 +76,5 @@ $navitems = [
     </nav>
   </div>
 </header>
+
+<main id = "main">

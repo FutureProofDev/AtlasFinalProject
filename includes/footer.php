@@ -1,3 +1,20 @@
-<footer><small>History, mythology and destinations.</small></footer>
+<?php
+
+$extraJs = $extraJs ?? [];
+?>
+</main>
+
+<footer class = "site-footer">
+    <div class="site-footer__inner">
+        <p class = "site-footer__brand">Atlas <em>&amp;</em> Lore</p>
+        <p class = "site-footer__note">History, mythology and destinations. Country and boundary data from open datasets</p>
+        <p class = "site-footer__meta">&copy; <?= date('Y') ?> Atlas &amp; Lore</p>
+    </div>
+</footer>
+
+
+<?php foreach ($extraJs as $src): ?>
+    <script src = "<?=  e($src) ?>" defer></script>
+<?php endforeach; ?>
 </body>
 </html>
