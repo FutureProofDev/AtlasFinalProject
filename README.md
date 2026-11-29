@@ -1,154 +1,106 @@
-# AtlasFinalProject
+# Atlas & Lore
 
-AtlasFinalProject is a PHP web application for Atlas & Lore. The current implementation includes a globe-style homepage preview, a monochrome shared design system, and reusable PHP header/footer templates. Collections, interactive globe features, saved destinations, APIs, database logic, and production content are still in development.
+Atlas & Lore is a PHP web-app prototype about exploring the world's history, mythology, and destinations. The longer-term concept is an interactive globe and a collection of saved countries and historic or cultural sites. The repository currently provides a static homepage preview and early shared styles and PHP helpers; it is not yet a complete or production-ready application.
 
-## Project status
+## What works today
 
-| Area | Current state |
-| --- | --- |
-| Front end | PHP homepage preview, shared CSS, and planned collection/page assets |
-| API | Placeholder API directory and saved-item endpoint file |
-| Data | Country and editorial JSON datasets are present |
-| Database | Placeholder directory only |
-| PHP includes | Shared header and footer are available |
-| JavaScript | Placeholder implementation files |
-| Documentation and tests | Documentation and test directories are placeholders; no test suite or test command is configured |
-| Dependencies/build | No package manifest or build step; PHP is required to run the page |
+- The homepage at `/` renders the Atlas & Lore brand, shared header and footer, and a globe-style visual preview.
+- Shared page templates and a common stylesheet are present.
+- MySQL schema scripts describe user, authentication-attempt, and saved-item tables.
 
-This README describes the repository as it exists now. When the application is implemented, update the setup and run instructions here to match its actual dependencies and entry points.
+## In progress / not implemented
 
-## Repository structure
+- The homepage call to action is a placeholder; there is no interactive globe or destination browsing yet.
+- `public/collection.php` and `public/api/saved.php` are empty placeholders.
+- The JavaScript modules, collection and Lumi stylesheets, and JSON data files are empty placeholders. No country or editorial content is currently populated.
+- The PHP API and database helpers are not connected to a working application flow. Database configuration and a complete API bootstrap are not provided.
+- No automated tests, test runner, dependency manager, or front-end build process is configured.
 
-```text
-AtlasFinalProject/
-├── README.md
-├── .gitignore
-├── database/                    # Empty locally; not present in the tracked tree
-├── docs/
-│   └── .gitkeep
-├── includes/
-│   ├── header.php
-│   └── footer.php
-├── public/
-│   ├── index.php
-│   ├── collection.php
-│   ├── api/
-│   │   ├── .gitkeep
-│   │   └── saved.php
-│   ├── assets/
-│   │   └── images/
-│   │       └── .gitkeep
-│   ├── css/
-│   │   ├── .gitkeep
-│   │   ├── shared.css
-│   │   ├── collection.css
-│   │   └── lumi.css
-│   ├── data/
-│   │   ├── .gitkeep
-│   │   ├── countries.json
-│   │   └── editorial/
-│   │       ├── index.json
-│   │       ├── GHA.json
-│   │       ├── GRC.json
-│   │       └── JPN.json
-│   └── js/
-│       ├── .gitkeep
-│       ├── api.js
-│       ├── collection.js
-│       ├── lumi.js
-│       └── storage.js
-└── tests/
-    └── .gitkeep
-```
+## Technology
 
-`.gitkeep` files keep otherwise-empty directories in Git; they are placeholders, not application code.
+- **PHP 8.1+** for server-rendered pages and PHP helpers. The `never` return type used by the API helper requires PHP 8.1 or later.
+- **HTML and CSS** for the page structure and visual design. `public/css/shared.css` defines monochrome design tokens, typography and spacing scales, layout helpers, buttons, cards, fields, header/footer styles, and focus/skip-link/reduced-motion helpers.
+- **JavaScript** modules are planned under `public/js/`, but are currently empty.
+- **MySQL and PDO** are intended for persistence. The current homepage does not use a database.
+- The shared header loads Instrument Serif, Inter, and IBM Plex Mono from Google Fonts, with local/system fallbacks in the stylesheet.
 
-### Directory and file guide
+There is no Composer or npm install step for the current homepage.
 
-| Path | Purpose and current contents |
-| --- | --- |
-| `public/` | Browser-accessible application files. |
-| `public/index.php` | Atlas & Lore homepage preview with a globe-style hero section. |
-| `public/collection.php` | Planned collection page; not yet implemented. |
-| `public/css/shared.css` | Shared design tokens, base styles, layout helpers, reusable components, and accessibility helpers. |
-| `public/css/` | Shared, collection, and Lumi stylesheets. |
-| `public/js/` | Planned browser JavaScript modules for API access, collection behavior, Lumi, and local storage. |
-| `public/api/` | Intended location for API-related files; `saved.php` is currently a placeholder. |
-| `public/assets/images/` | Intended location for image assets; currently a placeholder. |
-| `public/data/countries.json` | Country data used by the planned globe and destination features. |
-| `public/data/editorial/` | Editorial JSON entries for Ghana, Greece, and Japan. |
-| `database/` | Empty in the current local workspace and not included in the tracked Git tree. No schema or migrations are present. |
-| `includes/header.php` | Shared document head, metadata, font imports, stylesheet links, escape helper, skip link, brand, and main navigation. |
-| `includes/footer.php` | Shared closing HTML/footer markup. |
-| `docs/` | Reserved for project documentation; currently contains only `.gitkeep`. |
-| `tests/` | Reserved for tests; currently contains only `.gitkeep`, with no test runner configured. |
-| `.gitignore` | Excludes local credentials (`config.php`, `.env`), OS/editor clutter, Python cache files, and logs. |
-| `README.md` | Project overview, repository map, setup instructions, and contribution information. |
-
-### Shared stylesheet
-
-`public/css/shared.css` currently provides:
-
-- Monochrome CSS custom properties for backgrounds, surfaces, borders, text, accent states, success, and error colors.
-- Typography and spacing tokens, plus shared radius, shadow, motion, and layout values.
-- Base page, heading, paragraph, link, and image styles.
-- Layout helpers (`.container`, `.section`, `.stack`) and reusable button, card, chip, and field styles.
-- Shared site-header, brand, navigation, and mobile-navigation styles.
-- Keyboard focus, visually hidden text, skip-link, and reduced-motion helpers.
-
-The stylesheet uses Instrument Serif for display headings, Inter for body text, and IBM Plex Mono for small labels and eyebrows. Google Fonts provides these typefaces, with local serif and system font fallbacks.
-
-## Set up locally
+## Run locally
 
 ### Requirements
 
 - Git
-- PHP
-- A code editor of your choice
+- PHP 8.1 or later
 
-### Clone the repository
+Clone the repository and start PHP's built-in development server from the repository root:
 
 ```sh
 git clone https://github.com/FutureProofDev/AtlasFinalProject.git
 cd AtlasFinalProject
-```
-
-To work from a specific branch:
-
-```sh
-git switch main
-```
-
-### Open the project
-
-Open the cloned `AtlasFinalProject` folder in your editor. For example, in Visual Studio Code you can run:
-
-```sh
-code .
-```
-
-### Run and test status
-
-Start the local PHP server from the repository root:
-
-```sh
 php -S localhost:8000 -t public
 ```
 
-Then open `http://localhost:8000/` in a browser. No dependency installation or build step is required.
+Open [http://localhost:8000/](http://localhost:8000/) in a browser. The server command is for local development, not production hosting.
 
-There is currently no test suite or test command configured.
+### Routes
 
-Before adding local credentials or machine-specific settings, keep them out of source control. The repository already ignores `.env` and `config.php`; do not commit secrets.
+| URL | Status |
+| --- | --- |
+| `/` | Homepage preview |
+| `/collection.php` | Not implemented |
+| `/api/saved.php` | Not implemented |
 
-## Contributing
+## Project layout
 
-1. Create a branch for your change.
-2. Keep changes focused and add or update tests when the project has a test suite for the affected behavior.
-3. Check `git status` and review the diff before committing.
-4. Open a pull request with a concise summary and any relevant validation details.
+```text
+AtlasFinalProject/
+├── database/
+│   ├── users.sql                 # Creates the atlas database, users, and auth_attempts tables
+│   └── saved_items.sql           # Saved items table; references users.id
+├── docs/                          # Reserved for documentation
+├── includes/
+│   ├── api.php                   # JSON response, request-method, and JSON-body helpers
+│   ├── content.php               # Country/site lookup helpers
+│   ├── database.php              # PDO connection helper
+│   ├── footer.php                # Shared page footer and closing markup
+│   └── header.php                # Shared document head, navigation, and opening markup
+├── public/                        # Web server document root
+│   ├── api/saved.php             # Empty saved-items endpoint placeholder
+│   ├── assets/images/            # Reserved for image assets
+│   ├── collection.php            # Empty collection page placeholder
+│   ├── css/
+│   │   ├── shared.css            # Shared design system and global styles
+│   │   ├── collection.css        # Empty placeholder
+│   │   └── lumi.css              # Empty placeholder
+│   ├── data/
+│   │   ├── countries.json        # Empty placeholder
+│   │   ├── COUNTRIES-LICENSE.txt # Empty placeholder
+│   │   └── editorial/            # Empty index and country-entry placeholders
+│   ├── index.php                 # Homepage preview
+│   └── js/                       # Empty api, collection, Lumi, and storage modules
+├── tests/                         # Reserved for tests
+└── README.md
+```
 
-When adding an application feature, update this README with any new prerequisites, setup steps, run commands, or tests.
+`.gitkeep` files preserve otherwise-empty directories in Git; they are not application code.
+
+## Database notes
+
+The scripts in `database/` are MySQL DDL, not an automated migration or setup process:
+
+- `users.sql` creates the `atlas` database, a `users` table, and an `auth_attempts` table.
+- `saved_items.sql` creates `saved_items`, with a foreign key to `users.id` and a unique constraint preventing duplicate saved items per user.
+
+The homepage can be run without MySQL. The PHP connection helper looks for a root-level `config.php`, which is intentionally excluded from Git; no sample credentials or working database configuration are supplied. Do not commit credentials or secrets.
+
+## Tests and validation
+
+There is currently no test suite or configured test command. The `tests/` directory is a placeholder. Run PHP's syntax check on a changed PHP file during development, for example:
+
+```sh
+php -l public/index.php
+```
 
 ## Team
 
@@ -158,16 +110,26 @@ When adding an application feature, update this README with any new prerequisite
 - Nii Sowah Kwabla Sowah
 - Kukuwa Amoah
 
-### Contribution by recorded commit count
+### Recorded commit contribution
 
-The percentages below use the author count of commits reachable in the repository's current Git history (8 commits total). They describe commit authorship only; they are not a measure of effort, lines of code, or each person's full project contribution.
+The table below uses non-merge commits reachable from `main` at the time this README was updated. Percentages are each member's recorded non-merge commits divided by the 16-commit total. Merge commits are excluded, and attribution is based on the author names recorded in Git.
 
-| Contributor | Recorded commits | Share |
+| Group member | Recorded non-merge commits | Share |
 | --- | ---: | ---: |
-| Nii Sowah Kwabla Sowah | 5 | 56% |
-| Natalie Rose Andzie-Mensah | 4 | 44% |
-| Vladimir Noel Aduama | 0 | 0% recorded |
-| Desmond Barimah | 0 | 0% recorded |
-| Kukuwa Amoah | 0 | 0% recorded |
+| Vladimir Noel Aduama | 0 | 0.00% |
+| Natalie Rose Andzie-Mensah | 6 | 37.50% |
+| Desmond Barimah | 1 | 6.25% |
+| Nii Sowah Kwabla Sowah | 9 | 56.25% |
+| Kukuwa Amoah | 0 | 0.00% |
+| **Total** | **16** | **100.00%** |
 
-“0% recorded” means no commits under that name appear in the current local history; it does not imply that the person did not contribute through other work or under another Git author identity.
+These percentages describe only commits attributed to those names in the repository history. They are not a measure of time, effort, design or other work, and do not account for contributions recorded under other identities.
+
+## Contributing
+
+1. Create a branch for your change.
+2. Keep changes focused and add tests when relevant as test infrastructure is introduced.
+3. Review `git status` and your diff before committing.
+4. Open a pull request with a concise summary and relevant validation details.
+
+Update this README when setup requirements, routes, application behavior, or test commands change.
