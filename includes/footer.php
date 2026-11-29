@@ -1,6 +1,6 @@
 <?php
 
-$extraJs = $extraJs ?? [];
+$extraJs = array_merge(['/js/nav.js'], $extraJs ?? []);
 ?>
 </main>
 

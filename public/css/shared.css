@@ -407,3 +407,16 @@ a:hover {
 .site-footer__brand em { font-style: italic; color: var(--text-faint); }
 .site-footer__note, .site-footer__meta { font-size: var(--text-sm); color: var(--text-faint); margin: 0; }
 .site-footer__meta {font-family: var(--font-mono); font-size: 0.75rem; }
+
+/* Header after the user scrolls */
+.site-header { transition: background var(--speed) var(--ease), backgdrop-filter var(--speed) var(--ease); }
+.site-header.is-scrolled {
+    background: rgba(0, 0, 0, 0.82);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* Stop the page auto scrolling on mobile */
+body.nav-open { overflow: hidden; }
