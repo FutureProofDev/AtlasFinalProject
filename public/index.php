@@ -1,4 +1,5 @@
 <?php
+$pageDescription = 'Spin the globe and explore the history and mythology of every country.';
 require __DIR__ . '/../includes/header.php';
 ?>
 
@@ -8,7 +9,7 @@ require __DIR__ . '/../includes/header.php';
     position: relative;
     display: grid;
     place-items: center;
-    min-height: calc(100vh - var(--header-h));
+    min-height: 100vh ;
     overflow: hidden;
   }
   .preview-globe {

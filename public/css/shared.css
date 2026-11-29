@@ -324,7 +324,7 @@ a:hover {
     display: inline-flex;
     align-items: center;
     gap: var(--space-3);
-    volor: var(--text);
+    color: var(--text);
     text-decoration: none;
 }
 .brand__name { font-family: var(--font-display); font-size: 1.5rem; line-height: 1; }
@@ -353,3 +353,57 @@ a:hover {
 .site-nav a:not(.btn):hover,
 .site-nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--text); }
 
+
+.nav-toggle { display: non; }
+
+@media (max-width: 720px) {
+
+    .js .nav-toggle {
+        display: grid;
+        place-items: center;
+        width: 2.75rem; height: 2.75rem;
+        background: transparent;
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-pill);
+        cursor: pointer;
+    }
+    .nav-toggle__bars,
+    .nav-toggle__bars::before {
+        display: block;
+        width: 16px; height: 1.5px;
+        background: var(--text);
+        content: "";
+        position: relative;
+    }
+    .nav-toggle__bars::before {top: 6px; position: absolute; }
+
+    .js .site-nav {
+        position: absolute;
+        inset: var(--header-h) 0 auto 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-6);
+        padding: var(--space-6) var(--space-4) var(--space-8);
+        background: var(--black);
+        border-bottom: 1px solid var(--border);
+        display: none;    
+    }
+    .js .site-nav.is-open { display: flex; }
+    .site-nav__list { flex-direction: column; }
+}
+
+/* Inner pages (not the globe) */
+.page-inner main { padding-top: var(--header-h); }
+
+/*footer*/
+.site-footer { border-top: 1px solid var(--border); padding-block: var(--space-8); }
+.site-footer__inner {
+    width: min(100% - 2rem, var(--container));
+    margin-inline: auto;
+    display: grid;
+    gap: var(--space-2);
+}
+.site-footer__brand { font-family: var(--font-display); font-size: 1.25rem; color: var(--text); margin: 0; }
+.site-footer__brand em { font-style: italic; color: var(--text-faint); }
+.site-footer__note, .site-footer__meta { font-size: var(--text-sm); color: var(--text-faint); margin: 0; }
+.site-footer__meta {font-family: var(--font-mono); font-size: 0.75rem; }
