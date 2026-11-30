@@ -57,5 +57,5 @@ require __DIR__ . '/../includes/header.php';
 
 <?php
 // when i create home.js i will uncomment the next line
-// $extraJs = ['/js/home.js'];
+$extraJs = ['/js/home.js'];
 require __DIR__ . '/../includes/footer.php';

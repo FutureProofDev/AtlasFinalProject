@@ -11,7 +11,7 @@ if (!function_exists('e')) {
 $pageTitle = $pageTitle ?? null;
 $pageDescription = $pageDescription ?? 'Explore the world through its history, mythology and destinations on an interactive globe.';
 $bodyClass = $bodyClass ?? '';
-$extraCss = $etraCss ?? [];
+$extraCss = $extraCss ?? [];
 
 
 $fullTitle = $pageTitle ? $pageTitle . ' . Atlas & Lore' : 'Atlas & Lore . History, mythology and destinations';
