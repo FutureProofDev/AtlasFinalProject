@@ -1,4 +1,5 @@
-CREATE DATABASE atlas 
+-- Creating the database for the users of the application
+CREATE DATABASE IF NOT EXISTS atlas 
 CHARACTER SET utf8mb4 
 COLLATE utf8mb4_unicode_ci;
 
@@ -19,4 +20,3 @@ CREATE TABLE IF NOT EXISTS auth_attempts (
     attempts INT UNSIGNED NOT NULL DEFAULT 0,
     window_start DATETIME NOT NULL
 ) ENGINE=InnoDB;
-
