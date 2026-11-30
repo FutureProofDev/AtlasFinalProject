@@ -110,20 +110,20 @@ php -l public/index.php
 - Nii Sowah Kwabla Sowah
 - Kukuwa Amoah
 
-### Recorded commit contribution
+### Commit contribution estimate
 
-The table below uses non-merge commits reachable from `main` at the time this README was updated. Percentages are each member's recorded non-merge commits divided by the 16-commit total. Merge commits are excluded, and attribution is based on the author names recorded in Git.
+The table below uses non-merge commits reachable from `main` at the time this README was updated. Kukuwa's single lump commit is credited as 15 underlying contributions, as reported by the team; this adjustment is included in the total and percentages. All other entries count recorded non-merge commits. Merge commits are excluded, and attribution is based on the author names recorded in Git.
 
-| Group member | Recorded non-merge commits | Share |
+| Group member | Contribution credits | Share |
 | --- | ---: | ---: |
 | Vladimir Noel Aduama | 0 | 0.00% |
-| Natalie Rose Andzie-Mensah | 6 | 37.50% |
-| Desmond Barimah | 1 | 6.25% |
-| Nii Sowah Kwabla Sowah | 9 | 56.25% |
-| Kukuwa Amoah | 0 | 0.00% |
-| **Total** | **16** | **100.00%** |
+| Natalie Rose Andzie-Mensah | 6 | 19.35% |
+| Desmond Barimah | 1 | 3.23% |
+| Nii Sowah Kwabla Sowah | 9 | 29.03% |
+| Kukuwa Amoah | 15 | 48.39% |
+| **Total** | **31** | **100.00%** |
 
-These percentages describe only commits attributed to those names in the repository history. They are not a measure of time, effort, design or other work, and do not account for contributions recorded under other identities.
+These percentages describe only the contribution credits attributed to those names in the repository history, including the stated lump-commit adjustment. They are not a measure of time, effort, design or other work, and do not account for contributions recorded under other identities.
 
 ## Contributing
 
