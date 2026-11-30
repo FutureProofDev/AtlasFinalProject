@@ -39,11 +39,11 @@ $navitems = [
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/css/shared.css">
-<<?php foreach ($extraCss as $href): ?>
+<?php foreach ($extraCss as $href): ?>
   <link rel = "stylesheet" href = "<?= e($href) ?>">
 <?php endforeach; ?>
 </head>
-<body>
+<body class="<?= e($bodyClass) ?>">
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class = "site-header__inner">
