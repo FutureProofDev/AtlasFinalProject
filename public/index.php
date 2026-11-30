@@ -1,41 +1,61 @@
 <?php
 $pageDescription = 'Spin the globe and explore the history and mythology of every country.';
+$extraCss = ['/css/home.css'];
 require __DIR__ . '/../includes/header.php';
 ?>
 
-<style>
-  /* Temporary preview styles */
-  .preview-stage {
-    position: relative;
-    display: grid;
-    place-items: center;
-    min-height: 100vh ;
-    overflow: hidden;
-  }
-  .preview-globe {
-    width: var(--globe-size);
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background:
-      radial-gradient(circle at 32% 28%, #3a3a3a 0%, #111 45%, #000 75%);
-    box-shadow: 0 0 0 1px var(--border-strong), 0 0 120px rgba(255,255,255,0.12);
-  }
-  .preview-copy {
-    position: absolute;
-    inset: auto 0 var(--space-12) 0;
-    text-align: center;
-    pointer-events: none;
-  }
-</style>
+<section class="stage" aria-labelledby="hero-title">
 
-<main class="preview-stage">
-  <div class="preview-globe" aria-hidden="true"></div>
-  <div class="preview-copy container">
-    <p class="eyebrow">Atlas &amp; Lore</p>
-    <h1>Spin the world. Find its stories.</h1>
-    <p><a class="btn btn--primary" href="#" style="pointer-events:auto">Start exploring</a></p>
+  <!-- The plinth: Vlad's globe mounts here -->
+  <div class="stage__globe" id="globe" data-globe
+       role="application"
+       aria-label="Interactive globe. Drag to rotate, scroll to zoom, select a country to open it.">
+    <div class="globe-placeholder" aria-hidden="true"></div>
   </div>
-</main>
+
+  <div class="stage__copy">
+    <p class="eyebrow">History · Mythology · Destinations</p>
+    <h1 id="hero-title">Spin the world.<br><em>Find its stories.</em></h1>
+
+    <form class="search" role="search" data-search autocomplete="off">
+      <label class="visually-hidden" for="country-search">Search for a country</label>
+      <input class="field search__input" id="country-search" type="search"
+             placeholder="Search a country…"
+             role="combobox" aria-expanded="false"
+             aria-controls="search-results" aria-autocomplete="list">
+      <ul class="search__results" id="search-results" role="listbox" hidden></ul>
+    </form>
+  </div>
+
+  <p class="stage__hint" aria-hidden="true">Drag to rotate &nbsp;·&nbsp; Scroll to zoom &nbsp;·&nbsp; Click a country</p>
+</section>
+
+<section class="section stories" aria-labelledby="stories-title">
+  <div class="container">
+    <p class="eyebrow">Begin with a story</p>
+    <h2 id="stories-title">Three places where the past is still loud</h2>
+
+    <div class="stories__grid">
+      <a class="card story" href="/country.php?code=GHA">
+        <span class="story__code">GHA</span>
+        <h3>Ghana</h3>
+        <p>Castles of the old Gold Coast, rainforest canopies, and a crater lake sacred to the Ashanti.</p>
+      </a>
+      <a class="card story" href="/country.php?code=GRC">
+        <span class="story__code">GRC</span>
+        <h3>Greece</h3>
+        <p>The Acropolis, Delphi (once thought the centre of the world) and the birthplace of the Olympics.</p>
+      </a>
+      <a class="card story" href="/country.php?code=JPN">
+        <span class="story__code">JPN</span>
+        <h3>Japan</h3>
+        <p>Takachiho, where legend says the sun goddess hid in a cave and the world went dark.</p>
+      </a>
+    </div>
+  </div>
+</section>
 
 <?php
+// when i create home.js i will uncomment the next line
+// $extraJs = ['/js/home.js'];
 require __DIR__ . '/../includes/footer.php';
