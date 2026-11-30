@@ -6,7 +6,7 @@
     place-items: center;
     overflow: hidden;
 
-    background: radial-gradient(circle at 50% 55%, rgba(255, 255, 255, 0, 0.07), transparent 55%);
+    background: radial-gradient(circle at 50% 55%, rgba(255, 255, 255, 0.07), transparent 55%);
 }
 
 .stage__globe {
@@ -21,13 +21,13 @@
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background: radial-gradient(circle at 32% 28%, #3a3a3a 0%, #111,45%, #000 75%);
+    background: radial-gradient(circle at 32% 28%, #3a3a3a 0%, #111 45%, #000 75%);
     box-shadow: 0 0 0 1px var(--border-strong), 0 0 120px rgba(255,255,255,0.12);
     animation: breathe 6s ease-in-out infinite;
 }
 
 @keyframes breathe {
-    50% { box-shadow: 0 0 0 1px var(--border-strong) 0 0 160px rgba(255,255,255,0.2); }
+    50% { box-shadow: 0 0 0 1px var(--border-strong), 0 0 160px rgba(255,255,255,0.2); }
 }
 
 /* Copy, Searc, Hint */
@@ -78,7 +78,7 @@ border-radius: var(--radius-pill); }
     list-style: none;
     background: var(--surface);
     border: 1px solid var(--border-strong);
-    border-radius: var(--shadow-md);
+    border-radius: var(--radius-md);
     max-height: 10rem;
     overflow-y: auto;
 }
@@ -99,7 +99,7 @@ border-radius: var(--radius-pill); }
 .story__code {
     display: block;
     margin-bottom: var(--space-8);
-    font-family: var(--font-ono);
+    font-family: var(--font-mono);
     font-size: 0.74rem;
     letter-spacing: 0.2em;
     color: var(--text-faint);
