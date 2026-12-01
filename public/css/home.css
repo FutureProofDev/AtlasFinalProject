@@ -84,6 +84,30 @@ border-radius: var(--radius-pill); }
 }
 .search__results[hidden] { display: none; }
 
+.search__results li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-sm);
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.search__results li:hover,
+.search__results li[aria-selected="true"] {
+    background: var(--text);
+    color: var(--on-accent);
+}
+.search__code {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    opacity: 0.6;
+}
+.search__results .search__empty { cursor: default; color: var(--text-faint); }
+.search__results .search__empty:hover { background: none; color: var(--text-faint); }
 
 /* Story Strip */
 .stories__grid {
