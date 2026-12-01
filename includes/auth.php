@@ -13,7 +13,7 @@ function current_user(){
 // Stops with a 401 error unless a user is currently logged in
 function require_user(){
     $user = current_user();
-    if(!user){
+    if(!$user){
         json_response(array('error' => 'Please log in to access your saved places'), 401);
     }
     return $user;
@@ -37,7 +37,7 @@ function authenticate_user($row){
     $_SESSION['user'] = array(
         'id' => (int) $row['id'],
         'name' => $row['name'],
-        'email' => $rpw['email']
+        'email' => $row['email']
     );
     return $_SESSION['user'];
 }
