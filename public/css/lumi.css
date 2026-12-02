@@ -1,0 +1,50 @@
+.lumi{
+    position: sticky; top: 1rem;
+}
+
+.lumi-toggle{
+    width: 100%;
+    background: #07131f;
+    border-color: #07131f;
+}
+
+.fact-card{
+    margin-top: 1rem;
+    padding: 1.4rem;
+    border-radius: 15px;
+    background: #b0c2d3;
+    color: #49394e;
+    overflow-wrap: anywhere;
+}
+
+.fact-card .eyebrow{
+    color: #775b32; 
+}
+
+.fact-card a{
+    color: #775b32; 
+}
+
+.fact-card h2{
+    font-size: 1.6rem;
+}
+
+.close-button{
+    float: right; 
+    padding: 0 .45rem; 
+    border: 0; 
+    background: transparent; 
+    color: #49394e; 
+    font-size: 1.5rem; 
+}
+
+.fact-controls{
+    display: flex; 
+    justify-content: space-between; 
+    gap: 1rem; 
+    margin: 1rem 0; 
+    font-size: .9rem;
+}
+
+@media (max-width: 900px) { .lumi { position: static; grid-row: 1; } }
+
