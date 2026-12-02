@@ -11,9 +11,11 @@ function postJSON(url, data, callback) {
             try {
                 reply = JSON.parse(this.responseText);
             } catch (error) {
-                callback(this.status, reply);
+                reply = {};
             }
-        };
-        request.send(JSON.stringify(data));
-    }
+            callback(this.status, reply);
+        }
+    };
+
+    request.send(JSON.stringify(data));
 }
