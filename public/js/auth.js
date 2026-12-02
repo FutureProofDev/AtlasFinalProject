@@ -1,0 +1,38 @@
+// Runs the login and register forms. Needs http.js loaded first.
+
+var form = document.getElementById('auth-form');
+var message = document.getElementById('form-message');
+var button = document.getElementById('auth-button');
+
+form.onsubmit = function ()
+{
+    message.textContent = '';
+    button.disabled = true;
+
+    // Put every named field of the form into one object
+    var data = {};
+    for(var i = 0; i < form.elements.length; i++){
+        var field = form.elements[i];
+        if (field.name) data[field.name] = field.value;
+    }
+
+    postJSON(form.getAttribute('data-endpoint'), data, function (status, reply){
+        if (status == 200 || status == 201) {
+            window.location.href = returnTarget();
+        }
+        else{
+            message.textContent = reply.error || 'Something went wrong. Please try again.';
+            button.disabled = false;
+        }
+    });
+
+    return false; // stops the browser sending the form the normal way (normal way presents a blank webpage with json code)
+};
+
+// After success, go back to the page they wanted, otherwise home
+function returnTarget()
+{
+    var match = window.location.search.match(/returnTo=([A-Za-z0-9_.]+)/);
+    if (match) return '/' + match[1];
+    return '/';
+}
