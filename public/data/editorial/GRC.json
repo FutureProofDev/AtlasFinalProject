@@ -1,0 +1,58 @@
+{
+  "tagline": "Stories carved in stone.",
+  "intro": "Explore Greece through ancient sanctuaries, architectural heritage and stories associated with its historical landscapes.",
+  "history": {
+    "title": "The Games return to Athens",
+    "text": "Athens hosted the first Olympic Games of the modern era in 1896. The event revived an international sporting tradition inspired by ancient Greece.",
+    "source": "https://www.olympics.com/ioc/history",
+    "label": "International Olympic Committee"
+  },
+  "culture": {
+    "title": "Delphi and the centre of the world",
+    "tradition": "Ancient Greek tradition",
+    "text": "Delphi was associated with the omphalos, or navel of the world, in ancient Greek tradition. The sanctuary of Apollo became an important religious centre. The traditional interpretation should be distinguished from geographical fact.",
+    "source": "https://whc.unesco.org/en/list/393/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "grc-acropolis",
+      "name": "Acropolis of Athens",
+      "category": "History",
+      "text": "Discover monumental architecture on the rocky hill above Athens.",
+      "lat": 37.9715,
+      "lng": 23.7257,
+      "source": "https://whc.unesco.org/en/list/404/"
+    },
+    {
+      "id": "grc-delphi",
+      "name": "Archaeological Site of Delphi",
+      "category": "Culture",
+      "text": "Explore an ancient sanctuary whose landscape is closely connected with Greek religious tradition.",
+      "lat": 38.4824,
+      "lng": 22.501,
+      "source": "https://whc.unesco.org/en/list/393/"
+    },
+    {
+      "id": "grc-olympia",
+      "name": "Archaeological Site of Olympia",
+      "category": "History",
+      "text": "Discover the sanctuary associated with the ancient Olympic Games.",
+      "lat": 37.6386,
+      "lng": 21.63,
+      "source": "https://whc.unesco.org/en/list/517/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The first Olympic Games of the modern era took place in Athens in 1896.",
+      "source": "https://www.olympics.com/ioc/history",
+      "label": "International Olympic Committee"
+    },
+    {
+      "text": "Delphi was traditionally described as the navel of the world. That description tells us about its sacred significance, not its actual position on Earth.",
+      "source": "https://whc.unesco.org/en/list/393/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

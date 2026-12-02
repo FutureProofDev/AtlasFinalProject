@@ -1,0 +1,58 @@
+{
+  "tagline": "Where landscape meets legend.",
+  "intro": "Discover Japan through its landscapes, shrines and cultural stories. The Takachiho area offers one example of the connections between natural places and traditional narratives.",
+  "history": {
+    "title": "Places that preserve a story",
+    "text": "Shrines and temples are important places for exploring Japan's cultural heritage. In Takachiho, sacred sites are closely associated with stories about deities in the Shinto tradition.",
+    "source": "https://www.japan.travel/en/things-to-do/history/temples-and-shrines/",
+    "label": "Japan National Tourism Organization"
+  },
+  "culture": {
+    "title": "When the sun goddess hid",
+    "tradition": "Shinto mythology",
+    "text": "In a Shinto myth, the sun goddess Amaterasu retreats into a cave, plunging the world into darkness. Places around Takachiho are associated with the story. This is a religious and mythological tradition, not a verified historical event.",
+    "source": "https://www.kanko-miyazaki.jp/en/sightseeing/1033",
+    "label": "Miyazaki official tourism"
+  },
+  "sites": [
+    {
+      "id": "jpn-amano",
+      "name": "Amano Iwato Shrine",
+      "category": "Culture",
+      "text": "A shrine associated with Amaterasu and the sacred cave tradition in Takachiho.",
+      "lat": 32.735,
+      "lng": 131.351,
+      "source": "https://www.japan.travel/en/spot/617/"
+    },
+    {
+      "id": "jpn-takachiho",
+      "name": "Takachiho Gorge",
+      "category": "Nature",
+      "text": "A striking gorge that brings natural scenery and a nearby landscape of sacred stories together.",
+      "lat": 32.702,
+      "lng": 131.299,
+      "source": "https://www.japan.travel/en/destinations/kyushu/miyazaki/takachiho/"
+    },
+    {
+      "id": "jpn-yasukawara",
+      "name": "Amano Yasukawara",
+      "category": "Culture",
+      "text": "A sacred riverside cave associated with a gathering of deities in the Amaterasu tradition.",
+      "lat": 32.74,
+      "lng": 131.35,
+      "source": "https://www.kanko-miyazaki.jp/en/sightseeing/1033"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Takachiho's landscapes are connected to stories of Japan's deities. A geographical place can also be a doorway into a mythological world.",
+      "source": "https://www.japan.travel/en/destinations/kyushu/miyazaki/takachiho/",
+      "label": "Japan National Tourism Organization"
+    },
+    {
+      "text": "Small stone piles line the riverside path near Amano Iwato Shrine, adding another layer of human tradition to the landscape.",
+      "source": "https://www.japan.travel/en/spot/617/",
+      "label": "Japan National Tourism Organization"
+    }
+  ]
+}
