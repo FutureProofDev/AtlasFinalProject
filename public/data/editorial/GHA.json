@@ -1,0 +1,58 @@
+{
+  "tagline": "Golden shores. Forest paths. Stories that travel.",
+  "intro": "Explore Ghana through its coastal heritage, forest landscapes and Akan storytelling traditions. These highlights are a starting point, rather than a complete account of the country's diverse cultures.",
+  "history": {
+    "title": "A defining moment of independence",
+    "text": "Ghana became independent from British colonial rule on 6 March 1957, under the leadership of Kwame Nkrumah.",
+    "source": "https://www.loc.gov/item/2008700222/",
+    "label": "Library of Congress"
+  },
+  "culture": {
+    "title": "Ananse and the gift of stories",
+    "tradition": "Akan folklore",
+    "text": "In an Akan storytelling tradition, Ananse, the clever spider, completes difficult tasks to obtain stories from the Sky God. The tale celebrates ingenuity and the importance of storytelling. It is folklore, not a historical account.",
+    "source": "https://www.si.edu/sites/default/files/unit/OEEMA/diir_fy2016.pdf",
+    "label": "Smithsonian Institution"
+  },
+  "sites": [
+    {
+      "id": "gha-cape",
+      "name": "Cape Coast Castle",
+      "category": "History",
+      "text": "A coastal heritage site and place of remembrance connected to the transatlantic slave trade.",
+      "lat": 5.1036,
+      "lng": -1.2413,
+      "source": "https://www.motcca.gov.gh/tourist-sites/"
+    },
+    {
+      "id": "gha-kakum",
+      "name": "Kakum National Park",
+      "category": "Nature",
+      "text": "Explore a tropical forest landscape known for its elevated canopy walkway.",
+      "lat": 5.35,
+      "lng": -1.3833,
+      "source": "https://visitghana.com/kakum-national-park/"
+    },
+    {
+      "id": "gha-bosomtwe",
+      "name": "Lake Bosomtwe",
+      "category": "Nature",
+      "text": "Discover a lake set within an ancient meteorite impact crater in the Ashanti Region.",
+      "lat": 6.505,
+      "lng": -1.409,
+      "source": "https://visitghana.com/lake-bosomtwe/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Lake Bosomtwe sits in a crater formed by an ancient meteorite impact. A piece of space helped shape this Ghanaian landscape.",
+      "source": "https://www.usgs.gov/publications/lake-bosumtwi-impact-crater-ghana",
+      "label": "US Geological Survey"
+    },
+    {
+      "text": "Ananse stories have travelled beyond Ghana. The spider storyteller also appears in Caribbean storytelling traditions.",
+      "source": "https://www.si.edu/es/search/all?edan_q=Anansi",
+      "label": "Smithsonian Libraries"
+    }
+  ]
+}
