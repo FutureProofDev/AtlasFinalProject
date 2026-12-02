@@ -14,14 +14,14 @@
     }
 
     function isOpen() {
-        return nav.classList.contains('is open');
+        return nav.classList.contains('is-open');
     }
 
     toggle.addEventListener('click', () => setOpen(!isOpen()));
 
     //Escape closes the menu and returns focus to the button
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
+        if (event.key === 'Escape' && isOpen()) {
             setOpen(false);
             toggle.focus();
         }
@@ -43,7 +43,7 @@
     });
 
     /* Header Gains a Background on Scroll */
-    function updateScroled() {
+    function updateScrolled() {
         header.classList.toggle('is-scrolled', window.scrollY > 12);
     }
     window.addEventListener('scroll', updateScrolled, {passive: true});
@@ -57,7 +57,7 @@
             logoutBtn.disabled = true;
             try {
                 // Desmond's endpoint. Credentials are sentso the session cookie goes with it.
-                const response = await fetch('/api/lgout.php', {
+                const response = await fetch('/api/logout.php', {
                     method: 'POST',
                     credentials: 'same-origin',
                     headers: { 'X-CSRF-Token': csrfToken() },

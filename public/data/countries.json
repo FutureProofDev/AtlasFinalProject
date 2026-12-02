@@ -1,0 +1,10 @@
+[ 
+    { "name": "Ghana", "code": "GHA" },
+    { "name": "Greece", "code": "GRC" },
+    { "name": "Japan", "code": "JPN" },
+    { "name": "Guinea", "code": "GIN" },
+    { "name": "Egypt", "code": "EGY" },
+    { "name": "Côte d'Ivoire", "code": "CIV" },
+    { "name": "United Kingdom", "code": "GBR" },
+    { "name": "South Korea", "code": "KOR" }
+]

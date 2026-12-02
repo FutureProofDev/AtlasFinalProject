@@ -5,7 +5,7 @@ function database(): PDO {
     $path = dirname(__DIR__) . '/config.php';
     if (!is_file($path)) throw new RuntimeException('Database configuration is missing.');
     $config = require $path;
-    $dsn = sprintf('mysql:host=%s;port=%d;Atlas=%s;charset=utf8mb4',
+    $dsn = sprintf('mysql:host=%s;port=%d;dbname=%s;charset=utf8mb4',
         $config['host'], $config['port'], $config['database']);
     $connection = new PDO($dsn, $config['username'], $config['password'], [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
