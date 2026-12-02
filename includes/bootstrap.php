@@ -1,7 +1,7 @@
 <?php
 // Starting a new session for every page and API request
 
-init_set('session.use_only_cookies', 1);
+ini_set('session.use_only_cookies', 1);
 session_start();
 
 if (!isset($_SESSION['initiated'])){
