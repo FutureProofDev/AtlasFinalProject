@@ -1,0 +1,22 @@
+.collection-item{
+    padding: 1rem;
+    margin: 1rem 0;
+    background: var(--panel);
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.collection-item small{
+    display: block;
+    color: var(--muted);
+}
+
+@media (max-width: 550px) {
+    .collection-item{
+        flex-direction: column;
+        align-items: start;
+    }
+}
