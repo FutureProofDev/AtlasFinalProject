@@ -5,21 +5,31 @@ async function readJSON(path) {
 }
 
 let countriesPromise;
+
 export function getCountries() {
-  // Caches one request so a page can ask for the list more than once.
   if (!countriesPromise) {
     countriesPromise = readJSON('data/countries.json').then(records =>
-      records.filter(record => record.cca3 && record.latlng?.length === 2)
-        .map(record => ({
-          code: record.cca3,
-          name: record.name.common,
-          capital: record.capital?.join(', ') || 'Not listed',
-          region: record.region,
-          lat: record.latlng[0],
-          lng: record.latlng[1]
-        })).sort((a, b) => a.name.localeCompare(b.name))
+      records.map(record => ({
+        code: record.code || record.cca3,
+
+        name: typeof record.name === 'string'
+          ? record.name
+          : record.name.common,
+
+        capital: Array.isArray(record.capital)
+          ? record.capital.join(', ')
+          : record.capital || 'Not listed',
+
+        region: record.region || 'Not listed',
+
+        lat: record.lat ?? record.latlng?.[0] ?? null,
+        lng: record.lng ?? record.latlng?.[1] ?? null
+      }))
+      .filter(country => country.code && country.name)
+      .sort((a, b) => a.name.localeCompare(b.name))
     );
   }
+
   return countriesPromise;
 }
 
