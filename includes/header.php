@@ -18,6 +18,7 @@ $fullTitle = $pageTitle ? $pageTitle . ' . Atlas & Lore' : 'Atlas & Lore . Histo
 
 $currentPage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
 
+require_once __DIR__ . '/bootstrap.php';
 $user = function_exists('current_user') ? current_user() : null;
 
 $navitems = [
@@ -32,6 +33,9 @@ $navitems = [
   <title><?=  e($fullTitle) ?></title>
   <meta name = "description" content = "<?= e($pageDescription) ?>"> 
   <meta name = "theme-color" content = "#000000">
+  <?php if (!empty($_SESSION['csrf'])): ?>
+    <meta name="csrf-token" content=""<?= e($_SESSION['csrf']) ?>">
+    <?php endif; ?>
 
   <script> document.documentElement.classList.add('js');</script>
 
@@ -73,7 +77,17 @@ $navitems = [
         </li>
 <?php endforeach; ?>
       </ul>
-    </nav>
+
+      <div class="site-nav__auth">
+      <div class="site-nav__auth">
+<?php if ($user): ?>
+        <span class="site-nav__user"><?= e($user['name'] ?? 'Account') ?></span>
+        <button class="btn btn--ghost btn--sm" type="button" data-logout>Log out</button>
+<?php else: ?>
+        <a class="site-nav__login" href="/login.php">Log in</a>
+        <a class="btn btn--primary btn--sm" href="/register.php">Sign up</a>
+<?php endif; ?>
+      </div>
   </div>
 </header>
 
