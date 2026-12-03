@@ -1,6 +1,6 @@
 <?php
 $pageDescription = 'Spin the globe and explore the history and mythology of every country.';
-$extraCss = ['/css/home.css'];
+$extraCss = ['/css/home.css', '/css/globe.css'];
 require __DIR__ . '/../includes/header.php';
 ?>
 
@@ -56,6 +56,11 @@ require __DIR__ . '/../includes/header.php';
 </section>
 
 <?php
-// when i create home.js i will uncomment the next line
-$extraJs = ['/js/home.js'];
+
+$extraJs = [
+    '/js/vendor/d3.min.js',
+    '/js/canvas-globe.js',
+    '/js/globe.js',
+    '/js/home.js',
+];
 require __DIR__ . '/../includes/footer.php';
