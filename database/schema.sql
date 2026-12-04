@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS auth_attempts (
     attempts     INT UNSIGNED NOT NULL DEFAULT 0,
     window_start DATETIME     NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
+--
 -- 3. saved_items (Natalie): what each user has saved 
 -- Columns match public/api/saved.php.
 CREATE TABLE IF NOT EXISTS saved_items (
