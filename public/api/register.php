@@ -2,8 +2,10 @@
 // Creates a new account and logs the user in
 
 require_once __DIR__ . '/../../includes/api.php';
+require_once __DIR__ . '/../../includes/rate_limit.php';
 
 require_method(array('POST'));
+check_attempts('register');
 
 // Prevents a use from creating a new account if they are logged in
 if (current_user()){
