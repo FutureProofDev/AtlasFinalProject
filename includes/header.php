@@ -34,7 +34,7 @@ $navitems = [
   <meta name = "description" content = "<?= e($pageDescription) ?>"> 
   <meta name = "theme-color" content = "#000000">
   <?php if (!empty($_SESSION['csrf'])): ?>
-    <meta name="csrf-token" content=""<?= e($_SESSION['csrf']) ?>">
+    <meta name="csrf-token" content="<?= e($_SESSION['csrf']) ?>">
     <?php endif; ?>
 
   <script> document.documentElement.classList.add('js');</script>
