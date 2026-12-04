@@ -1,5 +1,6 @@
 <?php
 
+// Renders shared page metadata, navigation, and the authenticated user's header controls.
 
 if (!function_exists('e')) {
   function e(?string $value): string {

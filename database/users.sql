@@ -1,4 +1,4 @@
--- Creating the database for the users of the application
+-- Source schema for the application database, user accounts, and auth attempts.
 CREATE DATABASE IF NOT EXISTS atlas 
 CHARACTER SET utf8mb4 
 COLLATE utf8mb4_unicode_ci;

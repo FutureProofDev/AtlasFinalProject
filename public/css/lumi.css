@@ -1,3 +1,4 @@
+/* Styles Lumi's sticky prompt and expandable fact card. */
 .lumi{
     position: sticky; top: 1rem;
 }

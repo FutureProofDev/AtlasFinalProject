@@ -1,5 +1,5 @@
 <?php
-// Limits login and register attempts to 10 every 15 minutes
+// Applies a per-session limit of 10 login or registration attempts per 15 minutes.
 
 function check_attempts($action){
     $key = 'attempts_' . $action;

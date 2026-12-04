@@ -1,21 +1,20 @@
 # Atlas & Lore
 
-Atlas & Lore is a PHP web-app prototype for exploring places through history, mythology, and destination stories. The project includes a styled homepage, shared navigation, country-search UI, country and image data, and early authentication and saved-item API scaffolding.
+Atlas & Lore is a PHP web-app prototype for exploring places through history, mythology, and destination stories. It includes an interactive globe, searchable country data, editorial content for selected countries, account pages and authentication APIs, and saved-item persistence scaffolding.
 
 ## Current status
 
-- The homepage is available at `/`. The globe is still a visual placeholder; it is not interactive.
-- The homepage includes country-search UI and story cards, but the search JavaScript is unfinished. Country detail pages are not implemented yet, so the story links do not lead to working pages.
-- `public/collection.php` and `public/api/saved.php` are empty placeholders.
-- Login, registration, logout, and session API scripts are present but are unfinished and should not be treated as a working authentication flow.
-- `public/data/countries.json` contains a small country list. Editorial JSON files are empty, and image-credit fields still need real attribution before release.
+- The homepage is available at `/`. Its globe supports rotation, zoom, country selection, and keyboard interaction; the country search supports matching and keyboard navigation.
+- The homepage story links and globe selections point to country detail pages, but those pages are not implemented yet.
+- Login, registration, logout, session, and saved-item API endpoints are implemented. They require the MySQL setup described in [SETUP.md](SETUP.md).
+- The collection page is unfinished; its page markup and presentation still need work. Editorial JSON files provide content for selected countries, and image attributions should be checked before release.
 - There is no configured test suite, dependency manager, or front-end build process.
 
 ## Technology
 
 - PHP 8.1 or later for the server-rendered pages and API helpers.
 - HTML, CSS, and browser JavaScript; no Node.js install or build step is currently needed.
-- MySQL with PDO is planned for account and saved-item persistence. The homepage itself does not require a database.
+- MySQL with PDO is used for accounts and saved-item persistence. The homepage and country search can be explored without configuring the database.
 
 ## Run locally
 
@@ -31,51 +30,57 @@ Open [http://localhost:8000/](http://localhost:8000/). This server is for local 
 
 ### Optional database setup
 
-The database scripts are MySQL DDL, not an automated migration process. Run `database/users.sql` first, followed by `database/saved_items.sql`. The PHP database helper expects a root-level `config.php` that returns an array with `host`, `port`, `database`, `username`, and `password` keys. This file is ignored by Git; do not commit database credentials. Database-backed endpoints are incomplete and are not ready for application use.
+Follow [SETUP.md](SETUP.md) to create the MySQL database, configure a restricted database user, and make a private `config.php`. Import `database/schema.sql` for the combined schema; `database/users.sql` and `database/saved_items.sql` are the individual table source files. `config.php` is ignored by Git and must not be committed.
 
 ## Routes
 
 | URL | Status |
 | --- | --- |
-| `/` | Homepage prototype |
-| `/collection.php` | Empty placeholder |
-| `/country.php?code=GHA` | Not implemented; linked from homepage |
-| `/api/login.php` | Unfinished authentication endpoint |
-| `/api/register.php` | Unfinished authentication endpoint |
-| `/api/logout.php` | Unfinished authentication endpoint |
-| `/api/session.php` | Unfinished session endpoint |
-| `/api/saved.php` | Empty placeholder |
+| `/` | Interactive globe, country search, and story cards |
+| `/login.php` | Login form |
+| `/register.php` | Account registration form |
+| `/collection.php` | Incomplete saved-items page |
+| `/country.php?code=GHA` | Not implemented; linked from the globe and homepage |
+| `/api/login.php` | Login endpoint (POST) |
+| `/api/register.php` | Registration endpoint (POST) |
+| `/api/logout.php` | Logout endpoint (POST; requires CSRF token) |
+| `/api/session.php` | Current session endpoint (GET) |
+| `/api/saved.php` | Saved-items endpoint (GET, POST, DELETE; requires login) |
 
 ## Project layout
 
 ```text
 AtlasFinalProject/
 ├── database/
-│   ├── users.sql                  # Database, users, and auth_attempts tables
+│   ├── schema.sql                 # Combined database and table schema
+│   ├── users.sql                  # User and authentication-attempt tables
 │   └── saved_items.sql            # Saved-items table
-├── docs/                           # Reserved for documentation
+├── docs/
+│   └── globe-notes.md             # Globe integration notes
 ├── includes/
 │   ├── api.php                    # JSON response and request helpers
 │   ├── auth.php                   # Session authentication helpers
 │   ├── bootstrap.php              # Session and CSRF initialization
-│   ├── content.php                # Country and saved-item lookup helpers
+│   ├── content.php                # Country data and saved-item lookup
 │   ├── database.php               # PDO connection helper
 │   ├── footer.php                 # Shared footer and script loading
-│   └── header.php                 # Shared page head and navigation
+│   ├── header.php                 # Shared page head and navigation
+│   └── rate_limit.php             # Session-based login and registration limits
 ├── public/                         # Web server document root
 │   ├── api/                       # Authentication and saved-item endpoints
 │   ├── assets/images/             # Destination imagery
-│   ├── css/                       # Shared, homepage, country, and placeholder styles
-│   ├── data/                      # Country list, image metadata, editorial data
-│   ├── js/                        # Navigation, homepage, and placeholder modules
-│   ├── collection.php             # Collection-page placeholder
+│   ├── css/                       # Shared and page-specific styles
+│   ├── data/                      # Country, boundary, image, and editorial data
+│   ├── js/                        # Globe, search, authentication, and collection scripts
+│   ├── collection.php             # Incomplete collection page
 │   └── index.php                  # Homepage
-└── tests/                          # Test directory placeholder
+├── config.example.php             # Template for the private database config
+└── tests/                          # Test directory (no automated suite configured)
 ```
 
 ## Tests
 
-No test runner or automated tests are configured yet. PHP files can be syntax-checked individually during development, for example:
+No test runner or automated tests are configured yet. PHP files can be syntax-checked during development, for example:
 
 ```sh
 php -l public/index.php
@@ -91,22 +96,23 @@ php -l public/index.php
 
 ### Commit contribution estimate
 
+The table counts non-merge commits reachable from the current `main` branch, grouping `dbbarimah` with Desmond Barimah and `FutureProofDev` with Vladimir Noel Aduama. Kukuwa's single lump commit is credited as 15 underlying contributions, as previously reported by the team; the other credits count non-merge commits. Merge commits are excluded.
 
 | Group member | Contribution credits | Share |
 | --- | ---: | ---: |
-| Vladimir Noel Aduama | 0 | 0.00% |
-| Natalie Rose Andzie-Mensah | 6 | 13.33% |
-| Desmond Barimah | 6 | 13.33% |
-| Nii Sowah Kwabla Sowah | 18 | 40.00% |
-| Kukuwa Amoah | 15 | 33.33% |
-| **Total** | **45** | **100.00%** |
+| Vladimir Noel Aduama | 1 | 1.43% |
+| Natalie Rose Andzie-Mensah | 18 | 25.71% |
+| Desmond Barimah | 11 | 15.71% |
+| Nii Sowah Kwabla Sowah | 25 | 35.71% |
+| Kukuwa Amoah | 15 | 21.43% |
+| **Total** | **70** | **100.00%** |
 
-These percentages describe only the contribution credits attributed to those team members in the repository history, including the stated alias grouping and lump-commit adjustment. They are not a measure of time, effort, design or other work, and do not account for contributions recorded under other identities.
+These percentages describe only contribution credits attributed through the stated Git identities and lump-commit adjustment. They are not a measure of time, effort, design or other work, and do not account for contributions recorded under other identities.
 
 ## Contributing
 
 1. Create a branch for your change.
-2. Keep changes focused and add tests when relevant as test infrastructure is introduced.
+2. Keep changes focused, add tests when relevant, and use concise file- or section-level comments to explain non-obvious responsibilities.
 3. Review `git status` and your diff before committing.
 4. Open a pull request with a concise summary and relevant validation details.
 

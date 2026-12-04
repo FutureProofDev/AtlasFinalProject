@@ -1,3 +1,4 @@
+// Fetches and normalizes country, boundary, image, and editorial data for the UI.
 async function readJSON(path) {
   const response = await fetch(path);
   if (!response.ok) throw new Error(`Unable to load ${path}. Run the project through an HTTP server.`);

@@ -1,4 +1,4 @@
-// This file sends JSON to the server using XMLHTTPRequest
+// Sends JSON requests to the server and passes parsed responses to the caller.
 
 function postJSON(url, data, callback) {
     var request = new XMLHttpRequest();

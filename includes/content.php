@@ -1,4 +1,5 @@
 <?php
+// Loads local country/editorial data and resolves valid keys for saved items.
 function content_json(string $relative): array {
     $path = dirname(__DIR__) . '/public/data/' . $relative;
     return json_decode(file_get_contents($path), true, 512, JSON_THROW_ON_ERROR);

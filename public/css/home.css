@@ -1,3 +1,4 @@
+/* Lays out the homepage globe, country search, story cards, and responsive hero. */
 .stage { 
     position: relative;
     min-height: 100svh; /* mobile friendly full height */

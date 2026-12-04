@@ -1,3 +1,4 @@
+// Keeps the signed-in user's saved-item state in sync with the API.
 import { getSession, request, mutate } from './http.js';
 let items = [];
 let user = null;

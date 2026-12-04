@@ -1,4 +1,5 @@
 <?php
+// Builds the homepage and loads the globe, search, and story-card experience.
 $pageDescription = 'Spin the globe and explore the history and mythology of every country.';
 $extraCss = ['/css/home.css', '/css/globe.css'];
 require __DIR__ . '/../includes/header.php';

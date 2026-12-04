@@ -1,3 +1,4 @@
+-- Source schema for saved countries and sites associated with user accounts.
 CREATE TABLE IF NOT EXISTS saved_items (
     id           BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
     user_id      BIGINT UNSIGNED NOT NULL,

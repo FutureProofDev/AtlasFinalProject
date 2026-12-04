@@ -1,3 +1,4 @@
+// Controls the responsive navigation, scroll styling, and CSRF-protected logout.
 (function () {
     'use strict';
 

@@ -1,4 +1,4 @@
-// Runs the login and register forms. Needs http.js loaded first.
+// Submits login and registration forms through the shared JSON request helper.
 
 var form = document.getElementById('auth-form');
 var message = document.getElementById('form-message');

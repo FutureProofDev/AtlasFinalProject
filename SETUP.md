@@ -115,6 +115,6 @@ after changing `php.ini`**, because PHP only reads that file at startup.
 ## Rules for everyone
 
 - Never commit `config.php`, passwords or `.env` files.
-- Do not put `declare(strict_types=1);` in files that are `require`d (anything in `includes/`).
+- Do not put `declare(strict_types=1);` in files that are `required` (anything in `includes/`).
 - Wrap any dynamic text printed in HTML in `e()` (PHP) or use `textContent` (JavaScript), never `innerHTML`.
 - Each file has one owner (see `WHO_WORKS_ON_WHAT.txt`). Talk to them before editing it.

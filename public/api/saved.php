@@ -1,4 +1,5 @@
 <?php
+// Lists, adds, or removes the signed-in user's saved countries and sites.
 require_once dirname(__DIR__, 2) . '/includes/api.php';
 require_once dirname(__DIR__, 2) . '/includes/content.php';
 require_method(['GET', 'POST', 'DELETE']);

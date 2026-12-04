@@ -1,3 +1,4 @@
+// Loads saved discoveries and renders their links, remove controls, and empty/error states.
 import { loadSaved, removeSaved } from './storage.js';
 import { countryURL } from './api.js';
 import { createLumi } from './lumi.js';

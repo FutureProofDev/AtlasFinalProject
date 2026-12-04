@@ -1,6 +1,5 @@
 <?php
-// Login helpers
-// Uses bootstrap.php (for the session) and api.php (for json_responses)
+// Session authentication helpers for identifying users and enforcing login/CSRF checks.
 
 // Returns credentials of the logged in user
 function current_user(){

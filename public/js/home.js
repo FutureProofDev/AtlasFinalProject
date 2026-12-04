@@ -1,3 +1,4 @@
+// Connects the homepage country search and interactive globe to country navigation.
 (function () {
     'use strict';
 

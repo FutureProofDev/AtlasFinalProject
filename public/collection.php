@@ -1,4 +1,5 @@
 <?php
+// Guards the saved-items page and assembles its collection and Lumi interface.
 require_once dirname(__DIR__, 2) . '/includes/bootstrap.php';
 if (!current_user()){ 
     header('Location: login.php?returnTo=collection.php');

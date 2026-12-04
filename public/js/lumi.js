@@ -1,3 +1,4 @@
+// Provides Lumi's accessible fact card for the collection and country pages.
 const welcomeFacts = [
   { text: 'Choose a country on the globe to open its history, culture and recommended sites.' },
   { text: 'Myths are traditional stories. We label them separately from historical information.' }

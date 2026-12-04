@@ -1,5 +1,5 @@
 <?php
-// Starting a new session for every page and API request
+// Initializes session state and its CSRF token before loading authentication helpers.
 
 ini_set('session.use_only_cookies', 1);
 session_start();

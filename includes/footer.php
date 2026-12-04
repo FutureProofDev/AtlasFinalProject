@@ -1,4 +1,5 @@
 <?php
+// Renders the shared footer and page-specific scripts before closing the document.
 
 $extraJs = array_merge(['/js/nav.js'], $extraJs ?? []);
 ?>
