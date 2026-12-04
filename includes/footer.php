@@ -2,6 +2,7 @@
 // Renders the shared footer and page-specific scripts before closing the document.
 
 $extraJs = array_merge(['/js/nav.js'], $extraJs ?? []);
+$extraModules = $extraModules ?? [];   // for ES-module scripts, like collection.js
 ?>
 </main>
 
@@ -16,6 +17,9 @@ $extraJs = array_merge(['/js/nav.js'], $extraJs ?? []);
 
 <?php foreach ($extraJs as $src): ?>
     <script src = "<?=  e($src) ?>" defer></script>
+<?php endforeach; ?>
+<?php foreach ($extraModules as $src): ?>
+    <script type="module" src="<?= e($src) ?>"></script>
 <?php endforeach; ?>
 </body>
 </html>
