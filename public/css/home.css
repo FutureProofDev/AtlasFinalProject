@@ -165,3 +165,12 @@ border-radius: var(--radius-pill); }
         position: static;
     }
 }
+
+.story__image {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
