@@ -1,0 +1,58 @@
+{
+  "tagline": "Mining towns. Castle horizons. Music from a long flute.",
+  "intro": "Discover Slovakia through Banská Štiavnica's mining heritage, Spiš Castle and the traditional log houses of Vlkolínec.",
+  "history": {
+    "title": "A town shaped by mining",
+    "text": "Banská Štiavnica developed around mining and metallurgy. Engineers and scientists contributed to the town's technical importance, while wealth supported its churches, squares and civic buildings.",
+    "source": "https://whc.unesco.org/en/list/618/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A shepherd's instrument",
+    "tradition": "Fujara music",
+    "text": "The fujara is a long, decorated flute associated with shepherds in central Slovakia. Its low tones and high overtones accompany a distinctive musical repertoire.",
+    "source": "https://ich.unesco.org/en/RL/fujara-and-its-music-00099",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "svk-stiavnica",
+      "name": "Banská Štiavnica",
+      "category": "History",
+      "text": "A historic mining town whose buildings and surrounding landscape record centuries of technical development.",
+      "lat": 48.4581,
+      "lng": 18.8925,
+      "source": "https://whc.unesco.org/en/list/618/"
+    },
+    {
+      "id": "svk-spis",
+      "name": "Spiš Castle",
+      "category": "History",
+      "text": "A monumental hilltop castle within a wider ensemble of medieval cultural sites.",
+      "lat": 49.0,
+      "lng": 20.7683,
+      "source": "https://whc.unesco.org/en/list/620/"
+    },
+    {
+      "id": "svk-vlkolinec",
+      "name": "Vlkolínec",
+      "category": "Culture",
+      "text": "A preserved settlement of traditional log houses in a mountain setting.",
+      "lat": 49.0392,
+      "lng": 19.2783,
+      "source": "https://whc.unesco.org/en/list/622/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "A fujara's main tube can measure approximately 160 to 200 centimetres long.",
+      "source": "https://ich.unesco.org/en/RL/fujara-and-its-music-00099",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "Despite its great length, the fujara has only three finger holes.",
+      "source": "https://ich.unesco.org/en/RL/fujara-and-its-music-00099",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

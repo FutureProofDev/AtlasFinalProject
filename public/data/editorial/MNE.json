@@ -1,0 +1,58 @@
+{
+  "tagline": "Bay towns. Mountain lakes. Maritime memories.",
+  "intro": "Explore Montenegro through Kotor's historic harbour, Durmitor's mountain landscapes and the former royal capital of Cetinje.",
+  "history": {
+    "title": "A harbour of art and trade",
+    "text": "Medieval Kotor developed as an Adriatic commercial and artistic centre. Its heritage includes distinctive traditions of masonry and icon painting.",
+    "source": "https://whc.unesco.org/en/list/125/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Remembering a seafaring past",
+    "tradition": "Boka Navy of Kotor",
+    "text": "The Boka Navy is a maritime heritage organisation. Traditional uniforms, ceremonies and the kolo circle dance preserve community memories connected with seafaring and Saint Tryphon.",
+    "source": "https://ich.unesco.org/en/RL/cultural-heritage-of-boka-navy-kotor-a-festive-representation-of-a-memory-and-cultural-identity-01727",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "mne-kotor",
+      "name": "Kotor",
+      "category": "History",
+      "text": "A fortified historic town within a bay landscape shaped by trade and maritime culture.",
+      "lat": 42.4247,
+      "lng": 18.7712,
+      "source": "https://whc.unesco.org/en/list/125/"
+    },
+    {
+      "id": "mne-durmitor",
+      "name": "Durmitor National Park",
+      "category": "Nature",
+      "text": "A mountain landscape shaped by glaciers, with lakes, forests and deep river canyons.",
+      "lat": 43.155,
+      "lng": 19.123,
+      "source": "https://whc.unesco.org/en/list/100/"
+    },
+    {
+      "id": "mne-cetinje",
+      "name": "Cetinje",
+      "category": "History",
+      "text": "Montenegro's former royal capital, with palaces, museums and buildings connected with national history.",
+      "lat": 42.3889,
+      "lng": 18.9208,
+      "source": "https://www.montenegro.travel/en/unique-montenegro/cities-of-montenegro/the-old-royal-capital-of-cetinje"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Durmitor's landscape was shaped by glaciers and includes rivers that also flow through underground channels.",
+      "source": "https://whc.unesco.org/en/list/100/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Boka Navy preserves a maritime identity partly through a traditional circle dance.",
+      "source": "https://ich.unesco.org/en/RL/cultural-heritage-of-boka-navy-kotor-a-festive-representation-of-a-memory-and-cultural-identity-01727",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

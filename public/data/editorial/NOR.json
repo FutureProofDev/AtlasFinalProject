@@ -1,0 +1,58 @@
+{
+  "tagline": "Wooden wharves. Carved churches. Glacial waterways.",
+  "intro": "Explore Norway through Bergen's trading waterfront, traditional wooden architecture and the steep landscapes of the western fjords.",
+  "history": {
+    "title": "Trade along Bergen's waterfront",
+    "text": "Bryggen reflects Bergen's role in the Hanseatic trading network from the fourteenth century. Rebuilding after fires preserved traditional patterns of wooden construction.",
+    "source": "https://whc.unesco.org/en/list/59/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A hull built from overlapping planks",
+    "tradition": "Nordic clinker boat traditions",
+    "text": "Norwegian boatbuilders share a Nordic craft based on overlapping wooden planks. Building and using these boats preserves knowledge closely connected with coastal life.",
+    "source": "https://ich.unesco.org/en/RL/nordic-clinker-boat-traditions-01686?RL=01686",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "nor-bryggen",
+      "name": "Bryggen",
+      "category": "History",
+      "text": "Bergen's historic wooden wharf district, associated with centuries of maritime trade.",
+      "lat": 60.3975,
+      "lng": 5.3247,
+      "source": "https://whc.unesco.org/en/list/59/"
+    },
+    {
+      "id": "nor-urnes",
+      "name": "Urnes Stave Church",
+      "category": "History",
+      "text": "A medieval wooden church combining Scandinavian building traditions with richly carved decoration.",
+      "lat": 61.2981,
+      "lng": 7.3222,
+      "source": "https://whc.unesco.org/en/list/58/"
+    },
+    {
+      "id": "nor-geirangerfjord",
+      "name": "Geirangerfjord",
+      "category": "Nature",
+      "text": "A steep-sided fjord forming part of Norway's World Heritage fjord landscape.",
+      "lat": 62.105,
+      "lng": 7.095,
+      "source": "https://whc.unesco.org/en/list/1195/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Bryggen's wooden buildings were repeatedly rebuilt after fires using traditional patterns and methods.",
+      "source": "https://whc.unesco.org/en/list/59/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Urnes combines traces of Viking artistic traditions with features of medieval Christian architecture.",
+      "source": "https://whc.unesco.org/en/list/58/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

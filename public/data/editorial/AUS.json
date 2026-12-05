@@ -1,0 +1,64 @@
+{
+  "tagline": "Ancient stone. Living reef. Stories across vast horizons.",
+  "intro": "Explore Australia through its coastal landmarks, desert monoliths and long-standing Indigenous heritage. These highlights offer a starting point rather than a complete view of the continent's diverse communities.",
+  "history": {
+    "title": "Federation and modern nationhood",
+    "text": "On 1 January 1901, six self-governing British colonies united to form the Commonwealth of Australia, establishing a federal system of government.",
+    "source": "https://whc.unesco.org/en/statesparties/au/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Tjukurpa and sacred desert landscapes",
+    "tradition": "Aṉangu Tjukurpa",
+    "text": "For the Aṉangu people, Tjukurpa connects creation narratives, law and ancestral relationships to landmarks such as Uluru and Kata Tjuta. It is a living cultural and spiritual framework rather than a Western historical record.",
+    "source": "https://whc.unesco.org/en/list/447/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "aus-uluru",
+      "name": "Uluru-Kata Tjuta National Park",
+      "category": "Culture",
+      "text": "A desert cultural and natural landscape featuring sandstone monoliths and rock domes deeply tied to Aṉangu traditions.",
+      "lat": -25.3333,
+      "lng": 131.0,
+      "source": "https://whc.unesco.org/en/list/447/",
+      "image": "https://commons.wikimedia.org/wiki/File:Uluru_Australia.jpg",
+      "imageAttribution": "Wikimedia Commons — File:Uluru Australia.jpg"
+    },
+    {
+      "id": "aus-opera-house",
+      "name": "Sydney Opera House",
+      "category": "History",
+      "text": "A landmark of 20th-century architecture designed by Jørn Utzon on Bennelong Point in Sydney Harbour.",
+      "lat": -33.8568,
+      "lng": 151.2153,
+      "source": "https://whc.unesco.org/en/list/166/",
+      "image": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House._(19667312379).jpg",
+      "imageAttribution": "Wikimedia Commons — File:Sydney Opera House. (19667312379).jpg"
+    },
+    {
+      "id": "aus-great-barrier-reef",
+      "name": "Great Barrier Reef",
+      "category": "Nature",
+      "text": "An extensive coral reef system along Australia's northeast coast supporting rich marine biodiversity.",
+      "lat": -18.2871,
+      "lng": 147.6992,
+      "source": "https://whc.unesco.org/en/statesparties/au/",
+      "image": null,
+      "imageAttribution": null
+    }
+  ],
+  "facts": [
+    {
+      "text": "Uluru-Kata Tjuta National Park is inscribed on the UNESCO World Heritage List for both its natural arid-land features and its cultural significance to the Aṉangu.",
+      "source": "https://whc.unesco.org/en/list/447/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Australia has inscribed properties on the UNESCO World Heritage List spanning rainforests, reefs, desert landscapes and cultural sites.",
+      "source": "https://whc.unesco.org/en/statesparties/au/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

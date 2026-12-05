@@ -1,0 +1,58 @@
+{
+  "tagline": "Hilltop castles. Alpine paths. A fiery goodbye to winter.",
+  "intro": "Discover Liechtenstein through castles overlooking the Rhine Valley and the mountain setting of Malbun.",
+  "history": {
+    "title": "A castle restored",
+    "text": "Gutenberg Castle dates to the medieval period. After a long decline, it was rebuilt between 1905 and 1912.",
+    "source": "https://en.tourismus.li/map/poi/burg-gutenberg-2721f037-4b6b-415f-9f32-725ed4b03321.html",
+    "label": "Liechtenstein Tourism"
+  },
+  "culture": {
+    "title": "Welcoming the end of winter",
+    "tradition": "Funkensonntag",
+    "text": "Communities build and burn tall wooden structures during the Funken tradition. An effigy and festive food accompany this symbolic farewell to winter.",
+    "source": "https://en.tourismus.li/reiseland/unser-land/feiertage-brauchtum/funkensonntag.html",
+    "label": "Liechtenstein Tourism"
+  },
+  "sites": [
+    {
+      "id": "lie-vaduz",
+      "name": "Vaduz Castle Viewpoint",
+      "category": "History",
+      "text": "Discover the setting of the princely residence above the capital from the surrounding area.",
+      "lat": 47.1395,
+      "lng": 9.5244,
+      "source": "https://en.tourismus.li/entdecken/liechtensteinweg/sehenswuerdigkeiten-am-weg.html"
+    },
+    {
+      "id": "lie-gutenberg",
+      "name": "Gutenberg Castle",
+      "category": "History",
+      "text": "A restored castle rising above Balzers on a prominent hill.",
+      "lat": 47.065,
+      "lng": 9.5,
+      "source": "https://en.tourismus.li/map/poi/burg-gutenberg-2721f037-4b6b-415f-9f32-725ed4b03321.html"
+    },
+    {
+      "id": "lie-malbun",
+      "name": "Malbun",
+      "category": "Nature",
+      "text": "A mountain village introducing Liechtenstein's Alpine landscapes and walking country.",
+      "lat": 47.1014,
+      "lng": 9.6097,
+      "source": "https://en.tourismus.li/map/poi/malbun-center-356de53d-2d04-40d7-8b9b-ee4223e966d4.html"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Gutenberg Castle stands on a hill roughly seventy metres above the surrounding area.",
+      "source": "https://en.tourismus.li/map/poi/burg-gutenberg-2721f037-4b6b-415f-9f32-725ed4b03321.html",
+      "label": "Liechtenstein Tourism"
+    },
+    {
+      "text": "Collected dry Christmas trees can become part of the structures burned during the Funken celebration.",
+      "source": "https://en.tourismus.li/reiseland/unser-land/feiertage-brauchtum/funkensonntag.html",
+      "label": "Liechtenstein Tourism"
+    }
+  ]
+}

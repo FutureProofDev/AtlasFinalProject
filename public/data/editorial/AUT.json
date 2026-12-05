@@ -1,0 +1,58 @@
+{
+  "tagline": "Alpine lakes. Musical cities. Coffeehouse conversations.",
+  "intro": "Explore Austria through Vienna's architecture, Salzburg's historic streets and Hallstatt's salt-shaped landscape.",
+  "history": {
+    "title": "Salt shaped a landscape",
+    "text": "People were exploiting salt around Hallstatt by the second millennium BCE. The resource supported centuries of prosperity and helped shape the surrounding settlements.",
+    "source": "https://whc.unesco.org/en/list/806/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A place to pause",
+    "tradition": "Viennese coffeehouse culture",
+    "text": "Vienna's traditional coffeehouses are places for reading, conversation and lingering over coffee. Newspaper tables and distinctive interiors form part of this social tradition.",
+    "source": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/viennese-coffee-house-culture",
+    "label": "Austrian Commission for UNESCO"
+  },
+  "sites": [
+    {
+      "id": "aut-vienna",
+      "name": "Historic Vienna",
+      "category": "History",
+      "text": "Discover medieval and Baroque architecture alongside the monumental nineteenth-century Ringstrasse.",
+      "lat": 48.2083,
+      "lng": 16.3731,
+      "source": "https://whc.unesco.org/en/list/1033/"
+    },
+    {
+      "id": "aut-salzburg",
+      "name": "Historic Salzburg",
+      "category": "History",
+      "text": "A former prince-archbishop's city with Gothic and Baroque architecture and strong musical associations.",
+      "lat": 47.7981,
+      "lng": 13.0465,
+      "source": "https://whc.unesco.org/en/list/784/"
+    },
+    {
+      "id": "aut-hallstatt",
+      "name": "Hallstatt",
+      "category": "History",
+      "text": "A lakeside settlement within a cultural landscape shaped by ancient salt production.",
+      "lat": 47.5622,
+      "lng": 13.6493,
+      "source": "https://whc.unesco.org/en/list/806/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Hallstatt's landscape tells an industrial story: salt helped fund the area's prosperity for centuries.",
+      "source": "https://whc.unesco.org/en/list/806/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Vienna's Café Kramer was offering newspapers to its coffeehouse customers in 1720.",
+      "source": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/viennese-coffee-house-culture",
+      "label": "Austrian Commission for UNESCO"
+    }
+  ]
+}

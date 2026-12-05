@@ -1,0 +1,58 @@
+{
+  "tagline": "Grand squares. Medieval streets. Centuries of craft.",
+  "intro": "Explore Belgium through Brussels' Grand-Place, the historic fabric of Bruges and Antwerp's printing heritage.",
+  "history": {
+    "title": "Printing changes the world",
+    "text": "Antwerp's Plantin-Moretus complex preserves a Renaissance and Baroque printing business. Its buildings, equipment and archives reveal the work behind the spread of printed knowledge.",
+    "source": "https://whc.unesco.org/en/list/1185/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A living brewing tradition",
+    "tradition": "Beer culture in Belgium",
+    "text": "Belgian brewing culture includes varied fermentation methods, regional specialities and knowledge shared by families and professional brewers. It also connects with cooking and community celebrations.",
+    "source": "https://ich.unesco.org/en/decisions/11.com/10.b.5",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "bel-grand-place",
+      "name": "Grand-Place, Brussels",
+      "category": "History",
+      "text": "An architectural ensemble of public buildings and guild houses dating largely from the late seventeenth century.",
+      "lat": 50.8467,
+      "lng": 4.3525,
+      "source": "https://whc.unesco.org/en/list/857/"
+    },
+    {
+      "id": "bel-bruges",
+      "name": "Historic Bruges",
+      "category": "History",
+      "text": "Explore a medieval urban landscape with Gothic buildings and a history of international trade.",
+      "lat": 51.2089,
+      "lng": 3.2242,
+      "source": "https://whc.unesco.org/en/list/996/"
+    },
+    {
+      "id": "bel-plantin",
+      "name": "Plantin-Moretus Museum",
+      "category": "History",
+      "text": "A preserved printing-house complex revealing the craft and business of early publishing.",
+      "lat": 51.2181,
+      "lng": 4.3976,
+      "source": "https://whc.unesco.org/en/list/1185/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Plantin-Moretus preserves printing equipment inside the buildings where publishing work once took place.",
+      "source": "https://whc.unesco.org/en/list/1185/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Belgium's brewing heritage reaches the kitchen: beer is used in cooking and in making some cheeses.",
+      "source": "https://ich.unesco.org/en/decisions/11.com/10.b.5",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

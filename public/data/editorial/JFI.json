@@ -1,0 +1,49 @@
+{
+  "tagline": "Coral archipelagos. Port heritage. Island community ties.",
+  "intro": "Explore Fiji through its historic port town, island landscapes and community traditions. These highlights offer a starting point rather than a broader view of life across the archipelago.",
+  "history": {
+    "title": "Levuka and 19th-century Pacific trade",
+    "text": "Levuka grew as a major 19th-century Pacific trading port and served as Fiji's first colonial capital following the 1874 Deed of Cession, before becoming a UNESCO World Heritage property in 2013.",
+    "source": "https://whc.unesco.org/en/statesparties/fj/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Vaka and communal island stewardship",
+    "tradition": "iTaukei community tradition",
+    "text": "In iTaukei society, coastal navigation, kinship ties and customary stewardship shape how communities relate to land and sea. This reflects living cultural practice rather than a comprehensive history.",
+    "source": "https://whc.unesco.org/en/statesparties/fj/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "fji-levuka",
+      "name": "Levuka Historical Port Town",
+      "category": "History",
+      "text": "A 19th-century Pacific port settlement on Ovalau featuring colonial-era buildings integrated into a coastal landscape.",
+      "lat": -17.6836,
+      "lng": 178.8356,
+      "source": "https://whc.unesco.org/en/list/1399/"
+    },
+    {
+      "id": "fji-sovi-basin",
+      "name": "Sovi Basin",
+      "category": "Nature",
+      "text": "An inland protected basin in Viti Levu known for lowland tropical forest biodiversity and watershed conservation.",
+      "lat": -17.9833,
+      "lng": 177.8167,
+      "source": "https://whc.unesco.org/en/statesparties/fj/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Levuka Historical Port Town was inscribed on the UNESCO World Heritage List in 2013.",
+      "source": "https://whc.unesco.org/en/list/1399/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Fiji ratified the World Heritage Convention on 21 November 1990.",
+      "source": "https://whc.unesco.org/en/statesparties/fj/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

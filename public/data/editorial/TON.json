@@ -1,0 +1,49 @@
+{
+  "tagline": "Polynesian archipelagos. Royal continuity. Ocean craft.",
+  "intro": "Discover Tonga through its island groups, historic monuments and living Polynesian traditions. These entries serve as an entry point rather than a comprehensive view of life across the kingdom.",
+  "history": {
+    "title": "Kingdom of Tonga and Pacific sovereignty",
+    "text": "Uniting island groups under a monarchy in the 19th century, Tonga remained an independent Pacific kingdom with a written constitution adopted in 1875.",
+    "source": "https://whc.unesco.org/en/statesparties/to/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Faka'apa'apa and traditional arts",
+    "tradition": "Tongan cultural tradition",
+    "text": "Respectful social etiquette, woven fine mats, wood carving and choral and dance traditions are central to Tongan gatherings. This highlights living cultural expression rather than a complete chronicle.",
+    "source": "https://whc.unesco.org/en/statesparties/to/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "ton-haamonga",
+      "name": "Ha'amonga 'a Maui Trilithon",
+      "category": "History",
+      "text": "An ancient coral-limestone trilithon monument on Tongatapu associated with Tongan royal history and oral tradition.",
+      "lat": -21.1489,
+      "lng": -175.0444,
+      "source": "https://whc.unesco.org/en/statesparties/to/"
+    },
+    {
+      "id": "ton-vavau",
+      "name": "Vava'u Group",
+      "category": "Nature",
+      "text": "A northern Tongan island group known for sheltered harbors, limestone cliffs and coastal waters.",
+      "lat": -18.65,
+      "lng": -173.9833,
+      "source": "https://whc.unesco.org/en/statesparties/to/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Tonga ratified the World Heritage Convention on 26 April 2004.",
+      "source": "https://whc.unesco.org/en/statesparties/to/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Tonga is a Polynesian kingdom made up of multiple island groups across the South Pacific.",
+      "source": "https://whc.unesco.org/en/statesparties/to/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "tagline": "Ancient tombs. Atlantic stone. Music with deep roots.",
+  "intro": "Explore Ireland through prehistoric monuments, Atlantic monastic remains and the unusual limestone landscape of the Burren.",
+  "history": {
+    "title": "A prehistoric ceremonial landscape",
+    "text": "Brú na Bóinne contains Newgrange, Knowth and Dowth. Their monumental tombs and carved stones reveal complex ceremonial life long before written Irish history.",
+    "source": "https://whc.unesco.org/en/list/659/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Music passed from player to player",
+    "tradition": "Uilleann piping",
+    "text": "Uilleann piping uses a distinctive type of bagpipe to perform Irish music. Personal teaching and shared performance help transmit the repertoire in Ireland and abroad.",
+    "source": "https://ich.unesco.org/en/RL/uilleann-piping-01264",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "irl-boyne",
+      "name": "Brú na Bóinne",
+      "category": "History",
+      "text": "A prehistoric landscape containing the passage-tomb complexes of Newgrange, Knowth and Dowth.",
+      "lat": 53.6947,
+      "lng": -6.4756,
+      "source": "https://whc.unesco.org/en/list/659/"
+    },
+    {
+      "id": "irl-skellig",
+      "name": "Skellig Michael",
+      "category": "History",
+      "text": "An early Christian monastic settlement on a steep rocky island in the Atlantic.",
+      "lat": 51.7711,
+      "lng": -10.5406,
+      "source": "https://whc.unesco.org/en/list/757/"
+    },
+    {
+      "id": "irl-burren",
+      "name": "Burren National Park",
+      "category": "Nature",
+      "text": "A limestone landscape with unusual combinations of wild plants growing among exposed rock.",
+      "lat": 53.005,
+      "lng": -9.04,
+      "source": "https://www.nationalparks.ie/burren/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "In the Burren, woodland plants can grow out in the open without trees providing shade.",
+      "source": "https://www.nationalparks.ie/burren/",
+      "label": "National Parks of Ireland"
+    },
+    {
+      "text": "Brú na Bóinne contains a major concentration of prehistoric megalithic art.",
+      "source": "https://whc.unesco.org/en/list/659/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

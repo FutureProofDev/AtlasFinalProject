@@ -1,0 +1,49 @@
+{
+  "tagline": "Limestone lagoons. Marine sanctuaries. Island stewardship.",
+  "intro": "Explore Palau through its Rock Islands lagoon, coral reefs and traditional conservation practices. These highlights offer a starting point rather than a full view of Palauan life.",
+  "history": {
+    "title": "Compact of Free Association and self-government",
+    "text": "Palau became a self-governing nation in free association with the United States in 1994, pairing modern constitutional governance with traditional island leadership.",
+    "source": "https://whc.unesco.org/en/statesparties/pw/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Bul and customary marine protection",
+    "tradition": "Palauan conservation tradition",
+    "text": "Traditional Palauan governance uses seasonal restrictions and customary authority to protect reefs, lagoons and resources. This reflects long-standing stewardship rather than a complete historical account.",
+    "source": "https://whc.unesco.org/en/list/1386/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "plw-rock-islands",
+      "name": "Rock Islands Southern Lagoon",
+      "category": "Nature",
+      "text": "More than 440 uninhabited limestone islands surrounded by coral reefs and marine lakes in Palau's southern lagoon.",
+      "lat": 7.2167,
+      "lng": 134.3,
+      "source": "https://whc.unesco.org/en/list/1386/"
+    },
+    {
+      "id": "plw-badrulchau",
+      "name": "Badrulchau Stone Monoliths",
+      "category": "Culture",
+      "text": "A line of carved basalt monoliths in Melekeok State tied to ancient Palauan ceremonial and architectural heritage.",
+      "lat": 7.5236,
+      "lng": 134.6114,
+      "source": "https://whc.unesco.org/en/statesparties/pw/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Rock Islands Southern Lagoon spans 100,200 hectares in the Republic of Palau.",
+      "source": "https://whc.unesco.org/en/list/1386/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Rock Islands Southern Lagoon was inscribed as a mixed cultural and natural World Heritage site in 2012.",
+      "source": "https://whc.unesco.org/en/list/1386/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

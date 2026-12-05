@@ -1,0 +1,49 @@
+{
+  "tagline": "Volcanic peaks. Ancestral domains. Melanesian rhythms.",
+  "intro": "Discover Vanuatu through its ancestral landscapes, active volcanoes and Melanesian cultural heritage. These entries provide a starting point rather than capturing every story across the archipelago.",
+  "history": {
+    "title": "Chief Roi Mata's Domain and independence",
+    "text": "Spanning Efate, Lelepa and Artok, Chief Roi Mata's Domain preserves oral traditions and burial sites tied to 17th-century peacemaking, while Vanuatu gained independence in 1980.",
+    "source": "https://whc.unesco.org/en/list/1280/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Kastom and island leadership",
+    "tradition": "Ni-Vanuatu kastom tradition",
+    "text": "Across Vanuatu's islands, kastom encompasses traditional governance, ceremonies, arts and customary stewardship tied to ancestral land. This highlights living cultural heritage rather than a complete chronicle.",
+    "source": "https://whc.unesco.org/en/list/1280/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "vut-roi-mata",
+      "name": "Chief Roi Mata's Domain",
+      "category": "Culture",
+      "text": "A cultural landscape across Efate, Lelepa and Artok linked to oral history and traditional social reform.",
+      "lat": -17.6167,
+      "lng": 168.1833,
+      "source": "https://whc.unesco.org/en/list/1280/"
+    },
+    {
+      "id": "vut-yasur",
+      "name": "Mount Yasur",
+      "category": "Nature",
+      "text": "An active basaltic cone volcano on Tanna Island set within volcanic ash plains and coastal cliffs.",
+      "lat": -19.5322,
+      "lng": 169.4467,
+      "source": "https://whc.unesco.org/en/statesparties/vu/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Chief Roi Mata's Domain was inscribed on the UNESCO World Heritage List in 2008.",
+      "source": "https://whc.unesco.org/en/list/1280/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Vanuatu ratified the World Heritage Convention on 13 June 2002.",
+      "source": "https://whc.unesco.org/en/statesparties/vu/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

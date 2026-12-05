@@ -1,0 +1,49 @@
+{
+  "tagline": "Atolls and lagoons. Falekaupule ties. Ocean resilience.",
+  "intro": "Explore Tuvalu through its low-lying coral atolls, lagoon communities and shared island traditions. These highlights offer a starting point rather than a full view of life across Tuvalu's islands.",
+  "history": {
+    "title": "Independence and island self-governance",
+    "text": "Following separation from the Gilbert and Ellice Islands colony, Tuvalu became an independent nation in October 1978, uniting reef islands and atolls in the central Pacific.",
+    "source": "https://whc.unesco.org/en/statesparties/tv/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Falekaupule and cooperative island life",
+    "tradition": "Tuvaluan community tradition",
+    "text": "Traditional island councils, shared labor and close-knit community gatherings guide everyday life across Tuvalu's atolls. This reflects living social practice rather than a complete historical record.",
+    "source": "https://whc.unesco.org/en/statesparties/tv/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "tuv-funafuti",
+      "name": "Funafuti Atoll",
+      "category": "Nature",
+      "text": "A coral atoll enclosing a wide lagoon and fringed by narrow islets, home to Tuvalu's capital and marine habitats.",
+      "lat": -8.5211,
+      "lng": 179.1962,
+      "source": "https://whc.unesco.org/en/statesparties/tv/"
+    },
+    {
+      "id": "tuv-nanumea",
+      "name": "Nanumea Atoll",
+      "category": "Culture",
+      "text": "A northern coral atoll in Tuvalu known for traditional island governance, oral history and lagoon fishing.",
+      "lat": -5.6833,
+      "lng": 176.1333,
+      "source": "https://whc.unesco.org/en/statesparties/tv/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Tuvalu ratified the UNESCO World Heritage Convention in December 2023.",
+      "source": "https://whc.unesco.org/en/statesparties/tv/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Tuvalu consists of low-lying coral atolls and reef islands in the west-central Pacific Ocean.",
+      "source": "https://whc.unesco.org/en/statesparties/tv/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

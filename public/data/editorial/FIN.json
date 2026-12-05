@@ -1,0 +1,58 @@
+{
+  "tagline": "Island fortresses. Wooden towns. The warmth of sauna.",
+  "intro": "Discover Finland through island defences, historic wooden buildings and sauna traditions shared in homes and public spaces.",
+  "history": {
+    "title": "An island fortress at Helsinki",
+    "text": "Sweden began building Suomenlinna in the eighteenth century on islands at Helsinki's harbour entrance. Its fortifications reflect the strategic importance of the Baltic region.",
+    "source": "https://whc.unesco.org/en/list/583/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "More than a place to wash",
+    "tradition": "Finnish sauna culture",
+    "text": "Sauna culture combines heat, washing, relaxation and social traditions. Löyly, the steam produced when water meets heated stones, is central to the experience.",
+    "source": "https://ich.unesco.org/en/RL/sauna-tradition-in-finland-01596",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "fin-suomenlinna",
+      "name": "Suomenlinna",
+      "category": "History",
+      "text": "An eighteenth-century sea fortress spread across islands outside Helsinki.",
+      "lat": 60.1456,
+      "lng": 24.9883,
+      "source": "https://whc.unesco.org/en/list/583/"
+    },
+    {
+      "id": "fin-rauma",
+      "name": "Old Rauma",
+      "category": "History",
+      "text": "A historic Nordic town known for wooden houses and a medieval street pattern.",
+      "lat": 61.1283,
+      "lng": 21.5117,
+      "source": "https://whc.unesco.org/en/list/582/"
+    },
+    {
+      "id": "fin-petajavesi",
+      "name": "Petäjävesi Old Church",
+      "category": "History",
+      "text": "An eighteenth-century log church showcasing local wooden building skills.",
+      "lat": 62.2497,
+      "lng": 25.1833,
+      "source": "https://whc.unesco.org/en/list/584/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Petäjävesi Old Church was built from logs between 1763 and 1765.",
+      "source": "https://whc.unesco.org/en/list/584/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Old Rauma once stood at the seashore. Land uplift has left the historic town farther inland.",
+      "source": "https://whc.unesco.org/en/list/582/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

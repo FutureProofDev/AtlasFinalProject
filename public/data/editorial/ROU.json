@@ -1,0 +1,58 @@
+{
+  "tagline": "Fortified streets. Painted monasteries. A river becomes a delta.",
+  "intro": "Discover Romania through Sighișoara's medieval heritage, Hurezi's religious art and the wetland landscapes of the Danube Delta.",
+  "history": {
+    "title": "Craftspeople build a fortified town",
+    "text": "Sighișoara was founded by German craftspeople and merchants known as Transylvanian Saxons. It developed as a fortified centre of commerce in medieval Europe.",
+    "source": "https://whc.unesco.org/en/list/902/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A song shaped by the singer",
+    "tradition": "Doina",
+    "text": "Doina is an improvised solo singing tradition with regional variations. Performers express feelings and experiences through flexible melodies, sometimes with instrumental accompaniment.",
+    "source": "https://ich.unesco.org/en/RL/doina-00192",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "rou-sighisoara",
+      "name": "Historic Sighișoara",
+      "category": "History",
+      "text": "A fortified medieval town associated with the Saxon communities of Transylvania.",
+      "lat": 46.2197,
+      "lng": 24.7922,
+      "source": "https://whc.unesco.org/en/list/902/"
+    },
+    {
+      "id": "rou-danube",
+      "name": "Danube Delta",
+      "category": "Nature",
+      "text": "An extensive wetland landscape of channels, lakes and marshes rich in birdlife.",
+      "lat": 45.1667,
+      "lng": 29.5,
+      "source": "https://whc.unesco.org/en/list/588/"
+    },
+    {
+      "id": "rou-hurezi",
+      "name": "Hurezi Monastery",
+      "category": "History",
+      "text": "A monastery known for Brâncovenesc architecture, decorative painting and religious art.",
+      "lat": 45.17,
+      "lng": 24.007,
+      "source": "https://whc.unesco.org/en/list/597/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Danube Delta supports more than three hundred species of birds.",
+      "source": "https://whc.unesco.org/en/list/588/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Doina is performed solo, allowing each singer to shape the music around personal expression.",
+      "source": "https://ich.unesco.org/en/RL/doina-00192",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

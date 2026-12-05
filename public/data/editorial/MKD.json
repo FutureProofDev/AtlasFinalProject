@@ -1,0 +1,58 @@
+{
+  "tagline": "Ancient lakes. Painted churches. Dance in a semicircle.",
+  "intro": "Explore North Macedonia through Ohrid's cultural heritage, its remarkable lake and the prehistoric landscape of Kokino.",
+  "history": {
+    "title": "A town beside an ancient lake",
+    "text": "Ohrid developed as a major religious and cultural centre. Its buildings and collections preserve important evidence of Byzantine and Slavic Christian traditions.",
+    "source": "https://whc.unesco.org/en/list/99/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Steps held together",
+    "tradition": "Kopachkata of Dramche",
+    "text": "Kopachkata is an energetic social dance from Dramche. Dancers hold one another's belts as movements progress from walking steps to faster footwork.",
+    "source": "https://ich.unesco.org/en/RL/kopachkata-a-social-dance-from-the-village-of-dramche-pijanec-00995?RL=00995",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "mkd-ohrid-town",
+      "name": "Historic Ohrid",
+      "category": "History",
+      "text": "A lakeside town with churches, archaeological remains and important religious artworks.",
+      "lat": 41.112,
+      "lng": 20.798,
+      "source": "https://whc.unesco.org/en/list/99/"
+    },
+    {
+      "id": "mkd-lake-ohrid",
+      "name": "Lake Ohrid",
+      "category": "Nature",
+      "text": "An ancient freshwater lake known for species found nowhere else.",
+      "lat": 41.03,
+      "lng": 20.74,
+      "source": "https://whc.unesco.org/en/list/99/"
+    },
+    {
+      "id": "mkd-kokino",
+      "name": "Kokino",
+      "category": "History",
+      "text": "A prehistoric archaeological site associated with interpretations of ancient observation of the sky.",
+      "lat": 42.263,
+      "lng": 21.954,
+      "source": "https://whc.unesco.org/en/tentativelists/5413"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Lake Ohrid is a refuge for endemic species: organisms found naturally only in that lake region.",
+      "source": "https://whc.unesco.org/en/list/99/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "New Kopachkata dancers traditionally begin near the back of the semicircle and progress as they gain experience.",
+      "source": "https://ich.unesco.org/en/RL/kopachkata-a-social-dance-from-the-village-of-dramche-pijanec-00995?RL=00995",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

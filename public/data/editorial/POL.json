@@ -1,0 +1,58 @@
+{
+  "tagline": "Market squares. Underground chapels. Castles in brick.",
+  "intro": "Discover Poland through Kraków's historic centre, Wieliczka's underground heritage and the monumental castle at Malbork.",
+  "history": {
+    "title": "A royal and commercial centre",
+    "text": "Kraków was a capital of Poland and an important centre of trade and learning. Its historic landscape includes Wawel, merchant streets and the former Jewish district of Kazimierz.",
+    "source": "https://whc.unesco.org/en/list/29/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A city inside a Christmas scene",
+    "tradition": "Kraków szopka making",
+    "text": "Szopka makers create elaborate Nativity constructions inspired by Kraków's buildings. The tradition combines religious scenes, local architecture and individual artistic imagination.",
+    "source": "https://ich.unesco.org/en/RL/nativity-scene-szopka-tradition-in-krakow-01362",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "pol-krakow",
+      "name": "Historic Kraków",
+      "category": "History",
+      "text": "A former royal capital with a medieval market square, churches and historic neighbourhoods.",
+      "lat": 50.0614,
+      "lng": 19.9372,
+      "source": "https://whc.unesco.org/en/list/29/"
+    },
+    {
+      "id": "pol-wieliczka",
+      "name": "Wieliczka Salt Mine",
+      "category": "History",
+      "text": "An underground mining landscape containing galleries, chapels and works carved from salt.",
+      "lat": 49.9833,
+      "lng": 20.0556,
+      "source": "https://whc.unesco.org/en/list/32/"
+    },
+    {
+      "id": "pol-malbork",
+      "name": "Malbork Castle",
+      "category": "History",
+      "text": "A monumental medieval brick castle associated with the Teutonic Order.",
+      "lat": 54.0397,
+      "lng": 19.0281,
+      "source": "https://whc.unesco.org/en/list/847/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Wieliczka's underground spaces include chapels and statues carved directly from salt.",
+      "source": "https://whc.unesco.org/en/list/32/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kraków's szopka scenes transform recognisable city buildings into colourful miniature architectural creations.",
+      "source": "https://ich.unesco.org/en/RL/nativity-scene-szopka-tradition-in-krakow-01362",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

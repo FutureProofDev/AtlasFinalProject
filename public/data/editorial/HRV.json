@@ -1,0 +1,58 @@
+{
+  "tagline": "Stone cities. Falling water. Coastal harmonies.",
+  "intro": "Explore Croatia through Dubrovnik's maritime heritage, Split's Roman foundations and the changing lakes of Plitvice.",
+  "history": {
+    "title": "A palace becomes part of a city",
+    "text": "Diocletian's Palace was built around the turn of the fourth century CE. Later neighbourhoods developed within and around it, incorporating an imperial complex into Split's urban life.",
+    "source": "https://whc.unesco.org/en/list/97/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Voices in a semicircle",
+    "tradition": "Dalmatian klapa singing",
+    "text": "Klapa is a multipart singing tradition from Dalmatia. Singers traditionally perform without instruments, blending their voices and passing songs on through listening and practice.",
+    "source": "https://ich.unesco.org/en/RL/klapa-multipart-singing-of-dalmatia-southern-croatia-00746",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "hrv-dubrovnik",
+      "name": "Old Dubrovnik",
+      "category": "History",
+      "text": "A fortified Adriatic city with Gothic, Renaissance and Baroque monuments.",
+      "lat": 42.6403,
+      "lng": 18.11,
+      "source": "https://whc.unesco.org/en/list/95/"
+    },
+    {
+      "id": "hrv-split",
+      "name": "Diocletian's Palace and Historic Split",
+      "category": "History",
+      "text": "Roman palace remains woven into a historic city of churches, streets and later buildings.",
+      "lat": 43.5081,
+      "lng": 16.4402,
+      "source": "https://whc.unesco.org/en/list/97/"
+    },
+    {
+      "id": "hrv-plitvice",
+      "name": "Plitvice Lakes National Park",
+      "category": "Nature",
+      "text": "Linked lakes and waterfalls shaped by the formation of natural travertine barriers.",
+      "lat": 44.88,
+      "lng": 15.6167,
+      "source": "https://whc.unesco.org/en/list/98/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Plitvice's natural dams are still forming as mineral deposits reshape the lakes and waterfalls.",
+      "source": "https://whc.unesco.org/en/list/98/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Traditional klapa groups stand close together in a semicircle to help blend their voices.",
+      "source": "https://ich.unesco.org/en/RL/klapa-multipart-singing-of-dalmatia-southern-croatia-00746",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

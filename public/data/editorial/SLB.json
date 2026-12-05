@@ -1,0 +1,49 @@
+{
+  "tagline": "Melanesian islands. Tropical lakes. Reef-fringed coasts.",
+  "intro": "Explore the Solomon Islands through its island lakes, rainforest basins and Melanesian community life. These highlights offer a starting point rather than a full view of the archipelago.",
+  "history": {
+    "title": "Independence and Pacific island history",
+    "text": "Comprising hundreds of islands across the southwestern Pacific, Solomon Islands achieved independence in July 1978 following British protectorate rule and World War II campaigns.",
+    "source": "https://whc.unesco.org/en/statesparties/sb/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Customary land and reef stewardship",
+    "tradition": "Solomon Islands kastom tradition",
+    "text": "In Solomon Islands communities, kastom practices, oral histories and customary stewardship shape how people care for forests, lagoons and ancestral lands. This reflects living tradition rather than a complete history.",
+    "source": "https://whc.unesco.org/en/list/854/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "slb-east-rennell",
+      "name": "East Rennell",
+      "category": "Nature",
+      "text": "The southern third of Rennell Island featuring Lake Tegano, the largest insular lake in the insular Pacific, surrounded by karst forest.",
+      "lat": -11.3333,
+      "lng": 160.3667,
+      "source": "https://whc.unesco.org/en/list/854/"
+    },
+    {
+      "id": "slb-marovo-lagoon",
+      "name": "Marovo Lagoon",
+      "category": "Culture",
+      "text": "A wide coastal lagoon in Western Province ringed by volcanic islands and coral reefs supporting fishing and carving traditions.",
+      "lat": -8.4833,
+      "lng": 158.0833,
+      "source": "https://whc.unesco.org/en/statesparties/sb/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "East Rennell was inscribed on the UNESCO World Heritage List in 1998 as the first World Heritage site with natural properties inscribed on the basis of customary land ownership.",
+      "source": "https://whc.unesco.org/en/list/854/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "East Rennell spans 37,000 hectares in the Solomon Islands.",
+      "source": "https://whc.unesco.org/en/list/854/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
