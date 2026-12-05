@@ -1,0 +1,40 @@
+{
+  "tagline": "Robben Island: a window into South Africa's stories and landscapes.",
+  "intro": "Explore South Africa through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Robben Island enters the World Heritage record",
+    "text": "UNESCO inscribed Robben Island as a cultural World Heritage property in 1999, recognizing its significance in South Africa. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/916/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from San folklore",
+    "tradition": "San folklore",
+    "text": "Kaggen, the praying mantis, is a creator and trickster in San stories. His transformations and mistakes show how the world can be shaped by both intention and chance. It is folklore, not a historical account.",
+    "source": "https://www.cambridge.org/core/books/structure-meaning-and-ritual-in-the-narratives-of-the-southern-san/kaggen-in-belief-and-ritual/45E480C3E25EE6C1C105824BDD2BAFAC",
+    "label": "Cambridge University Press"
+  },
+  "sites": [
+    {
+      "id": "zaf-robben-island",
+      "name": "Robben Island",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in South Africa, inscribed in 1999.",
+      "lat": -33.8,
+      "lng": 18.37,
+      "source": "https://whc.unesco.org/en/list/916/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Robben Island on the World Heritage List in 1999.",
+      "source": "https://whc.unesco.org/en/list/916/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kaggen, the praying mantis, is a creator and trickster in San stories.",
+      "source": "https://www.cambridge.org/core/books/structure-meaning-and-ritual-in-the-narratives-of-the-southern-san/kaggen-in-belief-and-ritual/45E480C3E25EE6C1C105824BDD2BAFAC",
+      "label": "Cambridge University Press"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Mosi-oa-Tunya / Victoria Falls: a window into Zambia's stories and landscapes.",
+  "intro": "Explore Zambia through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Mosi-oa-Tunya / Victoria Falls enters the World Heritage record",
+    "text": "UNESCO inscribed Mosi-oa-Tunya / Victoria Falls as a natural World Heritage property in 1989, recognizing its significance in Zambia. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/509/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Lozi tradition",
+    "tradition": "Lozi tradition",
+    "text": "In Lozi tradition, Nyambe is a creator associated with the sky and the Zambezi. Stories of Nyambe's relationship with people and animals explain the sacred character of the river and its surroundings. It is folklore, not a historical account.",
+    "source": "https://www.oxfordreference.com/view/10.1093/oi/authority.20110803100242707",
+    "label": "Oxford Reference"
+  },
+  "sites": [
+    {
+      "id": "zmb-mosi-oa-tunya-victoria-falls",
+      "name": "Mosi-oa-Tunya / Victoria Falls",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Zambia, inscribed in 1989.",
+      "lat": -17.925,
+      "lng": 25.857,
+      "source": "https://whc.unesco.org/en/list/509/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Mosi-oa-Tunya / Victoria Falls on the World Heritage List in 1989.",
+      "source": "https://whc.unesco.org/en/list/509/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In Lozi tradition, Nyambe is a creator associated with the sky and the Zambezi.",
+      "source": "https://www.oxfordreference.com/view/10.1093/oi/authority.20110803100242707",
+      "label": "Oxford Reference"
+    }
+  ]
+}

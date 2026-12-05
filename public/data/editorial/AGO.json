@@ -1,0 +1,40 @@
+{
+  "tagline": "Mbanza Kongo: a window into Angola's stories and landscapes.",
+  "intro": "Explore Angola through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Mbanza Kongo enters the World Heritage record",
+    "text": "UNESCO inscribed Mbanza Kongo as a cultural World Heritage property in 2017, recognizing its significance in Angola. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1511/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Kimbundu folktales",
+    "tradition": "Kimbundu folktales",
+    "text": "Kimbundu folktales collected by Heli Chatelain include animal stories such as Elephant and Frog and Jackal and Hare. These short tales use humor and reversals to explore character and conduct. It is folklore, not a historical account.",
+    "source": "https://archive.org/details/folktalesofangol00chat",
+    "label": "American Folklore Society"
+  },
+  "sites": [
+    {
+      "id": "ago-mbanza-kongo",
+      "name": "Mbanza Kongo",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Angola, inscribed in 2017.",
+      "lat": -6.267,
+      "lng": 14.24,
+      "source": "https://whc.unesco.org/en/list/1511/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Mbanza Kongo on the World Heritage List in 2017.",
+      "source": "https://whc.unesco.org/en/list/1511/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kimbundu folktales collected by Heli Chatelain include animal stories such as Elephant and Frog and Jackal and Hare.",
+      "source": "https://archive.org/details/folktalesofangol00chat",
+      "label": "American Folklore Society"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Memphis and its Necropolis: a window into Egypt's stories and landscapes.",
+  "intro": "Explore Egypt through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Memphis and its Necropolis enters the World Heritage record",
+    "text": "UNESCO inscribed Memphis and its Necropolis as a cultural World Heritage property in 1979, recognizing its significance in Egypt. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/86/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Ancient Egyptian mythology",
+    "tradition": "Ancient Egyptian mythology",
+    "text": "The Osiris story tells how Isis searches for and restores her slain husband, while their son Horus challenges Set. The myth shaped ideas of kingship, death and renewal in ancient Egypt. It is folklore, not a historical account.",
+    "source": "https://www.britannica.com/topic/Osiris-Egyptian-god",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "egy-memphis-and-its-necropolis",
+      "name": "Memphis and its Necropolis",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Egypt, inscribed in 1979.",
+      "lat": 29.87,
+      "lng": 31.25,
+      "source": "https://whc.unesco.org/en/list/86/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Memphis and its Necropolis on the World Heritage List in 1979.",
+      "source": "https://whc.unesco.org/en/list/86/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Osiris story tells how Isis searches for and restores her slain husband, while their son Horus challenges Set.",
+      "source": "https://www.britannica.com/topic/Osiris-Egyptian-god",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

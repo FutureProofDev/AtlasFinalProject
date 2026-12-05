@@ -1,0 +1,40 @@
+{
+  "tagline": "Sukur Cultural Landscape: a window into Nigeria's stories and landscapes.",
+  "intro": "Explore Nigeria through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Sukur Cultural Landscape enters the World Heritage record",
+    "text": "UNESCO inscribed Sukur Cultural Landscape as a cultural World Heritage property in 1999, recognizing its significance in Nigeria. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/938/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Yoruba tradition",
+    "tradition": "Yoruba tradition",
+    "text": "In Yoruba belief, Ori is a person's spiritual head and inner destiny. Stories about choosing one's Ori before birth explain why people seek balance between personal character, fate and the choices they make. It is folklore, not a historical account.",
+    "source": "https://www.britannica.com/topic/Ori-Yoruba-divinity",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "nga-sukur-cultural-landscape",
+      "name": "Sukur Cultural Landscape",
+      "category": "Culture",
+      "text": "A UNESCO World Heritage property in Nigeria, inscribed in 1999.",
+      "lat": 10.75,
+      "lng": 13.57,
+      "source": "https://whc.unesco.org/en/list/938/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Sukur Cultural Landscape on the World Heritage List in 1999.",
+      "source": "https://whc.unesco.org/en/list/938/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In Yoruba belief, Ori is a person's spiritual head and inner destiny.",
+      "source": "https://www.britannica.com/topic/Ori-Yoruba-divinity",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

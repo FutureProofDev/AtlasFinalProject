@@ -1,0 +1,40 @@
+{
+  "tagline": "Aldabra Atoll: a window into Seychelles's stories and landscapes.",
+  "intro": "Explore Seychelles through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Aldabra Atoll enters the World Heritage record",
+    "text": "UNESCO inscribed Aldabra Atoll as a natural World Heritage property in 1982, recognizing its significance in Seychelles. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/185/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Seychellois Creole folklore",
+    "tradition": "Seychellois Creole folklore",
+    "text": "Soungoula is a well-known trickster in Seychelles Creole tales, often appearing as a clever animal hero. The stories reflect the islands' creolized culture and identity. It is folklore, not a historical account.",
+    "source": "https://www.um.edu.mt/library/oar/bitstream/123456789/111109/1/2301ISSISS600005069745_1.PDF",
+    "label": "University of Malta Open Access Repository"
+  },
+  "sites": [
+    {
+      "id": "syc-aldabra-atoll",
+      "name": "Aldabra Atoll",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Seychelles, inscribed in 1982.",
+      "lat": -9.42,
+      "lng": 46.34,
+      "source": "https://whc.unesco.org/en/list/185/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Aldabra Atoll on the World Heritage List in 1982.",
+      "source": "https://whc.unesco.org/en/list/185/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Soungoula is a well-known trickster in Seychelles Creole tales, often appearing as a clever animal hero.",
+      "source": "https://www.um.edu.mt/library/oar/bitstream/123456789/111109/1/2301ISSISS600005069745_1.PDF",
+      "label": "University of Malta Open Access Repository"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Djoudj National Bird Sanctuary: a window into Senegal's stories and landscapes.",
+  "intro": "Explore Senegal through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Djoudj National Bird Sanctuary enters the World Heritage record",
+    "text": "UNESCO inscribed Djoudj National Bird Sanctuary as a natural World Heritage property in 1981, recognizing its significance in Senegal. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/25/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Serer creation tradition",
+    "tradition": "Serer creation tradition",
+    "text": "In Serer tradition, Roog is the supreme creator, and stories of creation describe how the world and its living beings came into order. These accounts carry spiritual and ethical meanings for the community. It is folklore, not a historical account.",
+    "source": "https://sapere.page/senegal-lethnie-serere/",
+    "label": "SAPERE"
+  },
+  "sites": [
+    {
+      "id": "sen-djoudj-national-bird-sanctuary",
+      "name": "Djoudj National Bird Sanctuary",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Senegal, inscribed in 1981.",
+      "lat": 16.5,
+      "lng": -16.25,
+      "source": "https://whc.unesco.org/en/list/25/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Djoudj National Bird Sanctuary on the World Heritage List in 1981.",
+      "source": "https://whc.unesco.org/en/list/25/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In Serer tradition, Roog is the supreme creator, and stories of creation describe how the world and its living beings came into order.",
+      "source": "https://sapere.page/senegal-lethnie-serere/",
+      "label": "SAPERE"
+    }
+  ]
+}

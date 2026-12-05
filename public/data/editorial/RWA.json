@@ -1,0 +1,40 @@
+{
+  "tagline": "Nyungwe National Park: a window into Rwanda's stories and landscapes.",
+  "intro": "Explore Rwanda through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Nyungwe National Park joins the World Heritage List",
+    "text": "UNESCO inscribed Nyungwe National Park as a natural World Heritage property in 2023, recognizing its significance in Rwanda. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1697/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Rwandan oral tradition",
+    "tradition": "Rwandan oral tradition",
+    "text": "Rwandan traditions tell of Gihanga, a culture hero associated with the origins of kingship and social institutions. The narratives express ideas about belonging and authority, rather than a verifiable individual biography. It is folklore, not a historical account.",
+    "source": "https://artsandculture.google.com/story/_wXBWs-s7iMXnw",
+    "label": "Rwanda Museums, Google Arts & Culture"
+  },
+  "sites": [
+    {
+      "id": "rwa-nyungwe-national-park",
+      "name": "Nyungwe National Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Rwanda, inscribed in 2023.",
+      "lat": -2.5,
+      "lng": 29.2,
+      "source": "https://whc.unesco.org/en/list/1697/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Nyungwe National Park on the World Heritage List in 2023.",
+      "source": "https://whc.unesco.org/en/list/1697/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Rwandan traditions tell of Gihanga, a culture hero associated with the origins of kingship and social institutions.",
+      "source": "https://artsandculture.google.com/story/_wXBWs-s7iMXnw",
+      "label": "Rwanda Museums, Google Arts & Culture"
+    }
+  ]
+}

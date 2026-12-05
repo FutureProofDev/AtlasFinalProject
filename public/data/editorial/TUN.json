@@ -1,0 +1,40 @@
+{
+  "tagline": "Dougga / Thugga: a window into Tunisia's stories and landscapes.",
+  "intro": "Explore Tunisia through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Dougga / Thugga enters the World Heritage record",
+    "text": "UNESCO inscribed Dougga / Thugga as a cultural World Heritage property in 1997, recognizing its significance in Tunisia. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/794/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "The legend of al-Kahina",
+    "tradition": "Amazigh folklore of North Africa",
+    "text": "The memory of al-Kahina, a North African leader, has grown into legend through stories that blend history and myth. Versions vary across the region, reflecting how oral traditions reshape remembered figures. It is folklore, not a historical account.",
+    "source": "https://journals.openedition.org/rechtrav/547?lang=en",
+    "label": "Recherches et travaux"
+  },
+  "sites": [
+    {
+      "id": "tun-dougga-thugga",
+      "name": "Dougga / Thugga",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Tunisia, inscribed in 1997.",
+      "lat": 36.42,
+      "lng": 9.22,
+      "source": "https://whc.unesco.org/en/list/794/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Dougga / Thugga on the World Heritage List in 1997.",
+      "source": "https://whc.unesco.org/en/list/794/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The memory of al-Kahina, a North African leader, has grown into legend through stories that blend history and myth.",
+      "source": "https://journals.openedition.org/rechtrav/547?lang=en",
+      "label": "Recherches et travaux"
+    }
+  ]
+}

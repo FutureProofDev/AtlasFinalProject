@@ -1,0 +1,40 @@
+{
+  "tagline": "Manovo-Gounda St Floris National Park: a window into Central African Republic's stories and landscapes.",
+  "intro": "Explore Central African Republic through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Manovo-Gounda St Floris National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Manovo-Gounda St Floris National Park as a natural World Heritage property in 1988, recognizing its significance in Central African Republic. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/475/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Gbaya oral tradition",
+    "tradition": "Gbaya oral tradition",
+    "text": "Gbaya stories describe a world inhabited by ancestors and spirits, with tales traditionally shared at evening gatherings. Their stories preserve the community's memory and imagination. It is folklore, not a historical account.",
+    "source": "https://cnrs.hal.science/LLACAN/halshs-03506372v1",
+    "label": "Religions journal"
+  },
+  "sites": [
+    {
+      "id": "caf-manovo-gounda-st-floris-national-park",
+      "name": "Manovo-Gounda St Floris National Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Central African Republic, inscribed in 1988.",
+      "lat": 9.0,
+      "lng": 21.0,
+      "source": "https://whc.unesco.org/en/list/475/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Manovo-Gounda St Floris National Park on the World Heritage List in 1988.",
+      "source": "https://whc.unesco.org/en/list/475/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Gbaya stories describe a world inhabited by ancestors and spirits, with tales traditionally shared at evening gatherings.",
+      "source": "https://cnrs.hal.science/LLACAN/halshs-03506372v1",
+      "label": "Religions journal"
+    }
+  ]
+}

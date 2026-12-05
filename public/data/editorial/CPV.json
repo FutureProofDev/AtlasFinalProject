@@ -1,0 +1,40 @@
+{
+  "tagline": "Cidade Velha: a window into Cape Verde's stories and landscapes.",
+  "intro": "Explore Cape Verde through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Cidade Velha enters the World Heritage record",
+    "text": "UNESCO inscribed Cidade Velha as a cultural World Heritage property in 2009, recognizing its significance in Cape Verde. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1310/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Lob and Subrinh, comic companions",
+    "tradition": "Cape Verdean folktales",
+    "text": "In a Cape Verdean version of the ill-matched-companions cycle, Lob is greedy and dull while Subrinh is quick-witted. Their comic schemes turn everyday needs such as food into a contest of cleverness. It is folklore, not a historical account.",
+    "source": "https://archive.org/details/jstor-534343",
+    "label": "Journal of American Folklore"
+  },
+  "sites": [
+    {
+      "id": "cpv-cidade-velha",
+      "name": "Cidade Velha",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Cape Verde, inscribed in 2009.",
+      "lat": 14.916,
+      "lng": -23.605,
+      "source": "https://whc.unesco.org/en/list/1310/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Cidade Velha on the World Heritage List in 2009.",
+      "source": "https://whc.unesco.org/en/list/1310/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In a Cape Verdean version of the ill-matched-companions cycle, Lob is greedy and dull while Subrinh is quick-witted.",
+      "source": "https://archive.org/details/jstor-534343",
+      "label": "Journal of American Folklore"
+    }
+  ]
+}

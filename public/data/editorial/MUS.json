@@ -1,0 +1,40 @@
+{
+  "tagline": "Aapravasi Ghat: a window into Mauritius's stories and landscapes.",
+  "intro": "Explore Mauritius through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Aapravasi Ghat enters the World Heritage record",
+    "text": "UNESCO inscribed Aapravasi Ghat as a cultural World Heritage property in 2006, recognizing its significance in Mauritius. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1227/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Mauritian Sega Tipik",
+    "tradition": "Mauritian Sega Tipik",
+    "text": "Sega tipik is a traditional Mauritian Creole performing art, with songs, dancing and percussion. Performers improvise lyrics that carry community expression and memory. It is folklore, not a historical account.",
+    "source": "https://ich.unesco.org/en/RL/traditional-mauritian-sega-01003",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "mus-aapravasi-ghat",
+      "name": "Aapravasi Ghat",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Mauritius, inscribed in 2006.",
+      "lat": -20.16,
+      "lng": 57.5,
+      "source": "https://whc.unesco.org/en/list/1227/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Aapravasi Ghat on the World Heritage List in 2006.",
+      "source": "https://whc.unesco.org/en/list/1227/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Sega tipik is a traditional Mauritian Creole performing art, with songs, dancing and percussion.",
+      "source": "https://ich.unesco.org/en/RL/traditional-mauritian-sega-01003",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

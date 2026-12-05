@@ -1,0 +1,40 @@
+{
+  "tagline": "Sudd wetlands: a window into South Sudan's stories and landscapes.",
+  "intro": "Explore South Sudan through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "The Sudd wetland on South Sudan's Tentative List",
+    "text": "South Sudan submitted the Sudd wetland to UNESCO's Tentative List on 4 October 2017. The proposed site is a major freshwater ecosystem and habitat for migratory wildlife.",
+    "source": "https://whc.unesco.org/en/tentativelists/6276/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Dinka oral tradition",
+    "tradition": "Dinka oral tradition",
+    "text": "In Dinka tradition, Nhialic created the first people and the sky was once joined to earth by a rope. When Abuk struck Nhialic while pounding grain, he withdrew to the sky and the rope was cut, bringing sickness and death. It is folklore, not a historical account.",
+    "source": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100233107",
+    "label": "Oxford Reference"
+  },
+  "sites": [
+    {
+      "id": "ssd-sudd-wetlands",
+      "name": "Sudd wetlands",
+      "category": "Nature",
+      "text": "The Sudd is a large freshwater wetland proposed for UNESCO World Heritage recognition in South Sudan.",
+      "lat": 8.5,
+      "lng": 30.5,
+      "source": "https://whc.unesco.org/en/tentativelists/6276/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Sudd wetland was added to South Sudan's UNESCO Tentative List in 2017.",
+      "source": "https://whc.unesco.org/en/tentativelists/6276/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In Dinka tradition, Nhialic created the first people and the sky was once joined to earth by a rope.",
+      "source": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100233107",
+      "label": "Oxford Reference"
+    }
+  ]
+}

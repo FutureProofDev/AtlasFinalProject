@@ -1,0 +1,40 @@
+{
+  "tagline": "Tassili n'Ajjer: a window into Algeria's stories and landscapes.",
+  "intro": "Explore Algeria through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Tassili n'Ajjer enters the World Heritage record",
+    "text": "UNESCO inscribed Tassili n'Ajjer as a cultural World Heritage property in 1982, recognizing its significance in Algeria. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/179/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Kabyle Amazigh folklore",
+    "tradition": "Kabyle Amazigh folklore",
+    "text": "In a Kabyle telling of the rain-bringing Tislit n Anzar, a young woman is linked to the renewal of the land after drought; the story connects seasonal rain with community life. It is folklore, not a historical account.",
+    "source": "https://journals.openedition.org/encyclopedieberbere/2393?lang=en",
+    "label": "Encyclopedie Berbere"
+  },
+  "sites": [
+    {
+      "id": "dza-tassili-n-ajjer",
+      "name": "Tassili n'Ajjer",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Algeria, inscribed in 1982.",
+      "lat": 25.0,
+      "lng": 9.0,
+      "source": "https://whc.unesco.org/en/list/179/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Tassili n'Ajjer on the World Heritage List in 1982.",
+      "source": "https://whc.unesco.org/en/list/179/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In a Kabyle telling of the rain-bringing Tislit n Anzar, a young woman is linked to the renewal of the land after drought; the story connects seasonal rain with community life.",
+      "source": "https://journals.openedition.org/encyclopedieberbere/2393?lang=en",
+      "label": "Encyclopedie Berbere"
+    }
+  ]
+}

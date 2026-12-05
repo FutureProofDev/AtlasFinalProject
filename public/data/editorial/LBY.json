@@ -1,0 +1,40 @@
+{
+  "tagline": "Archaeological Site of Leptis Magna: a window into Libya's stories and landscapes.",
+  "intro": "Explore Libya through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Archaeological Site of Leptis Magna enters the World Heritage record",
+    "text": "UNESCO inscribed Archaeological Site of Leptis Magna as a cultural World Heritage property in 1982, recognizing its significance in Libya. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/183/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Amazigh folklore",
+    "tradition": "Amazigh folklore",
+    "text": "Amazigh rain stories, including versions of Tislit n Anzar, connect a bride figure with rainfall and renewal after drought. The narrative reflects the close relation between seasonal water and life in the region. It is folklore, not a historical account.",
+    "source": "https://journals.openedition.org/encyclopedieberbere/2393",
+    "label": "Encyclop'die berb're"
+  },
+  "sites": [
+    {
+      "id": "lby-archaeological-site-of-leptis-magna",
+      "name": "Archaeological Site of Leptis Magna",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Libya, inscribed in 1982.",
+      "lat": 32.638,
+      "lng": 14.29,
+      "source": "https://whc.unesco.org/en/list/183/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Archaeological Site of Leptis Magna on the World Heritage List in 1982.",
+      "source": "https://whc.unesco.org/en/list/183/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Amazigh rain stories, including versions of Tislit n Anzar, connect a bride figure with rainfall and renewal after drought.",
+      "source": "https://journals.openedition.org/encyclopedieberbere/2393",
+      "label": "Encyclop'die berb're"
+    }
+  ]
+}

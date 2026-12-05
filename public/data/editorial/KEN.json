@@ -1,0 +1,40 @@
+{
+  "tagline": "Sacred Mijikenda Kaya Forests: a window into Kenya's stories and landscapes.",
+  "intro": "Explore Kenya through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Sacred Mijikenda Kaya Forests enters the World Heritage record",
+    "text": "UNESCO inscribed Sacred Mijikenda Kaya Forests as a cultural World Heritage property in 2008, recognizing its significance in Kenya. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1231/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Kikuyu oral tradition",
+    "tradition": "Kikuyu oral tradition",
+    "text": "In a Kikuyu origin story, Gikuyu and Mumbi become the ancestors of the community and raise daughters whose descendants form its clans. The narrative explains identity and kinship, not documented genealogy. It is folklore, not a historical account.",
+    "source": "https://artsandculture.google.com/story/the-kikuyu-creation-story-national-museums-of-kenya/oQVx2wBiHdvOhw",
+    "label": "Google Arts & Culture / National Museums of Kenya"
+  },
+  "sites": [
+    {
+      "id": "ken-sacred-mijikenda-kaya-forests",
+      "name": "Sacred Mijikenda Kaya Forests",
+      "category": "Culture",
+      "text": "A UNESCO World Heritage property in Kenya, inscribed in 2008.",
+      "lat": 3.3,
+      "lng": 39.8,
+      "source": "https://whc.unesco.org/en/list/1231/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Sacred Mijikenda Kaya Forests on the World Heritage List in 2008.",
+      "source": "https://whc.unesco.org/en/list/1231/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In a Kikuyu origin story, Gikuyu and Mumbi become the ancestors of the community and raise daughters whose descendants form its clans.",
+      "source": "https://artsandculture.google.com/story/the-kikuyu-creation-story-national-museums-of-kenya/oQVx2wBiHdvOhw",
+      "label": "Google Arts & Culture / National Museums of Kenya"
+    }
+  ]
+}

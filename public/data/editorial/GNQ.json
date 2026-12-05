@@ -1,0 +1,40 @@
+{
+  "tagline": "Luba Crater: a window into Equatorial Guinea's stories and landscapes.",
+  "intro": "Explore Equatorial Guinea through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Equatorial Guinea updates its Tentative List",
+    "text": "Equatorial Guinea updated its UNESCO Tentative List on 14 April 2026, including the Luba Crater Scientific Reserve. This proposed natural site is distinct from an inscribed World Heritage property.",
+    "source": "https://whc.unesco.org/en/tentativelists/?action=listtentative&order=states&state=gq",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Ekang Mvet epic tradition",
+    "tradition": "Ekang Mvet epic tradition",
+    "text": "Mvet Oyeng performers sing epic stories while playing a stringed instrument, with the audience joining in. The tradition carries community history and values through performance. It is folklore, not a historical account.",
+    "source": "https://ich.unesco.org/en/RL/mvet-oyeng-musical-art-practices-and-skills-associated-with-the-ekang-community-02253",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "gnq-luba-crater-scientific-reserve",
+      "name": "Luba Crater Scientific Reserve",
+      "category": "Nature",
+      "text": "Luba Crater Scientific Reserve is one of Equatorial Guinea's proposed natural heritage sites on UNESCO's Tentative List.",
+      "lat": 3.35,
+      "lng": 8.5,
+      "source": "https://whc.unesco.org/en/tentativelists/?action=listtentative&order=states&state=gq"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Equatorial Guinea listed the Luba Crater Scientific Reserve among its proposed World Heritage sites in 2026.",
+      "source": "https://whc.unesco.org/en/tentativelists/?action=listtentative&order=states&state=gq",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Mvet Oyeng performers sing epic stories while playing a stringed instrument, with the audience joining in.",
+      "source": "https://ich.unesco.org/en/RL/mvet-oyeng-musical-art-practices-and-skills-associated-with-the-ekang-community-02253",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

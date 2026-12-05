@@ -1,0 +1,40 @@
+{
+  "tagline": "Historic Town of Grand-Bassam: a window into Ivory Coast's stories and landscapes.",
+  "intro": "Explore Ivory Coast through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Historic Town of Grand-Bassam enters the World Heritage record",
+    "text": "UNESCO inscribed Historic Town of Grand-Bassam as a cultural World Heritage property in 2012, recognizing its significance in Ivory Coast. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1322/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Baoule oral tradition",
+    "tradition": "Baoule oral tradition",
+    "text": "Baoule tradition tells of Queen Abla Pokou leading her people across a river; in the best-known version, her sacrifice enables the crossing. It is a foundational migration legend, not a historical account. It is folklore, not a historical account.",
+    "source": "https://www.ajol.info/index.php/akofena/article/view/342827",
+    "label": "Akofena: Revue scientifique"
+  },
+  "sites": [
+    {
+      "id": "civ-grand-bassam",
+      "name": "Historic Town of Grand-Bassam",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Ivory Coast, inscribed in 2012.",
+      "lat": 5.2,
+      "lng": -3.73,
+      "source": "https://whc.unesco.org/en/list/1322/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Historic Town of Grand-Bassam on the World Heritage List in 2012.",
+      "source": "https://whc.unesco.org/en/list/1322/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Baoule tradition tells of Queen Abla Pokou leading her people across a river; in the best-known version, her sacrifice enables the crossing.",
+      "source": "https://www.ajol.info/index.php/akofena/article/view/342827",
+      "label": "Akofena: Revue scientifique"
+    }
+  ]
+}

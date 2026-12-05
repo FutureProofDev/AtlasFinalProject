@@ -1,0 +1,40 @@
+{
+  "tagline": "Air and T'n'r' Natural Reserves: a window into Niger's stories and landscapes.",
+  "intro": "Explore Niger through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Air and T'n'r' Natural Reserves enters the World Heritage record",
+    "text": "UNESCO inscribed Air and T'n'r' Natural Reserves as a natural World Heritage property in 1991, recognizing its significance in Niger. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/573/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Tuareg oral tradition",
+    "tradition": "Tuareg oral tradition",
+    "text": "A Tuareg tale collected near Agadez follows Teshewa and uses the relationship between siblings to explore family obligations and social ties. Its details belong to an oral narrative tradition, not a historical chronicle. It is folklore, not a historical account.",
+    "source": "https://paris1.hal.science/halshs-01350707",
+    "label": "Universite Paris 1 Pantheon-Sorbonne"
+  },
+  "sites": [
+    {
+      "id": "ner-air-and-t-n-r-natural-reserves",
+      "name": "Air and T'n'r' Natural Reserves",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Niger, inscribed in 1991.",
+      "lat": 18.0,
+      "lng": 9.0,
+      "source": "https://whc.unesco.org/en/list/573/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Air and T'n'r' Natural Reserves on the World Heritage List in 1991.",
+      "source": "https://whc.unesco.org/en/list/573/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "A Tuareg tale collected near Agadez follows Teshewa and uses the relationship between siblings to explore family obligations and social ties.",
+      "source": "https://paris1.hal.science/halshs-01350707",
+      "label": "Universite Paris 1 Pantheon-Sorbonne"
+    }
+  ]
+}

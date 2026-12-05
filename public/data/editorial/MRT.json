@@ -1,0 +1,40 @@
+{
+  "tagline": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata: a window into Mauritania's stories and landscapes.",
+  "intro": "Explore Mauritania through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata enters the World Heritage record",
+    "text": "UNESCO inscribed Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata as a cultural World Heritage property in 1996, recognizing its significance in Mauritania. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/750/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Hassaniya oral poetry",
+    "tradition": "Hassaniya oral poetry",
+    "text": "Hassaniya oral poetry carries accounts of travel, kinship and desert life, often using memorable verse to preserve shared knowledge. The performances connect contemporary communities with older storytelling traditions. It is folklore, not a historical account.",
+    "source": "https://www.britannica.com/place/Mauritania",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "mrt-ancient-ksour-of-ouadane-chinguetti-tichitt-and-oualata",
+      "name": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Mauritania, inscribed in 1996.",
+      "lat": 20.46,
+      "lng": -12.36,
+      "source": "https://whc.unesco.org/en/list/750/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata on the World Heritage List in 1996.",
+      "source": "https://whc.unesco.org/en/list/750/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Hassaniya oral poetry carries accounts of travel, kinship and desert life, often using memorable verse to preserve shared knowledge.",
+      "source": "https://www.britannica.com/place/Mauritania",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Serengeti National Park: a window into Tanzania's stories and landscapes.",
+  "intro": "Explore Tanzania through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Serengeti National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Serengeti National Park as a natural World Heritage property in 1981, recognizing its significance in Tanzania. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/156/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Kaguru oral literature",
+    "tradition": "Kaguru oral literature",
+    "text": "In a Kaguru tale, a hungry mongoose asks a hare for help finding food; the hare devises a plan that lets the mongoose catch chickens. The story plays with friendship, appetite and cleverness. It is folklore, not a historical account.",
+    "source": "https://www.jstor.org/stable/pdf/40458882.pdf",
+    "label": "Journal of American Folklore, JSTOR"
+  },
+  "sites": [
+    {
+      "id": "tza-serengeti-national-park",
+      "name": "Serengeti National Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Tanzania, inscribed in 1981.",
+      "lat": -2.333,
+      "lng": 34.833,
+      "source": "https://whc.unesco.org/en/list/156/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Serengeti National Park on the World Heritage List in 1981.",
+      "source": "https://whc.unesco.org/en/list/156/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In a Kaguru tale, a hungry mongoose asks a hare for help finding food; the hare devises a plan that lets the mongoose catch chickens.",
+      "source": "https://www.jstor.org/stable/pdf/40458882.pdf",
+      "label": "Journal of American Folklore, JSTOR"
+    }
+  ]
+}

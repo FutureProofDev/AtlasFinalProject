@@ -1,0 +1,40 @@
+{
+  "tagline": "Twyfelfontein /Ui-//aes: a window into Namibia's stories and landscapes.",
+  "intro": "Explore Namibia through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Twyfelfontein /Ui-//aes enters the World Heritage record",
+    "text": "UNESCO inscribed Twyfelfontein /Ui-//aes as a cultural World Heritage property in 2007, recognizing its significance in Namibia. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1255/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from San folklore",
+    "tradition": "San folklore",
+    "text": "Kaggen, the praying mantis, is a creator and trickster in San stories. His transformations and mistakes show how the world can be shaped by both intention and chance. It is folklore, not a historical account.",
+    "source": "https://www.cambridge.org/core/books/structure-meaning-and-ritual-in-the-narratives-of-the-southern-san/kaggen-in-belief-and-ritual/45E480C3E25EE6C1C105824BDD2BAFAC",
+    "label": "Cambridge University Press"
+  },
+  "sites": [
+    {
+      "id": "nam-twyfelfontein",
+      "name": "Twyfelfontein /Ui-//aes",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Namibia, inscribed in 2007.",
+      "lat": -20.59,
+      "lng": 14.37,
+      "source": "https://whc.unesco.org/en/list/1255/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Twyfelfontein /Ui-//aes on the World Heritage List in 2007.",
+      "source": "https://whc.unesco.org/en/list/1255/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kaggen, the praying mantis, is a creator and trickster in San stories.",
+      "source": "https://www.cambridge.org/core/books/structure-meaning-and-ritual-in-the-narratives-of-the-southern-san/kaggen-in-belief-and-ritual/45E480C3E25EE6C1C105824BDD2BAFAC",
+      "label": "Cambridge University Press"
+    }
+  ]
+}

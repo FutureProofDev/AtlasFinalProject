@@ -1,0 +1,40 @@
+{
+  "tagline": "Koutammakou, the Land of the Batammariba: a window into Togo's stories and landscapes.",
+  "intro": "Explore Togo through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Koutammakou, the Land of the Batammariba enters the World Heritage record",
+    "text": "UNESCO inscribed Koutammakou, the Land of the Batammariba as a cultural World Heritage property in 2004, recognizing its significance in Togo. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1140/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Ewe oral tradition",
+    "tradition": "Ewe oral tradition",
+    "text": "Ewe stories about King Agokoli describe a harsh ruler and the people's eventual departure from Nots'. The account is remembered as a story of resistance and migration, rather than a fully documented chronicle. It is folklore, not a historical account.",
+    "source": "https://sankofalibrary.com/books/hogbetsotso-the-ewe-odyssey-of-freedom-from-notsie-and-the-genesis-of-a-festival-of-liberty",
+    "label": "Sankofa Digital Heritage Library"
+  },
+  "sites": [
+    {
+      "id": "tgo-koutammakou-the-land-of-the-batammariba",
+      "name": "Koutammakou, the Land of the Batammariba",
+      "category": "Culture",
+      "text": "A UNESCO World Heritage property in Togo, inscribed in 2004.",
+      "lat": 10.0,
+      "lng": 1.1,
+      "source": "https://whc.unesco.org/en/list/1140/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Koutammakou, the Land of the Batammariba on the World Heritage List in 2004.",
+      "source": "https://whc.unesco.org/en/list/1140/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Ewe stories about King Agokoli describe a harsh ruler and the people's eventual departure from Nots'.",
+      "source": "https://sankofalibrary.com/books/hogbetsotso-the-ewe-odyssey-of-freedom-from-notsie-and-the-genesis-of-a-festival-of-liberty",
+      "label": "Sankofa Digital Heritage Library"
+    }
+  ]
+}

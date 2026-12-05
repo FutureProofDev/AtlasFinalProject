@@ -1,0 +1,40 @@
+{
+  "tagline": "Ruins of Loropeni: a window into Burkina Faso's stories and landscapes.",
+  "intro": "Explore Burkina Faso through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Ruins of Loropeni enters the World Heritage record",
+    "text": "UNESCO inscribed Ruins of Loropeni as a cultural World Heritage property in 2009, recognizing its significance in Burkina Faso. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1225/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Mossi oral tradition",
+    "tradition": "Mossi oral tradition",
+    "text": "Mossi oral tradition remembers Princess Yennenga, a skilled horsewoman who left her father's kingdom and became an ancestor in the founding story of the Mossi. The tale is a cultural origin narrative, not a verified biography. It is folklore, not a historical account.",
+    "source": "https://ja3p.com/journal/article/view/88",
+    "label": "Journal Africain de Psychologie et Psychologie Pathologique"
+  },
+  "sites": [
+    {
+      "id": "bfa-ruins-of-lorop-ni",
+      "name": "Ruins of Loropeni",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Burkina Faso, inscribed in 2009.",
+      "lat": 10.316,
+      "lng": -3.533,
+      "source": "https://whc.unesco.org/en/list/1225/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Ruins of Loropeni on the World Heritage List in 2009.",
+      "source": "https://whc.unesco.org/en/list/1225/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Mossi oral tradition remembers Princess Yennenga, a skilled horsewoman who left her father's kingdom and became an ancestor in the founding story of the Mossi.",
+      "source": "https://ja3p.com/journal/article/view/88",
+      "label": "Journal Africain de Psychologie et Psychologie Pathologique"
+    }
+  ]
+}

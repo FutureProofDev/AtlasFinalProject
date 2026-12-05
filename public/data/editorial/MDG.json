@@ -1,0 +1,40 @@
+{
+  "tagline": "Tsingy de Bemaraha Strict Nature Reserve: a window into Madagascar's stories and landscapes.",
+  "intro": "Explore Madagascar through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Tsingy de Bemaraha Strict Nature Reserve enters the World Heritage record",
+    "text": "UNESCO inscribed Tsingy de Bemaraha Strict Nature Reserve as a natural World Heritage property in 1990, recognizing its significance in Madagascar. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/494/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Malagasy Ibonia epic",
+    "tradition": "Malagasy Ibonia epic",
+    "text": "Ibonia is a Malagasy epic hero whose story follows his birth, trials and quest to reunite with his destined bride. Oral versions combine adventure with ideas about courage and social order. It is folklore, not a historical account.",
+    "source": "https://edblogs.columbia.edu/worldepics/project/ibonia/",
+    "label": "Columbia University World Epics"
+  },
+  "sites": [
+    {
+      "id": "mdg-tsingy-de-bemaraha-strict-nature-reserve",
+      "name": "Tsingy de Bemaraha Strict Nature Reserve",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Madagascar, inscribed in 1990.",
+      "lat": -18.67,
+      "lng": 44.75,
+      "source": "https://whc.unesco.org/en/list/494/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Tsingy de Bemaraha Strict Nature Reserve on the World Heritage List in 1990.",
+      "source": "https://whc.unesco.org/en/list/494/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Ibonia is a Malagasy epic hero whose story follows his birth, trials and quest to reunite with his destined bride.",
+      "source": "https://edblogs.columbia.edu/worldepics/project/ibonia/",
+      "label": "Columbia University World Epics"
+    }
+  ]
+}

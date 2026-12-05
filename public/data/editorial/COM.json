@@ -1,0 +1,40 @@
+{
+  "tagline": "Mount Karthala: a window into Comoros's stories and landscapes.",
+  "intro": "Explore Comoros through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Mount Karthala joins the Tentative List",
+    "text": "The Comoros submitted Karthala National Park to UNESCO's Tentative List on 19 March 2026. The proposed site spans the slopes and summit of the active Karthala volcano.",
+    "source": "https://whc.unesco.org/en/tentativelists/6979/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Comorian oral tradition",
+    "tradition": "Comorian oral tradition",
+    "text": "In Comorian tales, Ibnasya is a man-eating djinn who disguises himself as a handsome stranger. The cunning-hero stories in which he appears turn danger into a test of wit. It is folklore, not a historical account.",
+    "source": "https://komori-iles.com/en/culture/contes-et-legendes.html",
+    "label": "Komori, Islands of the Comoros"
+  },
+  "sites": [
+    {
+      "id": "com-karthala-national-park",
+      "name": "Karthala National Park",
+      "category": "Nature",
+      "text": "Karthala National Park protects volcanic slopes, montane forest and habitats on Grande Comore.",
+      "lat": -11.75,
+      "lng": 43.37,
+      "source": "https://whc.unesco.org/en/tentativelists/6979/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Karthala National Park was submitted to UNESCO's Tentative List on 19 March 2026.",
+      "source": "https://whc.unesco.org/en/tentativelists/6979/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In Comorian tales, Ibnasya is a man-eating djinn who disguises himself as a handsome stranger.",
+      "source": "https://komori-iles.com/en/culture/contes-et-legendes.html",
+      "label": "Komori, Islands of the Comoros"
+    }
+  ]
+}

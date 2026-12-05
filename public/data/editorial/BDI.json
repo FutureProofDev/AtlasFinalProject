@@ -1,0 +1,40 @@
+{
+  "tagline": "Gishora Drum Sanctuary: a window into Burundi's stories and landscapes.",
+  "intro": "Explore Burundi through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Gishora Royal Residence enters UNESCO Tentative List",
+    "text": "UNESCO added the Gishora Royal Residence to Burundi's Tentative List on 3 February 2026. The site preserves the royal drum sanctuary and traditions associated with the annual sorghum-sowing ceremony.",
+    "source": "https://whc.unesco.org/en/tentativelists/6927/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Burundian royal oral tradition",
+    "tradition": "Burundian royal oral tradition",
+    "text": "The annual Muganuro ceremony marked the sowing of sorghum and renewed the king's authority. The dynastic Karyenda drum played a central role in the ritual. It is folklore, not a historical account.",
+    "source": "https://isidore.science/document/10.3406/jafr.1982.2127",
+    "label": "Journal des Africanistes"
+  },
+  "sites": [
+    {
+      "id": "bdi-gishora-drum-sanctuary",
+      "name": "Gishora Drum Sanctuary",
+      "category": "Culture",
+      "text": "Gishora is a royal residence and drum sanctuary on Burundi's UNESCO Tentative List.",
+      "lat": -3.321,
+      "lng": 29.958,
+      "source": "https://whc.unesco.org/en/tentativelists/6927/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO added the Gishora Royal Residence to Burundi's Tentative List in 2026.",
+      "source": "https://whc.unesco.org/en/tentativelists/6927/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The annual Muganuro ceremony marked the sowing of sorghum and renewed the king's authority.",
+      "source": "https://isidore.science/document/10.3406/jafr.1982.2127",
+      "label": "Journal des Africanistes"
+    }
+  ]
+}

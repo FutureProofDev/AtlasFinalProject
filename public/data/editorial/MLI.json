@@ -1,0 +1,40 @@
+{
+  "tagline": "Timbuktu: a window into Mali's stories and landscapes.",
+  "intro": "Explore Mali through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Timbuktu enters the World Heritage record",
+    "text": "UNESCO inscribed Timbuktu as a cultural World Heritage property in 1988, recognizing its significance in Mali. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/119/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Mande oral epic",
+    "tradition": "Mande oral epic",
+    "text": "The Epic of Sundiata tells of Sundiata Keita's rise from exile to leadership and the founding of the Mali Empire. Griots keep the story alive by adapting it in performance. It is folklore, not a historical account.",
+    "source": "https://www.britannica.com/topic/Sundiata-epic",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "mli-timbuktu",
+      "name": "Timbuktu",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Mali, inscribed in 1988.",
+      "lat": 16.77,
+      "lng": -3.01,
+      "source": "https://whc.unesco.org/en/list/119/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Timbuktu on the World Heritage List in 1988.",
+      "source": "https://whc.unesco.org/en/list/119/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Epic of Sundiata tells of Sundiata Keita's rise from exile to leadership and the founding of the Mali Empire.",
+      "source": "https://www.britannica.com/topic/Sundiata-epic",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

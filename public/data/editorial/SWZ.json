@@ -1,0 +1,40 @@
+{
+  "tagline": "Ngwenya Mine: a window into Eswatini's stories and landscapes.",
+  "intro": "Explore Eswatini through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Ngwenya Mines on the Tentative List",
+    "text": "Ngwenya Mines was added to Eswatini's UNESCO Tentative List on 31 December 2008. Archaeological evidence at the site indicates iron-ore mining activity dating back tens of thousands of years.",
+    "source": "https://whc.unesco.org/en/tentativelists/5421/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A Swazi warning about daytime tales",
+    "tradition": "Swazi oral folklore",
+    "text": "One Swazi belief warns that telling folktales during the day can make horns grow on the storyteller. In one account, tellers touch sticks to the head to ward off the danger. It is folklore, not a historical account.",
+    "source": "https://superstitionsmap.com/swazi-superstitions/",
+    "label": "Swazi folklore records"
+  },
+  "sites": [
+    {
+      "id": "swz-ngwenya-mine",
+      "name": "Ngwenya Mine",
+      "category": "History",
+      "text": "Ngwenya Mines is a proposed cultural heritage site on Eswatini's UNESCO Tentative List.",
+      "lat": -26.18,
+      "lng": 31.08,
+      "source": "https://whc.unesco.org/en/tentativelists/5421/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Ngwenya Mines was added to Eswatini's UNESCO Tentative List in 2008.",
+      "source": "https://whc.unesco.org/en/tentativelists/5421/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "One Swazi belief warns that telling folktales during the day can make horns grow on the storyteller.",
+      "source": "https://superstitionsmap.com/swazi-superstitions/",
+      "label": "Swazi folklore records"
+    }
+  ]
+}

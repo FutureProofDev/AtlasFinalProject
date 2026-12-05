@@ -1,0 +1,40 @@
+{
+  "tagline": "Island of Mozambique: a window into Mozambique's stories and landscapes.",
+  "intro": "Explore Mozambique through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Island of Mozambique enters the World Heritage record",
+    "text": "UNESCO inscribed Island of Mozambique as a cultural World Heritage property in 1991, recognizing its significance in Mozambique. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/599/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Zara the witch",
+    "tradition": "Mozambican Bantu oral storytelling",
+    "text": "The Mozambican short story Zara, a Feiticeira de Gara-Nkuwa follows a woman troubled by a cat that visits her, drawing on Bantu oral storytelling traditions. The tale connects the supernatural with everyday social life. It is folklore, not a historical account.",
+    "source": "https://periodicos2.uesb.br/folio/article/view/18187",
+    "label": "Folio: Revista de Letras"
+  },
+  "sites": [
+    {
+      "id": "moz-island-of-mozambique",
+      "name": "Island of Mozambique",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Mozambique, inscribed in 1991.",
+      "lat": -15.03,
+      "lng": 40.73,
+      "source": "https://whc.unesco.org/en/list/599/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Island of Mozambique on the World Heritage List in 1991.",
+      "source": "https://whc.unesco.org/en/list/599/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Mozambican short story Zara, a Feiticeira de Gara-Nkuwa follows a woman troubled by a cat that visits her, drawing on Bantu oral storytelling traditions.",
+      "source": "https://periodicos2.uesb.br/folio/article/view/18187",
+      "label": "Folio: Revista de Letras"
+    }
+  ]
+}

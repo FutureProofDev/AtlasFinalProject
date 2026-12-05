@@ -1,0 +1,40 @@
+{
+  "tagline": "Tiwai Island Wildlife Sanctuary: a window into Sierra Leone's stories and landscapes.",
+  "intro": "Explore Sierra Leone through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "The Gola-Tiwai Complex joins the World Heritage List",
+    "text": "UNESCO inscribed Tiwai Island Wildlife Sanctuary as a natural World Heritage property in 2025, recognizing its significance in Sierra Leone. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1746/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Mende oral tradition",
+    "tradition": "Mende oral tradition",
+    "text": "In Mende tradition, Ngewo is the creator, and stories describe the relationship between the spiritual world and human life. The narratives are shared as cultural teachings, not scientific accounts of creation. It is folklore, not a historical account.",
+    "source": "https://ehrafworldcultures.yale.edu/cultures/ff05/summary",
+    "label": "Yale Human Relations Area Files"
+  },
+  "sites": [
+    {
+      "id": "sle-tiwai-island-wildlife-sanctuary",
+      "name": "Tiwai Island Wildlife Sanctuary",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Sierra Leone, inscribed in 2025.",
+      "lat": 7.5,
+      "lng": -11.3,
+      "source": "https://whc.unesco.org/en/list/1746/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Gola-Tiwai Complex on the World Heritage List in 2025.",
+      "source": "https://whc.unesco.org/en/list/1746/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In Mende tradition, Ngewo is the creator, and stories describe the relationship between the spiritual world and human life.",
+      "source": "https://ehrafworldcultures.yale.edu/cultures/ff05/summary",
+      "label": "Yale Human Relations Area Files"
+    }
+  ]
+}

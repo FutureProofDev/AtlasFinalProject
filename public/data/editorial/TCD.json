@@ -1,0 +1,40 @@
+{
+  "tagline": "Lakes of Ounianga: a window into Chad's stories and landscapes.",
+  "intro": "Explore Chad through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Lakes of Ounianga enters the World Heritage record",
+    "text": "UNESCO inscribed Lakes of Ounianga as a natural World Heritage property in 2012, recognizing its significance in Chad. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1400/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Sara oral tradition",
+    "tradition": "Sara oral tradition",
+    "text": "The Sara people of southern Chad have a strong oral tradition, with stories passed on in their communities. These narratives carry social memory and values across generations. It is folklore, not a historical account.",
+    "source": "https://tchadmaculture.com/fr/ethnies/sara/",
+    "label": "Tchad Ma Culture"
+  },
+  "sites": [
+    {
+      "id": "tcd-lakes-of-ounianga",
+      "name": "Lakes of Ounianga",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Chad, inscribed in 2012.",
+      "lat": 19.05,
+      "lng": 20.5,
+      "source": "https://whc.unesco.org/en/list/1400/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Lakes of Ounianga on the World Heritage List in 2012.",
+      "source": "https://whc.unesco.org/en/list/1400/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Sara people of southern Chad have a strong oral tradition, with stories passed on in their communities.",
+      "source": "https://tchadmaculture.com/fr/ethnies/sara/",
+      "label": "Tchad Ma Culture"
+    }
+  ]
+}
