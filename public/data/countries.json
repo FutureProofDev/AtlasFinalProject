@@ -778,5 +778,9 @@
 {
     "name": "Vanuatu",
     "code": "VUT"
+},
+{
+    "name": "Antarctica",
+    "code": "ATA"
 }
 ]
