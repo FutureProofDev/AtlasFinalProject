@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient cities. Woven traditions. Stories of enduring heritage.",
+  "intro": "Explore Palestine through its ancient archaeological sites, historic cities and distinctive cultural traditions. Its heritage reflects thousands of years of settlement, religious history, craftsmanship and connections across the eastern Mediterranean.",
+  "history": {
+    "title": "The Palestinian Declaration of Independence in 1988",
+    "text": "On 15 November 1988, the Palestine Liberation Organization proclaimed the establishment of the State of Palestine through a Declaration of Independence announced in Algiers. The declaration became an important milestone in modern Palestinian history.",
+    "source": "https://digitallibrary.un.org/record/156091",
+    "label": "United Nations"
+  },
+  "culture": {
+    "title": "The intricate art of Palestinian embroidery",
+    "tradition": "Tatreez and traditional textile craftsmanship",
+    "text": "Palestinian embroidery, commonly known as tatreez, is a traditional craft involving intricate patterns stitched onto clothing using colourful threads. Designs often feature geometric shapes, flowers and other symbols, with patterns historically reflecting the region and community of the wearer. The practice is passed between generations and recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/01477",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "pse-jericho",
+      "name": "Ancient Jericho (Tell es-Sultan)",
+      "category": "Archaeology",
+      "text": "An archaeological site containing remains of one of the world's earliest known settled communities, including ancient walls, towers and evidence of thousands of years of human habitation.",
+      "lat": 31.8710,
+      "lng": 35.4440,
+      "source": "https://whc.unesco.org/en/list/1687/"
+    },
+    {
+      "id": "pse-bethlehem",
+      "name": "Church of the Nativity",
+      "category": "History",
+      "text": "A major Christian pilgrimage destination in Bethlehem, traditionally recognised as the birthplace of Jesus. The church contains important religious and architectural features dating back to the early centuries of Christianity.",
+      "lat": 31.7040,
+      "lng": 35.2075,
+      "source": "https://whc.unesco.org/en/list/1433/"
+    },
+    {
+      "id": "pse-battir",
+      "name": "Battir Cultural Landscape",
+      "category": "Nature",
+      "text": "A historic agricultural landscape featuring traditional stone terraces, ancient irrigation systems and cultivated fields that demonstrate generations of local farming knowledge.",
+      "lat": 31.7280,
+      "lng": 35.1260,
+      "source": "https://whc.unesco.org/en/list/1492/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Palestine has six properties inscribed on the UNESCO World Heritage List, including Ancient Jericho, Bethlehem, Hebron Old Town, Battir, Saint Hilarion Monastery and Sebastia.",
+      "source": "https://whc.unesco.org/en/statesparties/ps/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Palestinian embroidery was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2021.",
+      "source": "https://ich.unesco.org/en/RL/01477",
+      "label": "UNESCO"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Island wonders. Ancient temples. Traditions woven through generations.",
+  "intro": "Explore Indonesia through its volcanic landscapes, historic temples and diverse cultural traditions. As the world's largest archipelago, its thousands of islands are home to hundreds of ethnic groups and a rich variety of languages and customs.",
+  "history": {
+    "title": "Independence in 1945",
+    "text": "Indonesia proclaimed its independence from Dutch colonial rule on 17 August 1945. National leaders Sukarno and Mohammad Hatta announced the declaration, marking the beginning of the country's journey as an independent nation.",
+    "source": "https://www.indonesia.travel/gb/en/general-information/history",
+    "label": "Indonesia Travel"
+  },
+  "culture": {
+    "title": "The art of Indonesian batik",
+    "tradition": "Traditional textile craftsmanship",
+    "text": "Batik is a traditional Indonesian textile art that uses wax-resist dyeing to create intricate patterns on fabric. The designs often carry cultural meanings and are worn during everyday activities and important ceremonies. Indonesian batik is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/indonesian-batik-00170",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "idn-borobudur",
+      "name": "Borobudur Temple",
+      "category": "History",
+      "text": "A remarkable ninth-century Buddhist monument in Central Java, featuring multiple levels of stone terraces, hundreds of Buddha statues and intricate carved relief panels.",
+      "lat": -7.6079,
+      "lng": 110.2038,
+      "source": "https://whc.unesco.org/en/list/592/"
+    },
+    {
+      "id": "idn-komodo",
+      "name": "Komodo National Park",
+      "category": "Nature",
+      "text": "A protected island landscape famous for the Komodo dragon, the world's largest living lizard, as well as diverse marine ecosystems and rugged coastal scenery.",
+      "lat": -8.5500,
+      "lng": 119.4800,
+      "source": "https://whc.unesco.org/en/list/609/"
+    },
+    {
+      "id": "idn-prambanan",
+      "name": "Prambanan Temple Compounds",
+      "category": "Architecture",
+      "text": "A collection of ninth-century Hindu temples in Java, known for their tall stone structures and detailed carvings depicting stories from Hindu epics.",
+      "lat": -7.7520,
+      "lng": 110.4915,
+      "source": "https://whc.unesco.org/en/list/642/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Indonesia has 10 UNESCO World Heritage properties, including six cultural sites and four natural sites.",
+      "source": "https://whc.unesco.org/en/statesparties/id/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Indonesian batik was added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2009.",
+      "source": "https://ich.unesco.org/en/RL/indonesian-batik-00170",
+      "label": "UNESCO"
+    }
+  ]
+}

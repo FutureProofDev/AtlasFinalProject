@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Caucasus mountains. Ancient churches. Harmonies that endure.",
+  "intro": "Explore Georgia through its medieval monasteries, mountain villages and distinctive cultural traditions. Located at the crossroads of Europe and Asia, the country has a rich heritage shaped by centuries of history, religion and craftsmanship.",
+  "history": {
+    "title": "Restoring independence in 1991",
+    "text": "Georgia restored its independence from the Soviet Union on 9 April 1991. This followed an earlier declaration of independence on 26 May 1918, when the country established the Democratic Republic of Georgia.",
+    "source": "https://ge.honorary-consul.bg/en/georgia/history/",
+    "label": "Honorary Consulate of Georgia"
+  },
+  "culture": {
+    "title": "The harmony of Georgian polyphonic singing",
+    "tradition": "Traditional Georgian music",
+    "text": "Georgian polyphonic singing is a traditional form of music in which several vocal parts are performed together. Different regions have their own styles, and the songs are traditionally associated with celebrations, religious ceremonies and everyday activities. UNESCO recognises this tradition as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "geo-mtskheta",
+      "name": "Historical Monuments of Mtskheta",
+      "category": "History",
+      "text": "A collection of historic religious monuments in Georgia's former capital, including Jvari Monastery and Svetitskhoveli Cathedral. Mtskheta became an important centre of Christianity in the country.",
+      "lat": 41.842,
+      "lng": 44.720,
+      "source": "https://whc.unesco.org/en/list/708/"
+    },
+    {
+      "id": "geo-gelati",
+      "name": "Gelati Monastery",
+      "category": "Architecture",
+      "text": "A medieval monastery founded by King David IV in the 12th century. It became an important centre of religious learning, scholarship and artistic achievement.",
+      "lat": 42.294,
+      "lng": 42.768,
+      "source": "https://whc.unesco.org/en/list/710/"
+    },
+    {
+      "id": "geo-svaneti",
+      "name": "Upper Svaneti",
+      "category": "Culture",
+      "text": "A mountainous region known for its traditional villages and distinctive medieval defensive tower houses, which reflect centuries of local architecture and community life.",
+      "lat": 42.916,
+      "lng": 43.016,
+      "source": "https://whc.unesco.org/en/list/709/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Georgia has four UNESCO World Heritage properties: Gelati Monastery, the Historical Monuments of Mtskheta, Upper Svaneti and the Colchic Rainforests and Wetlands.",
+      "source": "https://whc.unesco.org/en/statesparties/ge/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Georgian alphabet has three historical writing systems: Mkhedruli, Asomtavruli and Nuskhuri. Their living cultural tradition is recognised by UNESCO.",
+      "source": "https://ich.unesco.org/en/RL/living-culture-of-three-writing-systems-of-the-georgian-alphabet-01205",
+      "label": "UNESCO"
+    }
+  ]
+}

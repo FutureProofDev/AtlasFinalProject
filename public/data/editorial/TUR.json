@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient empires. Timeless architecture. Cultures connecting continents.",
+  "intro": "Explore Türkiye through its historic cities, archaeological treasures and distinctive cultural traditions. Its heritage reflects the influence of ancient Anatolian civilisations, the Byzantine Empire, the Ottoman Empire and its position between Europe and Asia.",
+  "history": {
+    "title": "The establishment of the Republic of Türkiye in 1923",
+    "text": "On 29 October 1923, the Republic of Türkiye was proclaimed following the collapse of the Ottoman Empire. Mustafa Kemal Atatürk became its first president, beginning a period of major political and social reforms.",
+    "source": "https://www.ktb.gov.tr/EN-103908/history-of-the-republic.html",
+    "label": "Republic of Türkiye Ministry of Culture and Tourism"
+  },
+  "culture": {
+    "title": "The traditional art of Turkish coffee",
+    "tradition": "Coffee preparation and hospitality",
+    "text": "Turkish coffee is prepared by slowly brewing finely ground coffee in a special pot, traditionally called a cezve. It is commonly served during social gatherings, celebrations and visits, often accompanied by conversation and hospitality. Its preparation and cultural traditions are recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "tur-hagia-sophia",
+      "name": "Historic Areas of Istanbul",
+      "category": "History",
+      "text": "A collection of historic districts containing major monuments from the Byzantine and Ottoman periods, including Hagia Sophia, the Blue Mosque and Topkapi Palace. The area reflects Istanbul's importance as a centre of political, religious and cultural exchange.",
+      "lat": 41.0086,
+      "lng": 28.9802,
+      "source": "https://whc.unesco.org/en/list/356/"
+    },
+    {
+      "id": "tur-cappadocia",
+      "name": "Göreme National Park and the Rock Sites of Cappadocia",
+      "category": "Nature",
+      "text": "A remarkable landscape of volcanic rock formations, underground settlements and rock-cut churches. Communities shaped homes and places of worship into the soft rock, creating a distinctive cultural landscape.",
+      "lat": 38.6431,
+      "lng": 34.8289,
+      "source": "https://whc.unesco.org/en/list/357/"
+    },
+    {
+      "id": "tur-ephesus",
+      "name": "Ephesus",
+      "category": "Archaeology",
+      "text": "An ancient Greek and Roman city known for its monumental buildings, including the Library of Celsus and the Great Theatre. It was an important centre of trade, religion and urban life in the ancient Mediterranean.",
+      "lat": 37.9390,
+      "lng": 27.3410,
+      "source": "https://whc.unesco.org/en/list/1018/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Türkiye has 22 properties on UNESCO's World Heritage List, reflecting its extensive archaeological, architectural and cultural heritage.",
+      "source": "https://whc.unesco.org/en/statesparties/tr",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Turkish coffee culture and tradition was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2013.",
+      "source": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+      "label": "UNESCO"
+    }
+  ]
+}

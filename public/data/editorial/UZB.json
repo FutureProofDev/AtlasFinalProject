@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Silk Road cities. Turquoise domes. Centuries of craftsmanship.",
+  "intro": "Explore Uzbekistan through its historic trading cities, Islamic architecture and traditional crafts. Its heritage reflects centuries of cultural exchange along the Silk Road and the influence of Persian, Turkic and Central Asian civilisations.",
+  "history": {
+    "title": "Uzbekistan's independence in 1991",
+    "text": "On 31 August 1991, Uzbekistan declared independence following the dissolution of the Soviet Union. The country officially became an independent republic on 1 September 1991, which is celebrated annually as Independence Day.",
+    "source": "https://www.britannica.com/place/Uzbekistan/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The traditional art of Shashmaqom",
+    "tradition": "Classical Central Asian music",
+    "text": "Shashmaqom is a traditional musical genre combining instrumental compositions, vocal performances and poetry. It developed in the historic cities of Central Asia and is shared by Uzbek and Tajik communities. UNESCO recognises it as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/shashmaqom-00089",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "uzb-samarkand",
+      "name": "Samarkand – Crossroad of Cultures",
+      "category": "History",
+      "text": "One of the most important historic Silk Road cities, known for its monumental Islamic architecture, including Registan Square, mosques and mausoleums. It flourished as a major cultural and commercial centre.",
+      "lat": 39.6540,
+      "lng": 66.9750,
+      "source": "https://whc.unesco.org/en/list/603/"
+    },
+    {
+      "id": "uzb-bukhara",
+      "name": "Historic Centre of Bukhara",
+      "category": "History",
+      "text": "A remarkably preserved historic city featuring mosques, madrasas, minarets and traditional trading structures. For centuries, Bukhara was an important centre of Islamic learning and Silk Road commerce.",
+      "lat": 39.7747,
+      "lng": 64.4286,
+      "source": "https://whc.unesco.org/en/list/602/"
+    },
+    {
+      "id": "uzb-itchan",
+      "name": "Itchan Kala",
+      "category": "Culture",
+      "text": "The walled inner city of Khiva, featuring traditional houses, mosques, madrasas and impressive city gates. Its preserved architecture offers a glimpse into life in a historic Central Asian trading settlement.",
+      "lat": 41.3783,
+      "lng": 60.3590,
+      "source": "https://whc.unesco.org/en/list/543/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Uzbekistan has seven properties on UNESCO's World Heritage List, including Samarkand, Bukhara and Itchan Kala.",
+      "source": "https://whc.unesco.org/en/statesparties/uz/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Shashmaqom is a musical tradition shared by Uzbekistan and Tajikistan and was recognised by UNESCO in 2003.",
+      "source": "https://ich.unesco.org/en/RL/shashmaqom-00089",
+      "label": "UNESCO"
+    }
+  ]
+}

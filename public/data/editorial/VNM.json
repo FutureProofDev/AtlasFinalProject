@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient towns. Living traditions. Landscapes shaped by history.",
+  "intro": "Explore Vietnam through its historic cities, traditional performing arts and remarkable natural landscapes. Its heritage reflects centuries of dynasties, trade, agriculture and cultural exchange across Southeast Asia.",
+  "history": {
+    "title": "Vietnam's declaration of independence in 1945",
+    "text": "On 2 September 1945, Ho Chi Minh proclaimed the independence of the Democratic Republic of Vietnam in Hanoi, following the end of Japanese occupation. The declaration became a defining moment in Vietnam's modern history.",
+    "source": "https://www.britannica.com/event/August-Revolution",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The tradition of Quan họ folk singing",
+    "tradition": "Traditional Vietnamese folk music",
+    "text": "Quan họ is a traditional form of Vietnamese folk singing associated with the Bắc Ninh region. Performers traditionally sing in pairs, exchanging verses in a musical dialogue that often explores themes of love, friendship and community. UNESCO recognised the tradition as intangible cultural heritage in 2009.",
+    "source": "https://ich.unesco.org/en/RL/quan-ho-bac-ninh-folk-songs-00183",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "vnm-hoi-an",
+      "name": "Hoi An Ancient Town",
+      "category": "History",
+      "text": "A remarkably preserved trading port that flourished between the fifteenth and nineteenth centuries. Its historic buildings reflect a blend of Vietnamese, Chinese, Japanese and European architectural influences.",
+      "lat": 15.8801,
+      "lng": 108.3380,
+      "source": "https://whc.unesco.org/en/list/948/"
+    },
+    {
+      "id": "vnm-hue",
+      "name": "Complex of Hué Monuments",
+      "category": "History",
+      "text": "The former imperial capital of Vietnam, featuring palaces, temples, royal tombs and defensive structures associated with the Nguyễn Dynasty. The complex reflects the country's royal history and architectural traditions.",
+      "lat": 16.4637,
+      "lng": 107.5909,
+      "source": "https://whc.unesco.org/en/list/678/"
+    },
+    {
+      "id": "vnm-ha-long",
+      "name": "Ha Long Bay",
+      "category": "Nature",
+      "text": "A spectacular coastal landscape featuring thousands of limestone islands and rock formations rising from emerald waters. Its geological features and natural beauty make it one of Vietnam's best-known destinations.",
+      "lat": 20.9101,
+      "lng": 107.1839,
+      "source": "https://whc.unesco.org/en/list/672/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Vietnam has nine properties on UNESCO's World Heritage List: six cultural properties, two natural properties and one mixed cultural and natural property.",
+      "source": "https://whc.unesco.org/en/statesparties/vn",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Quan họ Bắc Ninh folk songs were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2009.",
+      "source": "https://ich.unesco.org/en/RL/quan-ho-bac-ninh-folk-songs-00183",
+      "label": "UNESCO"
+    }
+  ]
+}

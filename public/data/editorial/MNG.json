@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Endless steppes. Nomadic traditions. The legacy of an empire.",
+  "intro": "Explore Mongolia through its vast grasslands, ancient archaeological sites and enduring nomadic traditions. Its history reflects the influence of the Mongol Empire and centuries of pastoral life across Central Asia.",
+  "history": {
+    "title": "The Mongol Empire",
+    "text": "In the early thirteenth century, Temujin united Mongol tribes and was proclaimed Genghis Khan in 1206. He established the Mongol Empire, which expanded across large parts of Asia and Europe under his successors.",
+    "source": "https://www.britannica.com/biography/Genghis-Khan",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The celebration of Naadam",
+    "tradition": "Traditional Mongolian festival",
+    "text": "Naadam is a major Mongolian festival featuring three traditional competitions: wrestling, horse racing and archery. These activities reflect the country's nomadic heritage and are celebrated through community gatherings and national festivities. UNESCO recognises Naadam as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/naadam-mongolian-traditional-festival-00395",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "mng-orkhon",
+      "name": "Orkhon Valley Cultural Landscape",
+      "category": "History",
+      "text": "A historic landscape containing archaeological remains of successive nomadic empires, including the ancient Mongol capital of Karakorum and the Erdene Zuu Monastery.",
+      "lat": 47.5570,
+      "lng": 102.8310,
+      "source": "https://whc.unesco.org/en/list/1081/"
+    },
+    {
+      "id": "mng-karakorum",
+      "name": "Erdene Zuu Monastery",
+      "category": "Culture",
+      "text": "One of Mongolia's oldest surviving Buddhist monasteries, founded in the sixteenth century near the ruins of Karakorum. Its temples and surrounding walls reflect the country's Buddhist heritage.",
+      "lat": 47.1970,
+      "lng": 102.8440,
+      "source": "https://whc.unesco.org/en/list/1081/"
+    },
+    {
+      "id": "mng-altai",
+      "name": "Mongolian Altai Petroglyphs",
+      "category": "Archaeology",
+      "text": "An archaeological landscape containing thousands of ancient rock carvings depicting wildlife, hunting scenes and the lives of early communities in the Altai Mountains.",
+      "lat": 48.3940,
+      "lng": 89.5150,
+      "source": "https://whc.unesco.org/en/list/1382/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mongolia has seven UNESCO World Heritage properties, including cultural landscapes, archaeological sites and natural reserves.",
+      "source": "https://whc.unesco.org/en/statesparties/mn",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Orkhon Valley was once an important centre of successive nomadic empires and contains the remains of Karakorum, the capital of the Mongol Empire.",
+      "source": "https://whc.unesco.org/en/list/1081/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Persian grandeur. Timeless poetry. Art shaped by centuries.",
+  "intro": "Explore Iran through its ancient Persian landmarks, traditional craftsmanship and rich literary heritage. Its history reflects the achievements of powerful empires and centuries of contributions to architecture, philosophy, science and the arts.",
+  "history": {
+    "title": "The establishment of the Islamic Republic in 1979",
+    "text": "Following the 1979 Iranian Revolution, the Islamic Republic of Iran was proclaimed on 1 April 1979 after a national referendum. This marked a major turning point in the country's modern political history.",
+    "source": "https://www.marines.mil/portals/1/Publications/Iran%20Profile.pdf",
+    "label": "Library of Congress Federal Research Division"
+  },
+  "culture": {
+    "title": "The artistry of Persian carpet weaving",
+    "tradition": "Traditional textile craftsmanship",
+    "text": "Persian carpet weaving is a traditional craft passed down through generations. In Fars, artisans use wool, natural dyes and intricate patterns inspired by their surroundings and nomadic lifestyles. The traditional skills of carpet weaving in Fars are recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/traditional-skills-of-carpet-weaving-in-fars-00382",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "irn-persepolis",
+      "name": "Persepolis",
+      "category": "History",
+      "text": "The ceremonial capital of the ancient Achaemenid Empire, founded by Darius I in the sixth century BCE. Its monumental staircases, columns and palace ruins reflect the achievements of ancient Persian civilisation.",
+      "lat": 29.9352,
+      "lng": 52.8916,
+      "source": "https://whc.unesco.org/en/list/114/"
+    },
+    {
+      "id": "irn-naqsh",
+      "name": "Naqsh-e Jahan Square",
+      "category": "Architecture",
+      "text": "A grand historic square in Isfahan surrounded by important Safavid-era buildings, including the Shah Mosque, Ali Qapu Palace and Sheikh Lotfollah Mosque.",
+      "lat": 32.6575,
+      "lng": 51.6775,
+      "source": "https://whc.unesco.org/en/list/115/"
+    },
+    {
+      "id": "irn-golestan",
+      "name": "Golestan Palace",
+      "category": "History",
+      "text": "A historic royal palace complex in Tehran known for its decorative tilework, mirror mosaics and blend of traditional Persian and European architectural influences.",
+      "lat": 35.6804,
+      "lng": 51.4200,
+      "source": "https://whc.unesco.org/en/list/1422/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Iran has 30 properties inscribed on the UNESCO World Heritage List, including cultural and natural sites.",
+      "source": "https://whc.unesco.org/en/statesparties/ir/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Traditional Fars carpet weaving uses natural dyes and distinctive patterns, with skills passed from one generation to another through practical training.",
+      "source": "https://ich.unesco.org/en/RL/traditional-skills-of-carpet-weaving-in-fars-00382",
+      "label": "UNESCO"
+    }
+  ]
+}

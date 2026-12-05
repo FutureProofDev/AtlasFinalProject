@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Desert cities. Silk Road heritage. Timeless craftsmanship.",
+  "intro": "Explore Turkmenistan through its ancient trading settlements, traditional crafts and striking desert landscapes. Its heritage reflects centuries of Central Asian trade, Persian cultural influences and nomadic traditions.",
+  "history": {
+    "title": "Turkmenistan's independence in 1991",
+    "text": "On 27 October 1991, Turkmenistan declared independence following the dissolution of the Soviet Union. The country became an independent republic in Central Asia, with Ashgabat as its capital.",
+    "source": "https://tile.loc.gov/storage-services/master/frd/copr/Turkmenistan.pdf",
+    "label": "Library of Congress"
+  },
+  "culture": {
+    "title": "The traditional art of Turkmen carpet weaving",
+    "tradition": "Handwoven textile craftsmanship",
+    "text": "Turkmen carpet weaving is a traditional craft involving handwoven wool textiles decorated with distinctive geometric patterns. Designs are associated with different Turkmen tribal communities, and carpets play an important role in cultural identity, family ceremonies and everyday life. UNESCO recognised the craft as intangible cultural heritage in 2019.",
+    "source": "https://ich.unesco.org/en/RL/gnawa-01486",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "tkm-merv",
+      "name": "Ancient Merv",
+      "category": "Archaeology",
+      "text": "The remains of an important ancient oasis city along the Silk Road. It developed into a major centre of trade, learning and culture, with archaeological remains spanning several historical periods.",
+      "lat": 37.6650,
+      "lng": 62.1750,
+      "source": "https://whc.unesco.org/en/list/886/"
+    },
+    {
+      "id": "tkm-kunya",
+      "name": "Kunya-Urgench",
+      "category": "History",
+      "text": "A historic settlement that was once an important centre of the Khwarazm region. Its surviving monuments include mausoleums, mosques and a tall brick minaret reflecting the architectural achievements of medieval Central Asia.",
+      "lat": 42.3270,
+      "lng": 59.1540,
+      "source": "https://whc.unesco.org/en/list/1199/"
+    },
+    {
+      "id": "tkm-nisa",
+      "name": "Parthian Fortresses of Nisa",
+      "category": "Archaeology",
+      "text": "The remains of an ancient Parthian royal centre near Ashgabat. Its archaeological ruins provide evidence of the Parthian Empire and its connections with major civilisations across the ancient world.",
+      "lat": 37.9500,
+      "lng": 58.2120,
+      "source": "https://whc.unesco.org/en/list/1242/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Turkmenistan has five properties on UNESCO's World Heritage List, including Ancient Merv, Kunya-Urgench and the Parthian Fortresses of Nisa.",
+      "source": "https://whc.unesco.org/en/statesparties/tm",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Traditional Turkmen carpet making was added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2019.",
+      "source": "https://ich.unesco.org/en/RL/gnawa-01486",
+      "label": "UNESCO"
+    }
+  ]
+}

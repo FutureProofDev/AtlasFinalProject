@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Desert heritage. Pearl-diving traditions. A union of seven emirates.",
+  "intro": "Explore the United Arab Emirates through its historic settlements, traditional crafts and desert landscapes. Its heritage reflects centuries of maritime trade, pearling, Bedouin traditions and cultural exchange along the Arabian Gulf.",
+  "history": {
+    "title": "The formation of the United Arab Emirates in 1971",
+    "text": "On 2 December 1971, six emirates — Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain and Fujairah — united to establish the United Arab Emirates. Ras Al Khaimah joined the federation in February 1972, completing the union of seven emirates.",
+    "source": "https://www.mofa.gov.ae/en/the-uae/history",
+    "label": "UAE Ministry of Foreign Affairs"
+  },
+  "culture": {
+    "title": "The tradition of the majlis",
+    "tradition": "Hospitality and community gatherings",
+    "text": "The majlis is a traditional gathering space where family members, guests and community leaders meet to exchange ideas, discuss important matters and strengthen social relationships. Guests are commonly welcomed with Arabic coffee and dates. The tradition reflects the importance of hospitality and community in Emirati society.",
+    "source": "https://ich.unesco.org/en/state/united-arab-emirates-AE",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "are-al-ain",
+      "name": "Cultural Sites of Al Ain",
+      "category": "History",
+      "text": "A collection of archaeological sites and oases that provide evidence of human settlement in the region over thousands of years. The area includes ancient tombs, irrigation systems, settlements and traditional palm groves.",
+      "lat": 24.2075,
+      "lng": 55.7447,
+      "source": "https://whc.unesco.org/en/list/1343/"
+    },
+    {
+      "id": "are-qasr-al-hosn",
+      "name": "Qasr Al Hosn",
+      "category": "History",
+      "text": "One of Abu Dhabi's oldest historic landmarks, originally built as a watchtower to protect a freshwater well. It later became the home of the ruling family and an important centre of government.",
+      "lat": 24.4810,
+      "lng": 54.3540,
+      "source": "https://qasralhosn.ae/"
+    },
+    {
+      "id": "are-hatta",
+      "name": "Hatta Heritage Village",
+      "category": "Culture",
+      "text": "A restored traditional mountain settlement featuring historic houses, watchtowers and a fort. It offers insight into traditional architecture and community life in the Hajar Mountains.",
+      "lat": 24.8020,
+      "lng": 56.1130,
+      "source": "https://www.visitdubai.com/en/places-to-visit/hatta-heritage-village"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The United Arab Emirates is a federation of seven emirates, with Abu Dhabi as its capital.",
+      "source": "https://u.ae/about-the-uae/fact-sheet",
+      "label": "UAE Government"
+    },
+    {
+      "text": "The UAE has three properties on UNESCO's World Heritage List: the Cultural Sites of Al Ain, Faya Palaeolandscape and Wadi Wurayah.",
+      "source": "https://whc.unesco.org/en/statesparties/ae/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

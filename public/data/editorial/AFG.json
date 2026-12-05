@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Mountain horizons. Ancient cities.",
+  "intro": "Explore Afghanistan through its  mountain landscapes, historic cities and rich cultural traditions. Its heritage reflects centuries of connections between Central Asia, South Asia and the Middle East.",
+  "history": {
+    "title": "Independence in 1919",
+    "text": "Afghanistan gained full independence in 1919 under Amir Amanullah Khan, ending British control over its foreign affairs.",
+    "source": "https://www.afghanistan-analysts.org/en/wp-content/uploads/sites/2/2024/08/UNMappingReportAfghanistan.pdf",
+    "label": "Afghanistan Analysts Network"
+  },
+  "culture": {
+    "title": "The sound of the rubab",
+    "tradition": "Traditional music and craftsmanship",
+    "text": "The rubab is a traditional string instrument closely associated with Afghan music. The art of crafting and playing the rubab is recognised by UNESCO as shared cultural heritage across Afghanistan, Iran, Tajikistan and Uzbekistan.",
+    "source": "https://ich.unesco.org/en-state/afghanistan-AF",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "afg-bamiyan",
+      "name": "Bamiyan Valley",
+      "category": "History",
+      "text": "A historic valley containing Buddhist monasteries, cave paintings and Islamic-era fortifications, reflecting centuries of cultural exchange.",
+      "lat": 34.84694,
+      "lng": 67.82525,
+      "source": "https://whc.unesco.org/en/list/208/"
+    },
+    {
+      "id": "afg-jam",
+      "name": "Minaret of Jam",
+      "category": "Architecture",
+      "text": "A 65-metre 12th-century minaret known for its intricate brickwork and decorative inscriptions, set in a remote mountain valley.",
+      "lat": 34.39642,
+      "lng": 64.51589,
+      "source": "https://whc.unesco.org/en/list/211/"
+    },
+    {
+      "id": "afg-herat",
+      "name": "Herat Citadel",
+      "category": "History",
+      "text": "A restored historic fortress overlooking Herat's old city, with a museum inside.",
+      "lat": 34.34606,
+      "lng": 62.18866,
+      "source": "https://afg.gov.af/places/herat-citadel"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Afghanistan has two UNESCO World Heritage properties: Bamiyan Valley and the Minaret and Archaeological Remains of Jam.",
+      "source": "https://whc.unesco.org/en/statesparties/af",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Minaret of Jam was built in 1194 and stands approximately 65 metres tall.",
+      "source": "https://whc.unesco.org/en/list/211/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

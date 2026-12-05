@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Cradle of civilisation. Ancient cities. Stories carved in stone.",
+  "intro": "Explore Iraq through the archaeological remains of Mesopotamia, historic religious landmarks and rich cultural traditions. Its land holds the legacy of ancient civilisations that helped shape writing, mathematics, law and urban life.",
+  "history": {
+    "title": "The birth of ancient Mesopotamian civilisation",
+    "text": "The region between the Tigris and Euphrates rivers became home to some of the world's earliest cities and organised societies. Ancient Mesopotamian communities developed early writing systems, including cuneiform, and made major contributions to administration, law and mathematics.",
+    "source": "https://www.britannica.com/place/Mesopotamia-historical-region-Asia",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The tradition of Iraqi maqam",
+    "tradition": "Traditional Iraqi music",
+    "text": "Iraqi maqam is a traditional form of vocal music performed using distinctive melodic patterns and poetic lyrics. Often accompanied by instruments such as the santur and joza, it has long been part of musical gatherings and cultural life in Baghdad.",
+    "source": "https://ich.unesco.org/en/RL/iraqi-maqam-00576",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "irq-babylon",
+      "name": "Babylon",
+      "category": "History",
+      "text": "The remains of one of the most famous cities of ancient Mesopotamia, known for its monumental architecture and its importance under rulers such as King Nebuchadnezzar II.",
+      "lat": 32.5364,
+      "lng": 44.4200,
+      "source": "https://whc.unesco.org/en/list/278/"
+    },
+    {
+      "id": "irq-ur",
+      "name": "Ur Archaeological Site",
+      "category": "Archaeology",
+      "text": "An ancient Sumerian city famous for its monumental ziggurat, a stepped temple structure that reflects the religious and architectural achievements of early Mesopotamian civilisation.",
+      "lat": 30.9626,
+      "lng": 46.1031,
+      "source": "https://whc.unesco.org/en/tentativelists/1467/"
+    },
+    {
+      "id": "irq-erbil",
+      "name": "Erbil Citadel",
+      "category": "History",
+      "text": "A historic settlement built on a large elevated mound, reflecting thousands of years of continuous occupation and traditional urban life.",
+      "lat": 36.1912,
+      "lng": 44.0092,
+      "source": "https://whc.unesco.org/en/list/1437/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The ancient Mesopotamian city of Ur was an important Sumerian urban centre and is associated with one of the earliest major temple complexes in the region.",
+      "source": "https://whc.unesco.org/en/tentativelists/1467/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Iraqi maqam is recognised by UNESCO as an important musical tradition that preserves the country's distinctive vocal and instrumental heritage.",
+      "source": "https://ich.unesco.org/en/RL/iraqi-maqam-00576",
+      "label": "UNESCO"
+    }
+  ]
+}

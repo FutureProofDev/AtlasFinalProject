@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient cities. Living crafts. Stories of the Silk Road.",
+  "intro": "Explore Syria through its ancient cities, historic monuments and traditional crafts. Its heritage reflects thousands of years of civilisation, trade, architecture and cultural exchange across the Middle East.",
+  "history": {
+    "title": "Syria's independence in 1946",
+    "text": "On 17 April 1946, the last French troops withdrew from Syria, marking the end of the French Mandate and the country's full independence. The date is commemorated annually as Evacuation Day.",
+    "source": "https://memory.loc.gov/master/frd/frdcstdy/sy/syriacountrystud00coll_0/syriacountrystud00coll_0.pdf",
+    "label": "Library of Congress"
+  },
+  "culture": {
+    "title": "The traditional craft of Syrian glassblowing",
+    "tradition": "Handcrafted glass production",
+    "text": "Traditional Syrian glassblowing involves heating glass and shaping it by hand into decorative objects such as vases, bowls and ornaments. The craft requires specialised skills passed between generations. UNESCO added traditional Syrian glassblowing to its List of Intangible Cultural Heritage in Need of Urgent Safeguarding in 2023.",
+    "source": "https://ich.unesco.org/en/state/syrian-arab-republic-SY",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "syr-damascus",
+      "name": "Ancient City of Damascus",
+      "category": "History",
+      "text": "One of the world's oldest continuously inhabited cities, featuring historic markets, religious monuments, traditional houses and architectural remains reflecting different periods of civilisation.",
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "source": "https://whc.unesco.org/en/list/20/"
+    },
+    {
+      "id": "syr-palmyra",
+      "name": "Ancient City of Palmyra",
+      "category": "Archaeology",
+      "text": "An ancient oasis city that became an important centre of trade connecting the Roman world with Persia, India and other regions. Its monumental ruins include temples, colonnades and ancient tombs.",
+      "lat": 34.5540,
+      "lng": 38.2660,
+      "source": "https://whc.unesco.org/en/list/23/"
+    },
+    {
+      "id": "syr-aleppo",
+      "name": "Ancient City of Aleppo",
+      "category": "History",
+      "text": "A historic trading city known for its citadel, traditional markets, mosques and centuries-old architecture. Its location made it an important centre along historic commercial routes.",
+      "lat": 36.1990,
+      "lng": 37.1620,
+      "source": "https://whc.unesco.org/en/list/21/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Syria has six properties on UNESCO's World Heritage List, including the ancient cities of Damascus, Aleppo and Bosra, and the archaeological site of Palmyra.",
+      "source": "https://whc.unesco.org/en/statesparties/sy",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Traditional Syrian glassblowing was added to UNESCO's List of Intangible Cultural Heritage in Need of Urgent Safeguarding in 2023.",
+      "source": "https://ich.unesco.org/en/state/syrian-arab-republic-SY",
+      "label": "UNESCO"
+    }
+  ]
+}

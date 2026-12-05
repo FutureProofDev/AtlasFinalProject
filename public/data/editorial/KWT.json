@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Arabian Gulf shores. Maritime heritage. Traditions of hospitality.",
+  "intro": "Explore Kuwait through its maritime history, traditional crafts and modern architectural landmarks. Its location along the Arabian Gulf helped shape a society built around pearl diving, fishing, shipbuilding and regional trade.",
+  "history": {
+    "title": "Independence in 1961",
+    "text": "Kuwait became fully independent on 19 June 1961, when Sheikh Abdullah Al-Salem Al-Sabah ended the 1899 protection agreement with Britain. This marked the beginning of Kuwait's modern sovereign state.",
+    "source": "https://e.gov.kw/sites/kgoenglish/Pages/Visitors/AboutKuwait/GoverningBodyOverView.aspx",
+    "label": "Kuwait Government Online"
+  },
+  "culture": {
+    "title": "The tradition of the Diwaniya",
+    "tradition": "Kuwaiti social gatherings",
+    "text": "The Diwaniya is a traditional social gathering where people meet to welcome guests, exchange ideas and discuss family and community matters. It plays an important role in Kuwaiti social life and helps pass cultural values and customs between generations. UNESCO recognised the practice as intangible cultural heritage in 2025.",
+    "source": "https://ich.unesco.org/en/RL/the-diwaniya-a-unifying-cultural-practice-in-kuwait-02281",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "kwt-towers",
+      "name": "Kuwait Towers",
+      "category": "Architecture",
+      "text": "A famous group of three towers overlooking the Arabian Gulf, recognised for their distinctive spherical water tanks and modern architectural design. They have become an important symbol of Kuwait City.",
+      "lat": 29.3892,
+      "lng": 48.0036,
+      "source": "https://www.e.gov.kw/"
+    },
+    {
+      "id": "kwt-failaka",
+      "name": "Failaka Island",
+      "category": "Archaeology",
+      "text": "An island containing archaeological remains from several ancient civilisations, including Bronze Age, Dilmun and Hellenistic settlements. Its history reflects thousands of years of maritime trade and cultural exchange.",
+      "lat": 29.4380,
+      "lng": 48.3300,
+      "source": "https://whc.unesco.org/en/tentativelists/6800/"
+    },
+    {
+      "id": "kwt-grand-mosque",
+      "name": "Grand Mosque of Kuwait",
+      "category": "Architecture",
+      "text": "One of Kuwait's most prominent religious landmarks, known for its large central dome, traditional Islamic architectural features and detailed interior decoration.",
+      "lat": 29.3765,
+      "lng": 47.9774,
+      "source": "https://www.e.gov.kw/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kuwait currently has no properties inscribed on UNESCO's World Heritage List, but it has six sites on the Tentative List, including Failaka Island and the Kuwait Towers.",
+      "source": "https://whc.unesco.org/en/statesparties/kw",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Traditional weaving of Al Sadu, a craft associated with Bedouin communities, was inscribed on UNESCO's Intangible Cultural Heritage list in 2025 as a shared tradition of Kuwait, Saudi Arabia and Qatar.",
+      "source": "https://ich.unesco.org/en/state/kuwait-KW",
+      "label": "UNESCO"
+    }
+  ]
+}

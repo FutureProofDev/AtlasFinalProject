@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient heritage. Historic coastlines. Stories across generations.",
+  "intro": "Explore Israel through its archaeological landmarks, historic cities and diverse cultural traditions. Its heritage reflects the influences of ancient civilisations, religious communities and modern architectural movements.",
+  "history": {
+    "title": "The establishment of the State of Israel in 1948",
+    "text": "On 14 May 1948, David Ben-Gurion proclaimed the establishment of the State of Israel. The declaration marked a major turning point in the modern history of the region.",
+    "source": "https://www.britannica.com/topic/Declaration-of-the-Establishment-of-the-State-of-Israel",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The revival of the Hebrew language",
+    "tradition": "Language and literature",
+    "text": "Hebrew has a long history as a language of religious texts, scholarship and literature. During the late nineteenth and early twentieth centuries, it underwent a major revival as a spoken everyday language and became central to modern Israeli public life.",
+    "source": "https://www.britannica.com/topic/Hebrew-language",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "isr-masada",
+      "name": "Masada",
+      "category": "History",
+      "text": "An ancient fortress and palace complex built by Herod the Great on a rocky plateau overlooking the Dead Sea. Its archaeological remains include palaces, fortifications and Roman siege works.",
+      "lat": 31.3156,
+      "lng": 35.3536,
+      "source": "https://whc.unesco.org/en/list/1040/"
+    },
+    {
+      "id": "isr-acre",
+      "name": "Old City of Acre",
+      "category": "History",
+      "text": "A historic Mediterranean port city containing remains of Crusader-era buildings and later Ottoman architecture, reflecting centuries of trade and cultural exchange.",
+      "lat": 32.9230,
+      "lng": 35.0686,
+      "source": "https://whc.unesco.org/en/list/1042/"
+    },
+    {
+      "id": "isr-white-city",
+      "name": "White City of Tel Aviv",
+      "category": "Architecture",
+      "text": "A collection of buildings in Tel Aviv designed in the International Style, including many influenced by the Bauhaus movement. The area illustrates the development of modern architecture during the twentieth century.",
+      "lat": 32.0750,
+      "lng": 34.7800,
+      "source": "https://whc.unesco.org/en/list/1096/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Israel has nine properties inscribed on the UNESCO World Heritage List, all classified as cultural heritage sites.",
+      "source": "https://whc.unesco.org/en/statesparties/il/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The White City of Tel Aviv was recognised by UNESCO in 2003 for its collection of modernist buildings and its importance in the development of twentieth-century architecture.",
+      "source": "https://whc.unesco.org/en/list/1096/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

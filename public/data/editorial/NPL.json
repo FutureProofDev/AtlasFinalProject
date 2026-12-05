@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Himalayan peaks. Sacred temples. Traditions of the mountains.",
+  "intro": "Explore Nepal through its ancient temples, Himalayan landscapes and diverse cultural traditions. Its heritage reflects centuries of Hindu and Buddhist traditions, historic kingdoms and communities shaped by life in the mountains.",
+  "history": {
+    "title": "The unification of Nepal",
+    "text": "In the eighteenth century, King Prithvi Narayan Shah of Gorkha brought several smaller kingdoms together, laying the foundation for modern Nepal. Kathmandu became the centre of the unified kingdom in 1768.",
+    "source": "https://www.britannica.com/place/Nepal/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The living tradition of Kumari",
+    "tradition": "Newar religious and cultural traditions",
+    "text": "The Kumari tradition involves the worship of a young girl believed to embody the Hindu goddess Taleju. The living goddess is an important part of Kathmandu's religious and cultural life, particularly during festivals such as Indra Jatra.",
+    "source": "https://ntb.gov.np/",
+    "label": "Nepal Tourism Board"
+  },
+  "sites": [
+    {
+      "id": "npl-kathmandu",
+      "name": "Kathmandu Valley",
+      "category": "Architecture",
+      "text": "A historic region containing seven groups of monuments, including royal squares, Hindu temples and Buddhist stupas that demonstrate Nepal's rich artistic and religious heritage.",
+      "lat": 27.7040,
+      "lng": 85.3070,
+      "source": "https://whc.unesco.org/en/list/121/"
+    },
+    {
+      "id": "npl-lumbini",
+      "name": "Lumbini",
+      "category": "History",
+      "text": "The birthplace of Siddhartha Gautama, the Buddha, and an important pilgrimage destination containing ancient monasteries, archaeological remains and the sacred Maya Devi Temple.",
+      "lat": 27.4690,
+      "lng": 83.2750,
+      "source": "https://whc.unesco.org/en/list/666/"
+    },
+    {
+      "id": "npl-sagarmatha",
+      "name": "Sagarmatha National Park",
+      "category": "Nature",
+      "text": "A spectacular Himalayan protected area that includes Mount Everest, deep valleys, glaciers and high-altitude ecosystems. It is also home to communities with longstanding Sherpa cultural traditions.",
+      "lat": 27.9881,
+      "lng": 86.9250,
+      "source": "https://whc.unesco.org/en/list/120/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Nepal has four UNESCO World Heritage properties: Kathmandu Valley, Lumbini, Chitwan National Park and Sagarmatha National Park.",
+      "source": "https://whc.unesco.org/en/statesparties/np/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Nepal is home to more than 125 ethnic groups and over 123 languages, reflecting its remarkable cultural and linguistic diversity.",
+      "source": "https://www.unesco.org/en/articles/launch-national-initiative-development-inventory-intangible-cultural-heritage-nepal",
+      "label": "UNESCO"
+    }
+  ]
+}

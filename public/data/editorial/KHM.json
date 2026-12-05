@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient temples. Khmer traditions. Stories of an empire.",
+  "intro": "Explore Cambodia through its remarkable temple complexes, traditional performing arts and historic cities. Its heritage reflects the influence of the Khmer Empire and centuries of cultural and religious development.",
+  "history": {
+    "title": "Independence from France in 1953",
+    "text": "Cambodia gained independence from French colonial rule on 9 November 1953, following a campaign led by King Norodom Sihanouk.",
+    "source": "https://www.britannica.com/place/Cambodia/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The elegance of Khmer classical dance",
+    "tradition": "Royal Ballet of Cambodia",
+    "text": "The Royal Ballet of Cambodia is a classical dance tradition known for its graceful movements, expressive hand gestures and elaborate costumes. Historically associated with the royal court, its performances bring Khmer legends and cultural values to life. UNESCO recognises it as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/royal-ballet-of-cambodia-00060",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "khm-angkor",
+      "name": "Angkor Archaeological Park",
+      "category": "History",
+      "text": "The remains of the Khmer Empire's former capital, featuring remarkable temples, reservoirs and ancient urban structures, including the famous Angkor Wat.",
+      "lat": 13.4125,
+      "lng": 103.8670,
+      "source": "https://whc.unesco.org/en/list/668/"
+    },
+    {
+      "id": "khm-preah-vihear",
+      "name": "Temple of Preah Vihear",
+      "category": "Architecture",
+      "text": "An impressive Khmer temple complex dedicated to Shiva, set on a mountain plateau overlooking the Cambodian plain.",
+      "lat": 14.3908,
+      "lng": 104.6803,
+      "source": "https://whc.unesco.org/en/list/1224/"
+    },
+    {
+      "id": "khm-sambor",
+      "name": "Sambor Prei Kuk",
+      "category": "Archaeology",
+      "text": "An ancient temple complex containing brick sanctuaries and sculptures from the pre-Angkorian Chenla period, when the city was known as Ishanapura.",
+      "lat": 12.8720,
+      "lng": 105.0370,
+      "source": "https://whc.unesco.org/en/list/1532/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Angkor served as the centre of the Khmer Empire for several centuries and contains temples, reservoirs and evidence of sophisticated urban planning.",
+      "source": "https://mcfa.gov.kh/world-heritage/angkor/",
+      "label": "Cambodia Ministry of Culture and Fine Arts"
+    },
+    {
+      "text": "Cambodia's UNESCO-recognised cultural traditions include shadow theatre, traditional martial arts known as Kun Lbokator, and the Royal Ballet.",
+      "source": "https://ich.unesco.org/en/country/kh",
+      "label": "UNESCO"
+    }
+  ]
+}

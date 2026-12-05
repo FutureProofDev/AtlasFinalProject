@@ -1,0 +1,59 @@
+
+{
+  "tagline": "River landscapes. Woven traditions. Stories of independence.",
+  "intro": "Explore Bangladesh through its historic archaeological sites, vibrant cultural traditions and remarkable river landscapes. Its identity is shaped by Bengali language, craftsmanship and a significant struggle for independence.",
+  "history": {
+    "title": "The birth of an independent Bangladesh",
+    "text": "Bangladesh declared independence on 26 March 1971 under the leadership of Sheikh Mujibur Rahman. A nine-month Liberation War followed, ending in victory on 16 December 1971.",
+    "source": "https://bdlaws.minlaw.gov.bd/act-details-367.html",
+    "label": "Laws of Bangladesh"
+  },
+  "culture": {
+    "title": "The intricate art of Jamdani weaving",
+    "tradition": "Traditional textile craftsmanship",
+    "text": "Jamdani is a traditional handloom weaving technique used to create finely patterned cotton textiles. The designs are woven directly into the fabric, and the craft is passed down through generations of skilled artisans. UNESCO recognises it as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/decisions/8.COM/8.4",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "bgd-sundarbans",
+      "name": "The Sundarbans",
+      "category": "Nature",
+      "text": "A vast mangrove forest shared by Bangladesh and India, known for its rich biodiversity and important coastal ecosystem.",
+      "lat": 21.9497,
+      "lng": 89.1833,
+      "source": "https://whc.unesco.org/en/list/798/"
+    },
+    {
+      "id": "bgd-bagerhat",
+      "name": "Historic Mosque City of Bagerhat",
+      "category": "Architecture",
+      "text": "A historic city containing remarkable Islamic monuments, including mosques and tombs built during the 15th century.",
+      "lat": 22.6602,
+      "lng": 89.7895,
+      "source": "https://whc.unesco.org/en/list/321/"
+    },
+    {
+      "id": "bgd-paharpur",
+      "name": "Somapura Mahavihara",
+      "category": "History",
+      "text": "The remains of a large Buddhist monastery at Paharpur, once an important centre of learning in the region.",
+      "lat": 25.0313,
+      "lng": 88.9769,
+      "source": "https://whc.unesco.org/en/list/322/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Bangladesh has three UNESCO World Heritage properties: the Sundarbans, the Historic Mosque City of Bagerhat and the Buddhist ruins at Paharpur.",
+      "source": "https://whc.unesco.org/en/statesparties/bd/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Bangladesh's UNESCO-recognised intangible cultural heritage includes Baul songs, Jamdani weaving, traditional Shital Pati weaving and the colourful Pahela Baishakh procession known as Mangal Shobhajatra.",
+      "source": "https://ich.unesco.org/en/state/bangladesh-BD",
+      "label": "UNESCO"
+    }
+  ]
+}

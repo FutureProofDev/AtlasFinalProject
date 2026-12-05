@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Golden temples. Ancient kingdoms. Traditions that thrive.",
+  "intro": "Explore Thailand through its historic cities, Buddhist heritage and traditional performing arts. Its culture reflects centuries of royal history, religious traditions, craftsmanship and regional influences.",
+  "history": {
+    "title": "The establishment of the Kingdom of Thailand in 1932",
+    "text": "In 1932, a political revolution ended Thailand's absolute monarchy and introduced a constitutional monarchy. The country, formerly known internationally as Siam, officially adopted the name Thailand in 1939.",
+    "source": "https://www.britannica.com/place/Thailand/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The traditional art of Khon",
+    "tradition": "Masked dance drama",
+    "text": "Khon is a traditional Thai masked dance drama that combines elaborate costumes, music, narration and carefully choreographed movements. Performances often portray stories from the Ramakien, Thailand's national epic. UNESCO recognised Khon as intangible cultural heritage in 2018.",
+    "source": "https://ich.unesco.org/en/RL/khon-masked-dance-drama-in-thailand-01385",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "tha-ayutthaya",
+      "name": "Historic City of Ayutthaya",
+      "category": "History",
+      "text": "The remains of the former capital of the Kingdom of Siam, which flourished as a major political, commercial and cultural centre from the fourteenth to eighteenth centuries. Its ruins include temples, palaces and monumental Buddhist structures.",
+      "lat": 14.3560,
+      "lng": 100.5670,
+      "source": "https://whc.unesco.org/en/list/576/"
+    },
+    {
+      "id": "tha-sukhothai",
+      "name": "Historic Town of Sukhothai",
+      "category": "History",
+      "text": "The remains of an early Thai kingdom known for its temples, monuments and distinctive artistic style. The site provides insight into the development of Thai art, architecture and political traditions.",
+      "lat": 17.0160,
+      "lng": 99.7040,
+      "source": "https://whc.unesco.org/en/list/574/"
+    },
+    {
+      "id": "tha-dongphayayen",
+      "name": "Dong Phayayen-Khao Yai Forest Complex",
+      "category": "Nature",
+      "text": "A large protected forest area featuring tropical forests, waterfalls and diverse wildlife. It provides important habitats for endangered species, including elephants and gibbons.",
+      "lat": 14.2000,
+      "lng": 102.0500,
+      "source": "https://whc.unesco.org/en/list/590/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Thailand has eight properties on UNESCO's World Heritage List, including five cultural sites and three natural sites.",
+      "source": "https://whc.unesco.org/en/statesparties/th/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Khon, Thailand's traditional masked dance drama, was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2018.",
+      "source": "https://ich.unesco.org/en/RL/khon-masked-dance-drama-in-thailand-01385",
+      "label": "UNESCO"
+    }
+  ]
+}
