@@ -1,0 +1,58 @@
+{
+  "tagline": "Ancient ruins. Hillside homes. Voices in harmony.",
+  "intro": "Explore Albania through ancient settlements, historic hillside towns and musical traditions passed between generations.",
+  "history": {
+    "title": "Many civilisations, one settlement",
+    "text": "Butrint developed through Greek, Roman and Byzantine periods. Its surviving buildings reveal how one settlement changed across centuries.",
+    "source": "https://whc.unesco.org/en/list/570/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Many voices, one song",
+    "tradition": "Albanian folk iso-polyphony",
+    "text": "In southern Albanian iso-polyphony, solo voices weave around a sustained choral drone. Songs accompany gatherings and important moments in community life.",
+    "source": "https://ich.unesco.org/en/lists?RL=00155",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "alb-butrint",
+      "name": "Butrint",
+      "category": "History",
+      "text": "Discover Greek, Roman and medieval remains in an archaeological landscape beside wetlands.",
+      "lat": 39.7456,
+      "lng": 20.0203,
+      "source": "https://whc.unesco.org/en/list/570/"
+    },
+    {
+      "id": "alb-berat",
+      "name": "Historic Berat",
+      "category": "History",
+      "text": "A hillside town whose castle, houses, churches and mosques reflect centuries of urban life.",
+      "lat": 40.7058,
+      "lng": 19.9522,
+      "source": "https://whc.unesco.org/en/list/569/"
+    },
+    {
+      "id": "alb-gjirokastra",
+      "name": "Historic Gjirokastra",
+      "category": "History",
+      "text": "Explore a fortified town known for distinctive stone houses and Ottoman-period architecture.",
+      "lat": 40.0758,
+      "lng": 20.1389,
+      "source": "https://whc.unesco.org/en/list/569/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Butrint was a Greek colony, a Roman city and a bishopric. One place holds traces of several different worlds.",
+      "source": "https://whc.unesco.org/en/list/570/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The steady background drone in Albanian iso-polyphony is produced by human voices.",
+      "source": "https://ich.unesco.org/en/lists?RL=00155",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}
