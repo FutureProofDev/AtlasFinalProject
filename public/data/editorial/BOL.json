@@ -1,0 +1,40 @@
+{
+  "tagline": "Capital of a pre-Inca empire. Stone gateways. The Andes at 3,800 metres.",
+  "intro": "Explore Bolivia through Tiwanaku, the centre of a powerful pre-Hispanic culture in the southern Andes. These highlights are a starting point, rather than a complete account of Bolivia's regions and peoples.",
+  "history": {
+    "title": "Tiwanaku, capital of a powerful empire",
+    "text": "Tiwanaku began as a small settlement and grew into a planned city between 400 and 900 AD. It was the capital of a powerful pre-Hispanic empire that dominated a large area of the southern Andes and beyond, and it reached its height between 500 and 900 AD.",
+    "source": "https://whc.unesco.org/en/list/567/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "New materials and new techniques",
+    "tradition": "Tiwanaku culture",
+    "text": "The Tiwanaku culture was known for new technologies and materials in architecture, pottery and textiles. UNESCO describes Tiwanaku as one of the most important pre-Inca urban sites of the Andean region.",
+    "source": "https://whc.unesco.org/en/list/567/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "bol-tiwanaku",
+      "name": "Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture",
+      "category": "History",
+      "text": "The archaeological centre of a major pre-Hispanic culture of the southern Andes.",
+      "lat": -16.555,
+      "lng": -68.6733,
+      "source": "https://whc.unesco.org/en/list/567/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Tiwanaku was inscribed on the World Heritage List in 2000 on cultural criteria (iii) and (iv).",
+      "source": "https://whc.unesco.org/en/decisions/2449",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The UNESCO/Japan Funds-in-Trust granted USD 870,000 for the preservation and conservation of Tiwanaku and the Akapana Pyramid.",
+      "source": "https://whc.unesco.org/en/soc/2845",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

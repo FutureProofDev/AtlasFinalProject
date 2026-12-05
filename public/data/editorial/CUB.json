@@ -1,0 +1,40 @@
+{
+  "tagline": "Baroque plazas. Harbour forts. A city that guarded the New World.",
+  "intro": "Explore Cuba through Old Havana, a colonial city centre and its fortifications on the Caribbean coast. These highlights are a starting point, rather than a complete account of Cuba's regions and cultures.",
+  "history": {
+    "title": "Havana, the great port of the Spanish West Indies",
+    "text": "Havana was founded in 1519 by the Spanish. In the second half of the 16th century it became the largest port in the region, and in the 18th century it developed the most complete dockyard in the New World.",
+    "source": "https://whc.unesco.org/en/list/204/bestpractice",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Arcades, balconies and wrought iron",
+    "tradition": "Havana's architectural heritage",
+    "text": "Old Havana keeps a mix of Baroque and neoclassical monuments, together with a harmonious ensemble of private houses with arcades, balconies, wrought-iron gates and interior patios.",
+    "source": "https://whc.unesco.org/en/list/204/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "cub-old-havana",
+      "name": "Old Havana and its Fortification System",
+      "category": "History",
+      "text": "The historic centre of Havana and its harbour fortifications, with five large plazas and a harmonious ensemble of colonial architecture.",
+      "lat": 23.1365,
+      "lng": -82.3521,
+      "source": "https://whc.unesco.org/en/list/204/bestpractice"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Old Havana and its Fortification System was inscribed on the UNESCO World Heritage List in 1982.",
+      "source": "https://whc.unesco.org/ES/list/204",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Old Havana's urban layout includes five large plazas.",
+      "source": "https://whc.unesco.org/en/list/204/bestpractice",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
