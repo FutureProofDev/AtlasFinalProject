@@ -1,0 +1,49 @@
+{
+  "tagline": "Highland wetlands. Ancient agriculture. Hundreds of voices.",
+  "intro": "Discover Papua New Guinea through its early agricultural landscapes, mountain valleys and rich cultural diversity. These entries serve as an entry point rather than capturing the full breadth of Melanesian life.",
+  "history": {
+    "title": "Early agriculture in the Wahgi Valley",
+    "text": "Archaeological evidence at Kuk Early Agricultural Site shows continuous cultivation and wetland drainage in the Papua New Guinea highlands stretching back thousands of years.",
+    "source": "https://whc.unesco.org/en/list/887/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Wantok ties and linguistic diversity",
+    "tradition": "Papua New Guinean community tradition",
+    "text": "Across hundreds of language groups and mountain-to-coast communities, kin and language networks—often expressed through wantok relationships—shape social life. This describes living cultural plurality rather than a single story.",
+    "source": "https://whc.unesco.org/en/statesparties/pg/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "png-kuk-swamp",
+      "name": "Kuk Early Agricultural Site",
+      "category": "History",
+      "text": "A 116-hectare wetland archaeological landscape in the Western Highlands preserving traces of early drainage and farming.",
+      "lat": -5.7833,
+      "lng": 144.3333,
+      "source": "https://whc.unesco.org/en/list/887/"
+    },
+    {
+      "id": "png-sepik-river",
+      "name": "Sepik River Basin",
+      "category": "Nature",
+      "text": "One of the longest river systems in Oceania, winding through floodplains, wetlands and forested lowlands.",
+      "lat": -4.2,
+      "lng": 144.5,
+      "source": "https://whc.unesco.org/en/statesparties/pg/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kuk Early Agricultural Site covers 116 hectares in the Western Highlands of Papua New Guinea.",
+      "source": "https://whc.unesco.org/en/list/887/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kuk Early Agricultural Site was inscribed on the UNESCO World Heritage List in 2008.",
+      "source": "https://whc.unesco.org/en/list/887/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

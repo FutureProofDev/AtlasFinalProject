@@ -1,0 +1,49 @@
+{
+  "tagline": "Phosphate plateau. Coastal ring. Compact island nation.",
+  "intro": "Discover Nauru through its raised limestone interior, coastal settlements and island heritage. These entries provide a starting point rather than a complete view of life on the island.",
+  "history": {
+    "title": "Independence and phosphate extraction",
+    "text": "Nauru became an independent republic on 31 January 1968, with 20th-century phosphate mining shaping its economy, landscape and rehabilitation efforts.",
+    "source": "https://whc.unesco.org/en/statesparties/nr/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "District clans and coastal community life",
+    "tradition": "Nauruan community tradition",
+    "text": "Social life in Nauru centers on family kinship, traditional districts and shared coastal spaces along the narrow fertile belt. This highlights everyday community heritage rather than a comprehensive record.",
+    "source": "https://whc.unesco.org/en/statesparties/nr/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "nru-command-ridge",
+      "name": "Command Ridge",
+      "category": "History",
+      "text": "A high point on Nauru featuring coastal views and historical remnants from World War II.",
+      "lat": -0.5477,
+      "lng": 166.9139,
+      "source": "https://whc.unesco.org/en/statesparties/nr/"
+    },
+    {
+      "id": "nru-anibare-bay",
+      "name": "Anibare Bay",
+      "category": "Nature",
+      "text": "A curved coastal bay on Nauru's eastern shore framed by coral reef and coastal vegetation.",
+      "lat": -0.525,
+      "lng": 166.95,
+      "source": "https://whc.unesco.org/en/statesparties/nr/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Nauru joined the UNESCO World Heritage Convention in October 2024 as a State Party.",
+      "source": "https://whc.unesco.org/en/statesparties/nr/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Nauru is a single-island nation in the southwestern Pacific located just south of the Equator.",
+      "source": "https://whc.unesco.org/en/statesparties/nr/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
