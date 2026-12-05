@@ -1,4 +1,5 @@
 <?php
+// Renders the login form and redirects already-authenticated users to the homepage.
 require_once __DIR__ . '/../includes/bootstrap.php';
 
 // Checking whether a user is already logged in

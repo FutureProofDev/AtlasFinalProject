@@ -1,4 +1,5 @@
 <?php
+// Shared JSON API setup, request validation, and response helpers.
 require_once __DIR__ . '/bootstrap.php';
 require_once __DIR__ . '/database.php';
 header('Content-Type: application/json; charset=utf-8');

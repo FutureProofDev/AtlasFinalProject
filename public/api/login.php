@@ -1,9 +1,11 @@
 <?php
-// Checks the email and password, then logs the user in.
+// Authenticates a POST request and starts a session for a valid account.
 
 require_once __DIR__ . '/../../includes/api.php';
+require_once __DIR__ . '/../../includes/rate_limit.php';
 
 require_method(array('POST'));
+check_attempts('login');
 
 if (current_user()) {
     json_response(array('error' => 'You are already logged in.'), 409);

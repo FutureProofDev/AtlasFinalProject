@@ -1,3 +1,4 @@
+// Connects the homepage country search and interactive globe to country navigation.
 (function () {
     'use strict';
 
@@ -36,7 +37,7 @@
     let loadPromise = null;
 
     function normalise(text) {
-        return text.normalise('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+        return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
     }
 
     function load() {
@@ -90,7 +91,7 @@
         if (results.length === 0) {
             const li = document.createElement('li');
             li.className = 'search__empty';
-            li.setAttribute('aria--disabled', 'true');
+            li.setAttribute('aria-disabled', 'true');
             li.setAttribute('role', 'option');
             li.textContent = 'No countries match"' + query + '"';
             list.append(li);
@@ -119,7 +120,7 @@
 
     function close() {
         list.hidden = true;
-        inner.setAttribute('aria-expanded', 'false');
+        input.setAttribute('aria-expanded', 'false');
         input.removeAttribute('aria-activedescendant');
         activeIndex = -1;
     }
@@ -131,6 +132,7 @@
         options.forEach((el, i) => el.setAttribute('aria-selected', String(i === activeIndex)));
         const active = options[activeIndex];
         input.setAttribute('aria-activedescendant', active.id);
+        if (globe) globe.focusCountry(results[activeIndex].code);
         active.scrollIntoView({ block: 'nearest' });
     }
 
@@ -138,10 +140,18 @@
     // Shared entry point
     window.AtlasLore = window.AtlasLore || {};
     window.AtlasLore.openCountry = function (code) {
+        if (!/^[A-Z]{3}$/.test(code)) return;     // only accept 3-letter codes
         window.location.href = '/country.php?code=' + encodeURIComponent(code);
     };
 
 
+    // Start Vlad's globe (index.php loads his scripts before this file)
+    let globe = null;
+    if (window.AtlasGlobe) {
+        globe = window.AtlasGlobe.init(document.getElementById('globe'), {
+            onSelect: (code) => window.AtlasLore.openCountry(code)
+        });
+    }
     // Event handlers
     input.addEventListener('focus', load);
 

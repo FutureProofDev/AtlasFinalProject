@@ -1,6 +1,7 @@
 <?php
+// Builds the homepage and loads the globe, search, and story-card experience.
 $pageDescription = 'Spin the globe and explore the history and mythology of every country.';
-$extraCss = ['/css/home.css'];
+$extraCss = ['/css/home.css', '/css/globe.css'];
 require __DIR__ . '/../includes/header.php';
 ?>
 
@@ -36,17 +37,29 @@ require __DIR__ . '/../includes/header.php';
     <h2 id="stories-title">Three places where the past is still loud</h2>
 
     <div class="stories__grid">
-      <a class="card story" href="/country.php?code=GHA">
+            <a class="card story" href="/country.php?code=GHA">
+        <img class="story__image"
+             src="/assets/images/gha/hero.jpg"
+             alt="Ghana"
+             loading="lazy">
         <span class="story__code">GHA</span>
         <h3>Ghana</h3>
         <p>Castles of the old Gold Coast, rainforest canopies, and a crater lake sacred to the Ashanti.</p>
       </a>
       <a class="card story" href="/country.php?code=GRC">
+        <img class="story__image"
+             src="/assets/images/grc/hero-grc.jpg"
+             alt="Greece"
+             loading="lazy">
         <span class="story__code">GRC</span>
         <h3>Greece</h3>
         <p>The Acropolis, Delphi (once thought the centre of the world) and the birthplace of the Olympics.</p>
       </a>
       <a class="card story" href="/country.php?code=JPN">
+        <img class="story__image"
+             src="/assets/images/jpn/hero-jpn.jpg"
+             alt="Japan"
+             loading="lazy">
         <span class="story__code">JPN</span>
         <h3>Japan</h3>
         <p>Takachiho, where legend says the sun goddess hid in a cave and the world went dark.</p>
@@ -56,6 +69,11 @@ require __DIR__ . '/../includes/header.php';
 </section>
 
 <?php
-// when i create home.js i will uncomment the next line
-$extraJs = ['/js/home.js'];
+
+$extraJs = [
+    '/js/vendor/d3.min.js',
+    '/js/canvas-globe.js',
+    '/js/globe.js',
+    '/js/home.js',
+];
 require __DIR__ . '/../includes/footer.php';

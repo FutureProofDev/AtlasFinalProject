@@ -1,6 +1,5 @@
 <?php
-// Login helpers
-// Uses bootstrap.php (for the session) and api.php (for json_responses)
+// Session authentication helpers for identifying users and enforcing login/CSRF checks.
 
 // Returns credentials of the logged in user
 function current_user(){
@@ -22,11 +21,11 @@ function require_user(){
 // Stops with a 403 error unless the request carries the right CSRF token
 function require_csrf(){
     $token = ' ';
-    if (isset($_SERVER['HTTPS_X_XSRF_TOKEN'])){
-        $token = $_SERVER['HTTPS_X_XSRF_TOKEN'];
+    if (isset($_SERVER['HTTP_X_CSRF_TOKEN'])){
+        $token = $_SERVER['HTTP_X_CSRF_TOKEN'];
     }
     if (!hash_equals($_SESSION['csrf'], $token)){
-        json_response(array('error' => 'Your security token has expired. Reload the page and try again,', 403));
+        json_response(array('error' => 'Your security token has expired. Reload the page and try again.'), 403);
     }
 }
 

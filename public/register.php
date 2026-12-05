@@ -1,4 +1,5 @@
 <?php
+// Renders the account-creation form and redirects authenticated users to the homepage.
 require_once __DIR__ . '/../includes/bootstrap.php';
 
 // User is already logged in so there is nothing to do here

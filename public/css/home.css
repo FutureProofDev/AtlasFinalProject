@@ -1,3 +1,4 @@
+/* Lays out the homepage globe, country search, story cards, and responsive hero. */
 .stage { 
     position: relative;
     min-height: 100svh; /* mobile friendly full height */
@@ -129,3 +130,47 @@ border-radius: var(--radius-pill); }
     color: var(--text-faint);
 }
 .story:hover .story__code {color: var(--text); }
+
+@media (min-width: 900px) {
+    .stage {
+        justify-items: end;
+        padding-right: max(1rem, calc((100% - var(--container)) / 2));
+    }
+    .stage__globe {
+        width: min(var(--globe-size), calc(100% - 25rem));
+    }
+}
+
+@media (max-width: 899px) {
+    .stage {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: var(--space-6);
+        padding-top: calc(var(--header-h) + var(--space-6));
+        padding-bottom: var(--space-12);
+    }
+    .stage__copy {
+        order: -1;
+        position: static;
+        transform: none;
+        width: min(100% - 2rem, 30rem);
+    }
+    .stage__globe {
+        width: min(92vw, 34rem);
+        flex: none;
+    }
+    .stage__hint {
+        position: static;
+    }
+}
+
+.story__image {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}

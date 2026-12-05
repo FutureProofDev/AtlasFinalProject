@@ -1,4 +1,5 @@
 <?php
+// Provides a reusable PDO connection using the private root-level database config.
 function database(): PDO {
     static $connection;
     if ($connection instanceof PDO) return $connection;

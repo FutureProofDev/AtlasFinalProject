@@ -1,5 +1,6 @@
 // Natalie: this is the only module that fetches country content.
 // Other members call these functions instead of duplicating fetch logic.
+// Fetches and normalizes country, boundary, image, and editorial data for the UI.
 
 async function readJSON(path) {
   const response = await fetch(path);
@@ -31,12 +32,20 @@ export function getCountries() {
         .map(record => {
           const code = record.code || record.cca3;
           const details = countryDetails[code] || {};
+          const name = typeof record.name === 'string'
+            ? record.name
+            : record.name?.common;
+          const capital = Array.isArray(record.capital)
+            ? record.capital.join(', ')
+            : record.capital;
 
           return {
             code,
-            name: record.name,
-            capital: details.capital || 'Not listed',
-            region: details.region || 'Not listed'
+            name,
+            capital: capital || details.capital || 'Not listed',
+            region: record.region || details.region || 'Not listed',
+            lat: record.lat ?? record.latlng?.[0] ?? null,
+            lng: record.lng ?? record.latlng?.[1] ?? null
           };
         })
         .filter(country => country.code && country.name)

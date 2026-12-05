@@ -1,4 +1,5 @@
 <?php
+// Loads local country/editorial data and resolves valid keys for saved items.
 function content_json(string $relative): array {
     $path = dirname(__DIR__) . '/public/data/' . $relative;
     return json_decode(file_get_contents($path), true, 512, JSON_THROW_ON_ERROR);
@@ -7,9 +8,20 @@ function resolve_saved_item(string $key): ?array {
     $records = content_json('countries.json');
     if (preg_match('/^country:([A-Z]{3})$/D', $key, $match)) {
         foreach ($records as $record) {
-            if (($record['cca3'] ?? '') === $match[1]) {
-                return ['key' => $key, 'country' => $match[1], 'type' => 'Country', 'name' => $record['name']['common']];
-            }
+            $code = $record['code'] ?? $record['cca3'] ?? '';
+
+                $name = is_array($record['name'] ?? null)
+                    ? ($record['name']['common'] ?? '')
+                    : ($record['name'] ?? '');
+
+                if ($code === $match[1] && $name !== '') {
+                    return [
+                        'key' => $key,
+                        'country' => $match[1],
+                        'type' => 'Country',
+                        'name' => $name
+                    ];
+}
         }
     }
     if (preg_match('/^site:[a-z0-9-]{1,80}$/D', $key)) {
