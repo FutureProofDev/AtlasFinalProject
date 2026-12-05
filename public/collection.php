@@ -2,13 +2,21 @@
 // Guards the saved-items page and assembles its collection and Lumi interface.
 require_once dirname(__DIR__) . '/includes/bootstrap.php';
 
+//visitors must log in before viewing an account's collection
+//if the user is not logged in, redirect them to the login page and include a returnTo parameter so they can be sent back to the collection page after logging in.
 if (!current_user()){ 
     header('Location: login.php?returnTo=collection.php');
     exit;
 }
+
+//page settings used by the shared header and footer
 $pageTitle    = 'My Collection';
 $bodyClass    = 'page-inner';
+
+//load styles for the collection rows and Lumi's fact card
 $extraCss     = ['/css/collection.css', '/css/lumi.css'];
+
+// collection.js is loaded as a module because it uses import statements.
 $extraModules = ['/js/collection.js'];   // Sowah is adding this to the footer
 require dirname(__DIR__) . '/includes/header.php';
 ?>
@@ -19,6 +27,8 @@ require dirname(__DIR__) . '/includes/header.php';
         <p class="eyebrow">Your personal atlas</p>
         <h1>My Collection</h1>
         <p>Saved to your account. Log in on another device to access the same collection.</p>
+
+        //javascript writes loading, empty and error messages here
         <p id="collection-status" role="status"></p>
         <div id="collection-list"></div>
     </section>
