@@ -78,32 +78,52 @@ def main():
     public_root = PUBLIC.resolve()
     for code in sorted(IMAGE_CODES & set(images)):
         hero = images[code].get("hero", {})
-        for field in ("src", "alt", "caption", "credit", "license", "source"):
-            if not isinstance(hero.get(field), str) or not hero[field].strip():
-                errors.append("%s hero is missing %s" % (code, field))
+        photo_sets = [("hero", hero)]
+        if code in AFRICAN_CODES:
+            sites = images[code].get("sites", {})
+            if len(sites) < 3:
+                errors.append("%s has fewer than 3 gallery images" % code)
+            if hero.get("src") in {
+                image.get("src") for image in sites.values() if isinstance(image, dict)
+            }:
+                errors.append("%s gallery duplicates its hero image" % code)
+            photo_sets.extend(
+                ("gallery image %s" % image_id, image)
+                for image_id, image in sites.items()
+            )
 
-        src = hero.get("src", "")
-        if not src.startswith("assets/images/places/"):
-            errors.append("%s hero is not a local country image" % code)
-        else:
-            path = (PUBLIC / src).resolve()
-            if public_root not in path.parents or not path.is_file():
-                errors.append("%s hero file is missing or outside public/" % code)
+        seen_sources = set()
+        for label, image in photo_sets:
+            for field in ("src", "alt", "caption", "credit", "license", "source"):
+                if not isinstance(image.get(field), str) or not image[field].strip():
+                    errors.append("%s %s is missing %s" % (code, label, field))
 
-        if not hero.get("source", "").startswith(
-            "https://commons.wikimedia.org/wiki/File:"
-        ):
-            errors.append("%s hero source is not a Wikimedia Commons file page" % code)
-        if hero.get("license") and hero["license"] not in hero.get("credit", ""):
-            errors.append("%s hero credit does not include its license" % code)
+            src = image.get("src", "")
+            if not src.startswith("assets/images/places/"):
+                errors.append("%s %s is not a local country image" % (code, label))
+            else:
+                path = (PUBLIC / src).resolve()
+                if public_root not in path.parents or not path.is_file():
+                    errors.append("%s %s file is missing or outside public/" % (code, label))
+
+            source = image.get("source", "")
+            if not source.startswith("https://commons.wikimedia.org/wiki/File:"):
+                errors.append("%s %s source is not a Wikimedia Commons file page" % (code, label))
+            elif label != "hero" and source in seen_sources:
+                errors.append("%s has duplicate gallery photo sources" % code)
+            seen_sources.add(source)
+
+            if image.get("license") and image["license"] not in image.get("credit", ""):
+                errors.append("%s %s credit does not include its license" % (code, label))
 
     if errors:
         print("\n".join("ERROR  " + error for error in errors))
         return 1
 
     print(
-        "Validated capitals and regions for 53 African countries and local, "
-        "attributed hero images for those countries plus Antarctica."
+        "Validated capitals and regions for 53 African countries; each has "
+        "three separately attributed local gallery photos. Antarctica also "
+        "has an attributed local hero image."
     )
     return 0
 

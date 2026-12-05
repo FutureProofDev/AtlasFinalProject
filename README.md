@@ -91,6 +91,9 @@ python tests/integration.py --skip-db
 php -l public/index.php
 ```
 
+The country media check verifies three separately attributed landmark photos
+in the gallery for each African country covered by the project.
+
 Database-backed account checks require a running PHP server and local MySQL setup:
 
 ```sh

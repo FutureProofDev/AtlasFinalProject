@@ -3568,6 +3568,30 @@
       "source": "https://commons.wikimedia.org/wiki/File:Lop%C3%A9_National_Park_river_panorama.jpg"
     }
   },
+  "GHA": {
+    "hero": {
+      "src": "assets/images/gha/hero.jpg",
+      "alt": "Ghana",
+      "caption": "Ghana"
+    },
+    "sites": {
+      "gha-cape": {
+        "src": "assets/images/gha/gha-cape.jpg",
+        "alt": "Cape Coast Castle in Ghana",
+        "caption": "Cape Coast Castle"
+      },
+      "gha-kakum": {
+        "src": "assets/images/gha/gha-kakum.jpg",
+        "alt": "Kakum National Park in Ghana",
+        "caption": "Kakum National Park"
+      },
+      "gha-bosomtwe": {
+        "src": "assets/images/gha/gha-bosomtwe.jpg",
+        "alt": "Lake Bosomtwe in Ghana",
+        "caption": "Lake Bosomtwe"
+      }
+    }
+  },
   "GIN": {
     "hero": {
       "src": "assets/images/places/gin.jpg",
