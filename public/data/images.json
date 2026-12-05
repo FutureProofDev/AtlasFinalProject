@@ -3941,33 +3941,5 @@
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Decorative_details_of_outer_wall_of_Nalatele_Ruins.jpg"
     }
-  },
-
-  "JPN": {
-    "hero": {
-      "src": "https://raw.githubusercontent.com/FutureProofDev/AtlasFinalProject/main/public/assets/images/jpn/hero-jpn.jpg",
-      "alt": "A photograph of Japan",
-      "caption": "Japan",
-      "credit": "Photograph credit: [add source]"
-    },
-    "sites": {
-      "jpn-amano": {
-        "src": "https://raw.githubusercontent.com/FutureProofDev/AtlasFinalProject/main/public/assets/images/jpn/jpn-amano.jpg",
-        "alt": "A photograph of Amano Iwato Shrine",
-        "caption": "Amano Iwato Shrine",
-        "credit": "Photograph credit: [add source]"
-      },
-      "jpn-takachiho": {
-        "src": "https://raw.githubusercontent.com/FutureProofDev/AtlasFinalProject/main/public/assets/images/jpn/jpn-takachiho.jpg",
-        "alt": "A photograph of Takachiho Gorge",
-        "caption": "Takachiho Gorge",
-        "credit": "Photograph credit: [add source]"
-      },
-      "jpn-yasukawara": {
-        "src": "https://raw.githubusercontent.com/FutureProofDev/AtlasFinalProject/main/public/assets/images/jpn/jpn-yasukawara.jpg",
-        "alt": "A photograph of Amano Yasukawara",
-        "caption": "Amano Yasukawara",
-        "credit": "Photograph credit: [add source]"
-      }
-    }
-}}
+  }
+}
