@@ -30,9 +30,12 @@ form.onsubmit = function ()
 };
 
 // After success, go back to the page they wanted, otherwise home
-function returnTarget()
-{
-    var match = window.location.search.match(/returnTo=([A-Za-z0-9_.]+)/);
-    if (match) return '/' + match[1];
+function returnTarget() {
+    var match = window.location.search.match(/returnTo=([^&]+)/);
+    if (match) {
+        var target = decodeURIComponent(match[1]);
+        // Only same-site pages, with an optional ?code=XXX. Stops open redirects.
+        if (/^[A-Za-z0-9_.]+(\?code=[A-Z]{3})?$/.test(target)) return '/' + target;
+    }
     return '/';
 }

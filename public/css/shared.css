@@ -11,7 +11,8 @@
     --grey-300: #b8b8b8;
     --grey-100: #ededed;
     --white: #ffffff;
-
+    --panel: var(--surface);
+    --muted: var(--text-muted);
     /* Functional colours: used ONLY for system feedback */
     --green: #6fcf97;
     --red: #ff6b6b;
@@ -423,3 +424,53 @@ a:hover {
 
 /* Stop the page auto scrolling on mobile */
 body.nav-open { overflow: hidden; }
+
+/* Buttons nobody gave a class to (save, remove...) get the ghost-pill look. */
+button:not([class]) {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-pill);
+    font: 500 var(--text-sm) var(--font-body);
+    cursor: pointer;
+    transition: background var(--speed) var(--ease), color var(--speed) var(--ease);
+}
+
+button:not([class]):not(:disabled):hover,
+button:not([class])[aria-pressed="true"] {
+    background: var(--text);
+    color: var(--on-accent);
+}
+
+button:not([class]):disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+select {
+    padding: var(--space-2) var(--space-4);
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    font: inherit;
+}
+
+select option {
+    background: var(--surface);
+    color: var(--text);
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    margin-top: var(--space-2);
+    font-size: var(--text-sm);
+    color: var(--text-faint);
+}

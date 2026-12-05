@@ -1,26 +1,16 @@
-
 <?php
 require_once dirname(__DIR__) . '/includes/bootstrap.php';
+
+$pageTitle    = 'Country';
+$bodyClass    = 'page-inner';
+$extraCss     = ['/css/country.css', '/css/lumi.css'];
+$extraModules = ['/js/country.js'];
+require dirname(__DIR__) . '/includes/header.php';
 ?>
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Country | Atlas &amp; Lore</title>
-  <link rel="stylesheet" href="css/shared.css">
-  <link rel="stylesheet" href="css/country.css">
-  <link rel="stylesheet" href="css/lumi.css">
-  <script type="module" src="js/country.js"></script>
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
 
-<?php require dirname(__DIR__) . '/includes/header.php'; ?>
-
-<main id="main" class="page-layout">
+<div class="page-layout">
   <article id="country-content">
-    <a href="index.php">Back to the globe</a>
+    <a href="/">Back to the globe</a>
     <p id="country-status" role="status">Loading this country…</p>
 
     <div id="country-details" hidden>
@@ -106,9 +96,6 @@ require_once dirname(__DIR__) . '/includes/bootstrap.php';
       <button id="next-fact">Another fact</button>
     </section>
   </aside>
-</main>
+</div>
 
 <?php require dirname(__DIR__) . '/includes/footer.php'; ?>
-
-</body>
-</html>

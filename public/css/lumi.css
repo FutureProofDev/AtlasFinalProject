@@ -1,51 +1,100 @@
-/* Styles Lumi's sticky prompt and expandable fact card. */
-.lumi{
-    position: sticky; top: 1rem;
+/* Lumi: sticky prompt and expandable fact card. Uses shared.css tokens. */
+
+.lumi {
+    position: sticky;
+    top: calc(var(--header-h) + 1rem);
+    /* sit below the fixed header */
 }
 
-.lumi-toggle{
+.lumi-toggle {
     width: 100%;
-    background: #07131f;
-    border-color: #07131f;
+    padding: var(--space-3) var(--space-4);
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-pill);
+    font: 600 var(--text-base) var(--font-body);
+    cursor: pointer;
+    transition: background var(--speed) var(--ease), color var(--speed) var(--ease);
 }
 
-.fact-card{
-    margin-top: 1rem;
-    padding: 1.4rem;
-    border-radius: 15px;
-    background: #b0c2d3;
-    color: #49394e;
+.lumi-toggle:hover {
+    background: var(--text);
+    color: var(--on-accent);
+}
+
+.fact-card {
+    margin-top: var(--space-4);
+    padding: var(--space-6);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-md);
+    color: var(--text);
     overflow-wrap: anywhere;
 }
 
-.fact-card .eyebrow{
-    color: #775b32; 
-}
-
-.fact-card a{
-    color: #775b32; 
-}
-
-.fact-card h2{
+.fact-card h2 {
     font-size: 1.6rem;
 }
 
-.close-button{
-    float: right; 
-    padding: 0 .45rem; 
-    border: 0; 
-    background: transparent; 
-    color: #49394e; 
-    font-size: 1.5rem; 
+.fact-card p {
+    color: var(--text-muted);
 }
 
-.fact-controls{
-    display: flex; 
-    justify-content: space-between; 
-    gap: 1rem; 
-    margin: 1rem 0; 
+.fact-card .eyebrow {
+    color: var(--text-faint);
+}
+
+#fact-text {
+    color: var(--text);
+}
+
+/* the main fact: brightest text */
+.fact-card a {
+    color: var(--text);
+}
+
+.close-button {
+    float: right;
+    padding: 0 .45rem;
+    border: 0;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.close-button:hover {
+    color: var(--text);
+}
+
+.fact-controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 1rem 0;
     font-size: .9rem;
 }
 
-@media (max-width: 900px) { .lumi { position: static; grid-row: 1; } }
+#next-fact {
+    padding: var(--space-2) var(--space-4);
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-pill);
+    font: inherit;
+    cursor: pointer;
+}
 
+#next-fact:hover {
+    background: var(--text);
+    color: var(--on-accent);
+}
+
+@media (max-width: 900px) {
+    .lumi {
+        position: static;
+        grid-row: 1;
+    }
+}
