@@ -1,0 +1,40 @@
+{
+  "tagline": "Paramaribo: a wooden colonial city on the Suriname River.",
+  "intro": "Explore Suriname through its historic capital. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Historic Inner City of Paramaribo enters the World Heritage record",
+    "text": "UNESCO inscribed the Historic Inner City of Paramaribo in 2002. The old town grew in the 17th and 18th centuries under Dutch colonial rule.",
+    "source": "https://whc.unesco.org/en/list/940/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A city built in wood",
+    "tradition": "Surinamese colonial heritage",
+    "text": "Paramaribo is known for wooden buildings that mix Dutch building traditions with local materials and methods. This describes recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/940/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "sur-paramaribo",
+      "name": "Historic Inner City of Paramaribo",
+      "category": "History",
+      "text": "A Dutch colonial town of wooden architecture on the Suriname River, inscribed in 2002.",
+      "lat": 5.852,
+      "lng": -55.2038,
+      "source": "https://whc.unesco.org/en/list/940/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Historic Inner City of Paramaribo on the World Heritage List in 2002.",
+      "source": "https://whc.unesco.org/en/list/940/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The old town is known for its wooden colonial architecture.",
+      "source": "https://whc.unesco.org/en/list/940/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

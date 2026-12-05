@@ -1,0 +1,40 @@
+{
+  "tagline": "Blue Mountains and Maroon history: a refuge of forest and freedom.",
+  "intro": "Explore Jamaica through its mountain forests and the history of the people who sheltered in them. This short guide pairs a documented place with its wider story, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Blue and John Crow Mountains enter the World Heritage record",
+    "text": "UNESCO inscribed the Blue and John Crow Mountains in 2015 as a mixed natural and cultural property in eastern Jamaica.",
+    "source": "https://whc.unesco.org/en/list/1356/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Maroon refuge in the mountains",
+    "tradition": "Maroon heritage",
+    "text": "The rugged mountains sheltered Maroons, people who escaped slavery and resisted colonial rule, and the landscape is tied to that history. This is a historical account, not folklore.",
+    "source": "https://whc.unesco.org/en/list/1356/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "jam-blue-john-crow-mountains",
+      "name": "Blue and John Crow Mountains",
+      "category": "Nature",
+      "text": "A mountain range in eastern Jamaica of forest, wildlife and Maroon history, inscribed in 2015.",
+      "lat": 18.0467,
+      "lng": -76.5833,
+      "source": "https://whc.unesco.org/en/list/1356/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Blue and John Crow Mountains on the World Heritage List in 2015.",
+      "source": "https://whc.unesco.org/en/list/1356/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The property is listed for both its natural and its cultural value.",
+      "source": "https://whc.unesco.org/en/list/1356/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

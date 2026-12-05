@@ -1,0 +1,40 @@
+{
+  "tagline": "Grenada: a small island with a long story.",
+  "intro": "Explore Grenada through its history and museum heritage. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Grenada becomes independent",
+    "text": "Grenada was ruled by France and later by Britain, and became an independent country on 7 February 1974.",
+    "source": "https://www.britannica.com/place/Grenada",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "A national museum in St George's",
+    "tradition": "Grenadian heritage",
+    "text": "The Grenada National Museum in St George's is dedicated to archaeology and history and houses the Grenada Historical Society. This describes recorded heritage, not folklore.",
+    "source": "https://www.britannica.com/place/Grenada",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "grd-st-georges",
+      "name": "St George's",
+      "category": "History",
+      "text": "The capital of Grenada, home to the national museum.",
+      "lat": 12.0561,
+      "lng": -61.7488,
+      "source": "https://www.britannica.com/place/Grenada"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Grenada is the southernmost island of the Lesser Antilles.",
+      "source": "https://www.britannica.com/place/Grenada",
+      "label": "Encyclopaedia Britannica"
+    },
+    {
+      "text": "Grenada gained independence from Britain in 1974.",
+      "source": "https://www.britannica.com/place/Grenada",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

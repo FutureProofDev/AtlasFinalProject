@@ -1,0 +1,40 @@
+{
+  "tagline": "Colonia del Sacramento: a contested river port with Portuguese roots.",
+  "intro": "Explore Uruguay through its colonial riverside town and a living musical tradition. This short guide pairs documented places with the stories around them, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Colonia del Sacramento enters the World Heritage record",
+    "text": "UNESCO inscribed the Historic Quarter of the City of Colonia del Sacramento in 1995. It is a colonial town on the Río de la Plata founded by the Portuguese.",
+    "source": "https://whc.unesco.org/en/list/747/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Candombe",
+    "tradition": "Afro Uruguayan tradition",
+    "text": "Candombe is a drumming and dance tradition developed by Afro Uruguayan communities, and UNESCO recognises it as intangible cultural heritage. It is a living practice, not a historical account.",
+    "source": "https://ich.unesco.org/en/RL/candombe-and-its-socio-cultural-space-a-community-practice-00182",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "ury-colonia-del-sacramento",
+      "name": "Historic Quarter of Colonia del Sacramento",
+      "category": "History",
+      "text": "A colonial riverside town on the Río de la Plata, inscribed in 1995.",
+      "lat": -34.4713,
+      "lng": -57.8442,
+      "source": "https://whc.unesco.org/en/list/747/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Historic Quarter of the City of Colonia del Sacramento on the World Heritage List in 1995.",
+      "source": "https://whc.unesco.org/en/list/747/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "UNESCO lists Candombe as intangible cultural heritage.",
+      "source": "https://ich.unesco.org/en/RL/candombe-and-its-socio-cultural-space-a-community-practice-00182",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Cocos Island and the painted oxcart: nature and craft in Costa Rica.",
+  "intro": "Explore Costa Rica through its protected nature and living crafts. This short guide pairs a documented place with a traditional practice, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Cocos Island National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Cocos Island National Park in 1997 and later extended it to include marine areas. It is an isolated Pacific island protected as a natural property.",
+    "source": "https://whc.unesco.org/en/list/820/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Oxherding and oxcart traditions",
+    "tradition": "Costa Rican rural tradition",
+    "text": "Costa Rica's oxherding and oxcart traditions link farming life, craft and community identity, and are recognised by UNESCO as intangible cultural heritage. It describes a living practice rather than a complete portrait of the country.",
+    "source": "https://ich.unesco.org/en/RL/oxherding-and-oxcart-traditions-in-costa-rica-00103",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "cri-cocos-island",
+      "name": "Cocos Island National Park",
+      "category": "Nature",
+      "text": "An isolated Pacific island and surrounding waters protected as a World Heritage property.",
+      "lat": 5.5283,
+      "lng": -87.0617,
+      "source": "https://whc.unesco.org/en/list/820/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Cocos Island National Park on the World Heritage List in 1997.",
+      "source": "https://whc.unesco.org/en/list/820/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "UNESCO recognises Costa Rica's oxherding and oxcart traditions as intangible cultural heritage.",
+      "source": "https://ich.unesco.org/en/RL/oxherding-and-oxcart-traditions-in-costa-rica-00103",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

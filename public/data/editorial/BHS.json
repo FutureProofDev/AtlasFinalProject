@@ -1,0 +1,40 @@
+{
+  "tagline": "Islands of first landfall and island arts.",
+  "intro": "Explore The Bahamas through its history and island arts. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Columbus lands in the Americas",
+    "text": "In 1492 Christopher Columbus made his first landfall in the Americas in The Bahamas. The islands later became a British colony and gained independence in 1973.",
+    "source": "https://www.britannica.com/place/The-Bahamas",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "Arts and crafts of The Bahamas",
+    "tradition": "Bahamian arts",
+    "text": "The Bahamas has a growing community of painters, sculptors, photographers and craftspeople, supported by institutions in Nassau. This describes living arts, not folklore.",
+    "source": "https://www.britannica.com/place/The-Bahamas",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "bhs-nassau",
+      "name": "Nassau",
+      "category": "History",
+      "text": "The capital on New Providence island, home to the Bahamas Historical Society and its museum.",
+      "lat": 25.048,
+      "lng": -77.3554,
+      "source": "https://www.britannica.com/place/The-Bahamas"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Bahamas became independent within the Commonwealth in 1973.",
+      "source": "https://www.britannica.com/place/The-Bahamas",
+      "label": "Encyclopaedia Britannica"
+    },
+    {
+      "text": "The Bahamas Historical Society in Nassau runs a museum and publishes a scholarly journal.",
+      "source": "https://www.britannica.com/place/The-Bahamas",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

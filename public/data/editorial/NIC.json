@@ -1,0 +1,49 @@
+{
+  "tagline": "León Viejo and León Cathedral: early colonial Nicaragua in stone.",
+  "intro": "Explore Nicaragua through two places from its colonial era. This short guide pairs documented sites with the story around them, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Ruins of León Viejo enter the World Heritage record",
+    "text": "UNESCO inscribed the Ruins of León Viejo in 2000. They are the remains of an early Spanish colonial settlement in Nicaragua.",
+    "source": "https://whc.unesco.org/en/list/613/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A cathedral in León",
+    "tradition": "Nicaraguan colonial heritage",
+    "text": "UNESCO inscribed the Cathedral of León in 2011 as an outstanding example of colonial religious architecture. This describes recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/1236/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "nic-leon-viejo",
+      "name": "Ruins of León Viejo",
+      "category": "History",
+      "text": "The remains of an early Spanish colonial town, inscribed in 2000.",
+      "lat": 12.47,
+      "lng": -86.58,
+      "source": "https://whc.unesco.org/en/list/613/"
+    },
+    {
+      "id": "nic-leon-cathedral",
+      "name": "Cathedral of León",
+      "category": "Culture",
+      "text": "A colonial cathedral in León, inscribed in 2011.",
+      "lat": 12.4358,
+      "lng": -86.8788,
+      "source": "https://whc.unesco.org/en/list/1236/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Ruins of León Viejo on the World Heritage List in 2000.",
+      "source": "https://whc.unesco.org/en/list/613/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "UNESCO inscribed the Cathedral of León on the World Heritage List in 2011.",
+      "source": "https://whc.unesco.org/en/list/1236/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

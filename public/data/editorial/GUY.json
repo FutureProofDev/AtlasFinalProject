@@ -1,0 +1,35 @@
+{
+  "tagline": "Guyana: rivers, rainforest and a mix of peoples.",
+  "intro": "Explore Guyana through its waterfalls and its peoples. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Independence in 1966",
+    "text": "Guyana became independent from Britain in 1966 and a republic in 1970.",
+    "source": "https://www.britannica.com/place/Guyana",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "A land of many peoples",
+    "tradition": "Guyanese heritage",
+    "text": "Guyana's population includes people of Indian, African and Indigenous descent. This describes recorded demography, not folklore.",
+    "source": "https://www.britannica.com/place/Guyana",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "guy-kaieteur-falls",
+      "name": "Kaieteur Falls",
+      "category": "Nature",
+      "text": "A famous waterfall on the Potaro River in the Guyanese rainforest.",
+      "lat": 5.1753,
+      "lng": -59.4811,
+      "source": "https://www.britannica.com/place/Guyana"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Guyana became independent in 1966.",
+      "source": "https://www.britannica.com/place/Guyana",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

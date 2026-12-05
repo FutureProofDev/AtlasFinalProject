@@ -1,0 +1,40 @@
+{
+  "tagline": "Jesuit missions in Paraguay: where two traditions met in stone.",
+  "intro": "Explore Paraguay through its Jesuit mission ruins. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Jesuit Missions enter the World Heritage record",
+    "text": "UNESCO inscribed the Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangué in 1993. They are ruins of 17th and 18th century mission settlements in southern Paraguay.",
+    "source": "https://whc.unesco.org/en/list/648/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Missions among the Guaraní",
+    "tradition": "Guaraní and Jesuit heritage",
+    "text": "The missions were planned settlements where Jesuit priests and Guaraní communities lived together, and their churches combined European and local building and artistic styles. This is a historical account, not folklore.",
+    "source": "https://whc.unesco.org/en/list/648/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "pry-jesuit-missions",
+      "name": "Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangué",
+      "category": "History",
+      "text": "Ruins of Jesuit mission towns in southern Paraguay, inscribed in 1993.",
+      "lat": -27.1417,
+      "lng": -55.6914,
+      "source": "https://whc.unesco.org/en/list/648/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangué on the World Heritage List in 1993.",
+      "source": "https://whc.unesco.org/en/list/648/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The property consists of two mission sites in southern Paraguay.",
+      "source": "https://whc.unesco.org/en/list/648/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

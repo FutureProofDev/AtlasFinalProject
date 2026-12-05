@@ -1,0 +1,40 @@
+{
+  "tagline": "Morne Trois Pitons: a volcanic forest wilderness in the Caribbean.",
+  "intro": "Explore Dominica through its volcanic mountain forests. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Morne Trois Pitons National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Morne Trois Pitons National Park in 1997 as a natural property. It protects a rugged volcanic landscape in the interior of Dominica.",
+    "source": "https://whc.unesco.org/en/list/814/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A protected wilderness",
+    "tradition": "Dominican heritage of conservation",
+    "text": "The park shows how an island's mountains, forest and volcanic features have been set aside for protection. This describes recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/814/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "dma-morne-trois-pitons",
+      "name": "Morne Trois Pitons National Park",
+      "category": "Nature",
+      "text": "A volcanic forest park in the interior of Dominica, inscribed in 1997.",
+      "lat": 15.3333,
+      "lng": -61.3333,
+      "source": "https://whc.unesco.org/en/list/814/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Morne Trois Pitons National Park on the World Heritage List in 1997.",
+      "source": "https://whc.unesco.org/en/list/814/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The park is listed as a natural property.",
+      "source": "https://whc.unesco.org/en/list/814/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

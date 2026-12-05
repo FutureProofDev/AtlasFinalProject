@@ -1,0 +1,40 @@
+{
+  "tagline": "Santo Domingo: where European settlement in the Americas began.",
+  "intro": "Explore the Dominican Republic through its earliest colonial city. This short guide pairs a documented place with its wider story, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Colonial City of Santo Domingo enters the World Heritage record",
+    "text": "UNESCO inscribed the Colonial City of Santo Domingo in 1990. It preserves the first European colonial city in the Americas, founded in the early colonial period.",
+    "source": "https://whc.unesco.org/en/list/526/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A city of firsts",
+    "tradition": "Dominican colonial heritage",
+    "text": "Santo Domingo's old quarter holds some of the earliest colonial buildings in the Americas, including religious and civic structures. This is recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/526/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "dom-colonial-santo-domingo",
+      "name": "Colonial City of Santo Domingo",
+      "category": "History",
+      "text": "The first European colonial city in the Americas, inscribed in 1990.",
+      "lat": 18.4736,
+      "lng": -69.8836,
+      "source": "https://whc.unesco.org/en/list/526/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Colonial City of Santo Domingo on the World Heritage List in 1990.",
+      "source": "https://whc.unesco.org/en/list/526/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The property is described by UNESCO as the first European colonial city in the Americas.",
+      "source": "https://whc.unesco.org/en/list/526/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

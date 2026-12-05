@@ -1,0 +1,40 @@
+{
+  "tagline": "Brimstone Hill: a fortress built to guard a sugar island.",
+  "intro": "Explore Saint Kitts and Nevis through its hilltop fortress. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Brimstone Hill Fortress enters the World Heritage record",
+    "text": "UNESCO inscribed Brimstone Hill Fortress National Park in 1999. The fortress was built by the British and enslaved Africans in the 17th and 18th centuries.",
+    "source": "https://whc.unesco.org/en/list/910/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Building a fortress in the age of sugar",
+    "tradition": "Kittitian heritage",
+    "text": "Brimstone Hill belongs to the era of European rivalry over Caribbean sugar colonies, and its construction relied on enslaved labour. This is a historical account, not folklore.",
+    "source": "https://whc.unesco.org/en/list/910/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "kna-brimstone-hill",
+      "name": "Brimstone Hill Fortress National Park",
+      "category": "History",
+      "text": "A British colonial hilltop fortress overlooking the coast of Saint Kitts, inscribed in 1999.",
+      "lat": 17.3436,
+      "lng": -62.8147,
+      "source": "https://whc.unesco.org/en/list/910/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Brimstone Hill Fortress National Park on the World Heritage List in 1999.",
+      "source": "https://whc.unesco.org/en/list/910/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The fortress is a British military complex built on a hill in Saint Kitts.",
+      "source": "https://whc.unesco.org/en/list/910/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
