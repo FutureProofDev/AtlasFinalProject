@@ -1,0 +1,49 @@
+{
+  "tagline": "Glacial fjords. Volcanic peaks. Ancestral ties to the land.",
+  "intro": "Discover New Zealand through its alpine and volcanic landscapes, native wildlife and Māori cultural connections to nature. These entries highlight key places rather than capturing every story across Aotearoa.",
+  "history": {
+    "title": "Early treaty history at Waitangi",
+    "text": "Meetings between Māori chiefs and British representatives at Waitangi in the 1830s and 1840s shaped New Zealand's constitutional history, following the 1835 Declaration of Independence.",
+    "source": "https://whc.unesco.org/en/statesparties/nz/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Sacred peaks of Tongariro",
+    "tradition": "Māori cultural tradition",
+    "text": "In Māori tradition, the volcanic peaks of Tongariro National Park hold deep spiritual significance and express the connection between people and the natural environment. This reflects cultural and spiritual heritage rather than a secular chronicle.",
+    "source": "https://whc.unesco.org/en/list/421/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "nzl-tongariro",
+      "name": "Tongariro National Park",
+      "category": "Culture",
+      "text": "A mixed cultural and natural World Heritage park featuring active volcanoes, alpine terrain and sacred Māori peaks.",
+      "lat": -39.2776,
+      "lng": 175.5686,
+      "source": "https://whc.unesco.org/en/list/421/"
+    },
+    {
+      "id": "nzl-te-wahipounamu",
+      "name": "Te Wahipounamu – South West New Zealand",
+      "category": "Nature",
+      "text": "A vast southwestern landscape of glacial fjords, steep cliffs, ancient beech forests and native birds including the kea and takahē.",
+      "lat": -45.036,
+      "lng": 167.3196,
+      "source": "https://whc.unesco.org/en/list/551/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Te Wahipounamu covers 2,600,000 hectares in southwest New Zealand, where two-thirds of the area is forested with southern beech and podocarps, some over 800 years old.",
+      "source": "https://whc.unesco.org/en/list/551/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The kea—the world's only alpine parrot—and the rare flightless takahē inhabit Te Wahipounamu.",
+      "source": "https://whc.unesco.org/en/list/551/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

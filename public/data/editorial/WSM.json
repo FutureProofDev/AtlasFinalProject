@@ -1,0 +1,49 @@
+{
+  "tagline": "Volcanic islands. Fa'a Samoa. Living Polynesian heritage.",
+  "intro": "Discover Samoa through its volcanic coasts, conservation landscapes and Fa'a Samoa traditions. These entries offer a starting point rather than a complete picture of Samoan life.",
+  "history": {
+    "title": "Independence and Pacific self-rule",
+    "text": "Samoa became the first Pacific island nation to regain independence in 1962, following decades of League of Nations mandate and United Nations trusteeship administration.",
+    "source": "https://whc.unesco.org/en/statesparties/ws/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Fa'a Samoa and village governance",
+    "tradition": "Fa'a Samoa",
+    "text": "Fa'a Samoa—the Samoan way—centers on extended family ('aiga), matai chief systems and mutual obligation across villages. It is a living social framework rather than a static archive.",
+    "source": "https://whc.unesco.org/en/statesparties/ws/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "wsm-fagaloa-bay",
+      "name": "Fagaloa Bay – Uafato Tiavea Conservation Zone",
+      "category": "Nature",
+      "text": "A rugged coastal rainforest and bay conservation area on Upolu protecting steep ridges, marine habitats and native wildlife.",
+      "lat": -13.9333,
+      "lng": -171.5333,
+      "source": "https://whc.unesco.org/en/statesparties/ws/"
+    },
+    {
+      "id": "wsm-manono-apolima",
+      "name": "Manono, Apolima and Nuulopa Cultural Landscape",
+      "category": "Culture",
+      "text": "Small islands between Upolu and Savai'i valued for traditional village life, coastal ecology and island heritage.",
+      "lat": -13.85,
+      "lng": -172.1167,
+      "source": "https://whc.unesco.org/en/statesparties/ws/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Samoa accepted the World Heritage Convention on 28 August 2001.",
+      "source": "https://whc.unesco.org/en/statesparties/ws/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Samoa's UNESCO Tentative List includes Fagaloa Bay – Uafato Tiavea Conservation Zone and the Manono, Apolima and Nuulopa Cultural Landscape.",
+      "source": "https://whc.unesco.org/en/statesparties/ws/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

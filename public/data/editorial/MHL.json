@@ -1,0 +1,49 @@
+{
+  "tagline": "Coral atolls. Ocean navigation. Memory and renewal.",
+  "intro": "Discover the Marshall Islands through its ring-shaped coral atolls, seafaring traditions and 20th-century history. These entries serve as an entry point rather than a comprehensive portrait of the nation.",
+  "history": {
+    "title": "Bikini Atoll and Cold War nuclear history",
+    "text": "During the late 1940s and 1950s, Bikini Atoll became a site of nuclear testing with lasting environmental and human consequences recorded in its 2010 World Heritage inscription.",
+    "source": "https://whc.unesco.org/en/list/1339/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Mattang and stick-chart wayfinding",
+    "tradition": "Marshallese navigation tradition",
+    "text": "Marshallese navigators used traditional reed and coconut-frond stick charts and ocean swell knowledge to read wave patterns between islands. This reflects skilled maritime heritage rather than a complete history.",
+    "source": "https://whc.unesco.org/en/statesparties/mh/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "mhl-bikini-atoll",
+      "name": "Bikini Atoll Nuclear Test Site",
+      "category": "History",
+      "text": "A coral atoll in the northern Marshall Islands inscribed for its testimony to the nuclear age and Cold War testing.",
+      "lat": 11.6,
+      "lng": 165.3833,
+      "source": "https://whc.unesco.org/en/list/1339/"
+    },
+    {
+      "id": "mhl-majuro",
+      "name": "Majuro Atoll",
+      "category": "Nature",
+      "text": "A large coral atoll and lagoon system in the Ratak Chain serving as the capital and hub of the Marshall Islands.",
+      "lat": 7.0897,
+      "lng": 171.3803,
+      "source": "https://whc.unesco.org/en/statesparties/mh/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Bikini Atoll Nuclear Test Site was inscribed on the UNESCO World Heritage List in 2010.",
+      "source": "https://whc.unesco.org/en/list/1339/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Marshall Islands accepted the World Heritage Convention on 24 April 2002.",
+      "source": "https://whc.unesco.org/en/statesparties/mh/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

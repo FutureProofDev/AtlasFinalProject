@@ -1,0 +1,49 @@
+{
+  "tagline": "Andean citadels. Amazon headwaters. Deep Indigenous continuity.",
+  "intro": "Explore Peru through its high-altitude stone architecture, coastal deserts and Andean-Amazonian biodiversity. These highlights serve as an entry point rather than a full survey of Peru's regions.",
+  "history": {
+    "title": "Inca statecraft and the Andes",
+    "text": "In the 15th and early 16th centuries, the Inca built Tawantinsuyu across the Andes using road networks, agricultural terracing and dry-stone masonry before Spanish conquest reshaped the region.",
+    "source": "https://whc.unesco.org/en/list/274/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Ayni and Andean reciprocity",
+    "tradition": "Quechua and Andean tradition",
+    "text": "In Andean communities, practices like ayni—reciprocal labor and mutual support—connect households, agriculture and sacred geography. This describes enduring cultural values rather than a complete portrait.",
+    "source": "https://whc.unesco.org/en/list/274/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "per-machu-picchu",
+      "name": "Historic Sanctuary of Machu Picchu",
+      "category": "History",
+      "text": "A 15th-century Inca citadel perched on a mountain ridge above the Urubamba River valley, surrounded by cloud forest.",
+      "lat": -13.1849,
+      "lng": -72.5334,
+      "source": "https://whc.unesco.org/en/list/274/"
+    },
+    {
+      "id": "per-cusco",
+      "name": "City of Cuzco",
+      "category": "Culture",
+      "text": "The historic Inca capital in the southern Andes where pre-Columbian stonework meets colonial architecture.",
+      "lat": -13.5167,
+      "lng": -71.9833,
+      "source": "https://whc.unesco.org/en/list/273/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Historic Sanctuary of Machu Picchu spans 38,160.87 hectares across steep mountain terrain in Peru.",
+      "source": "https://whc.unesco.org/en/list/274/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Machu Picchu was inscribed as a mixed cultural and natural UNESCO World Heritage property in 1983.",
+      "source": "https://whc.unesco.org/en/list/274/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "tagline": "Basalt ruins. High volcanic islands. Caroline Sea ties.",
+  "intro": "Explore the Federated States of Micronesia through its ancient stone complexes, volcanic peaks and island communities. These highlights offer a starting point rather than a full view of Yap, Chuuk, Pohnpei and Kosrae.",
+  "history": {
+    "title": "Nan Madol and Saudeleur monumental stone",
+    "text": "Built on artificial islets off Pohnpei between roughly 1200 and 1500 CE, Nan Madol served as a ceremonial and political center of the Saudeleur Dynasty.",
+    "source": "https://whc.unesco.org/en/list/1503/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Stone money and island exchange networks",
+    "tradition": "Micronesian island tradition",
+    "text": "Across Micronesia, maritime voyages, oral histories and ceremonial exchange link island communities across wide stretches of ocean. This reflects enduring cultural practice rather than a complete chronicle.",
+    "source": "https://whc.unesco.org/en/statesparties/fm/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "fsm-nan-madol",
+      "name": "Nan Madol: Ceremonial Centre of Eastern Micronesia",
+      "category": "History",
+      "text": "A complex of more than 90 artificial islets linked by tidal canals, constructed from basalt logs and coral fill off Pohnpei.",
+      "lat": 6.845,
+      "lng": 158.3333,
+      "source": "https://whc.unesco.org/en/list/1503/"
+    },
+    {
+      "id": "fsm-pohnpei",
+      "name": "Pohnpei Island",
+      "category": "Nature",
+      "text": "A lush high volcanic island in the Caroline Islands known for steep mountain ridges, waterfalls and rainforest cover.",
+      "lat": 6.9167,
+      "lng": 158.2333,
+      "source": "https://whc.unesco.org/en/statesparties/fm/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Nan Madol: Ceremonial Centre of Eastern Micronesia was inscribed on the UNESCO World Heritage List in 2016.",
+      "source": "https://whc.unesco.org/en/list/1503/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Federated States of Micronesia ratified the World Heritage Convention on 22 July 2002.",
+      "source": "https://whc.unesco.org/en/statesparties/fm/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

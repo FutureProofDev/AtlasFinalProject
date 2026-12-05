@@ -1,0 +1,49 @@
+{
+  "tagline": "Vast ocean commons. Low coral atolls. Central Pacific reach.",
+  "intro": "Explore Kiribati through its central Pacific marine reserves, low-lying atolls and island traditions. These highlights offer a starting point rather than a full view of life across Kiribati's island groups.",
+  "history": {
+    "title": "Independence and Pacific maritime reach",
+    "text": "Spanning the Gilbert, Phoenix and Line island groups across the central Pacific, Kiribati became an independent republic in 1979 and protects vast marine waters.",
+    "source": "https://whc.unesco.org/en/statesparties/ki/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Maneaba and community gathering",
+    "tradition": "I-Kiribati community tradition",
+    "text": "In I-Kiribati communities, the maneaba—the traditional meeting house—anchors social order, assembly and shared counsel. This highlights a living social institution rather than a complete cultural record.",
+    "source": "https://whc.unesco.org/en/statesparties/ki/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "kir-phoenix-islands",
+      "name": "Phoenix Islands Protected Area",
+      "category": "Nature",
+      "text": "A large marine and terrestrial protected area in the central Pacific safeguarding coral atolls, seamounts and seabird habitats.",
+      "lat": -3.726,
+      "lng": -170.713,
+      "source": "https://whc.unesco.org/en/list/1325/"
+    },
+    {
+      "id": "kir-tarawa",
+      "name": "Tarawa Atoll",
+      "category": "History",
+      "text": "The administrative heart of Kiribati and the site of major World War II Pacific campaign history.",
+      "lat": 1.4518,
+      "lng": 172.9717,
+      "source": "https://whc.unesco.org/en/statesparties/ki/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Phoenix Islands Protected Area spans 408,250 hectares across the central Pacific ocean.",
+      "source": "https://whc.unesco.org/en/list/1325/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Phoenix Islands Protected Area was inscribed on the UNESCO World Heritage List in 2010.",
+      "source": "https://whc.unesco.org/en/list/1325/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
