@@ -405,7 +405,22 @@
       }
     }
   },
-
+  "CRI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arenal-Volcano.jpg?width=1200",
+      "alt": "Arenal Volcano, Costa Rica",
+      "caption": "Arenal Volcano, Costa Rica",
+      "credit": "Photograph credit: Wikimedia Commons — Shmuel Spiegelman"
+    },
+    "sites": {
+      "cri-arenal-volcano": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arenal_Volcano_as_seen_from_Monteverde.jpg?width=1200",
+        "alt": "Arenal Volcano in Costa Rica",
+        "caption": "Arenal Volcano",
+        "credit": "Photograph credit: Wikimedia Commons — Peter Andersen"
+      }
+    }
+  },
   "CUB": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Havana,_Cuba.jpg?width=1200",
@@ -1934,7 +1949,22 @@
       }
     }
   },
-
+  "USA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/USA_09983_Grand_Canyon_Luca_Galuzzi_2007.jpg?width=1200",
+      "alt": "The Grand Canyon, USA",
+      "caption": "Grand Canyon, USA",
+      "credit": "Photograph credit: Wikimedia Commons — Luca Galuzzi (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "usa-grand-canyon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Canyon,_Arizona,_USA.jpg?width=1200",
+        "alt": "Grand Canyon in Arizona, USA",
+        "caption": "Grand Canyon",
+        "credit": "Photograph credit: Wikimedia Commons — Pom'"
+      }
+    }
+  },
   "VAT": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Peter_Square_Vatican.jpg?width=1280",
@@ -4128,23 +4158,6 @@
     }
   },
 
-  "CRI": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arenal_Volcano.jpg?width=1280",
-      "alt": "A photograph of Costa Rica",
-      "caption": "Costa Rica",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-    },
-    "sites": {
-      "cri-cocos-island": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cocos_Island.jpg?width=1280",
-        "alt": "A photograph of Cocos Island National Park",
-        "caption": "Cocos Island National Park",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      }
-    }
-  },
-
 
   "VCT": {
     "hero": {
@@ -4161,18 +4174,6 @@
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
-  },
-
-
-
-  "USA": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty,_NY.jpg?width=1280",
-      "alt": "A photograph of United States",
-      "caption": "United States",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-    },
-    "sites": {}
   },
 
   "VEN": {
