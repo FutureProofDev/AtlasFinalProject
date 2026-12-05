@@ -1993,19 +1993,2659 @@
       }
     }
   },
-  "VCT": {
+  "DZA": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kingstown,_Saint_Vincent.jpg?width=1200",
-      "alt": "Kingstown in Saint Vincent and the Grenadines",
-      "caption": "Kingstown, Saint Vincent and the Grenadines",
-      "credit": "Photograph credit: Wikimedia Commons"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Casbah_of_Algiers.jpg?width=1280",
+      "alt": "A photograph of Algeria",
+      "caption": "Algeria",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
     },
     "sites": {
-      "vct-tobaga-cays": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobago_Cays,_Saint_Vincent_and_the_Grenadines.jpg?width=1200",
-        "alt": "Tobago Cays in Saint Vincent and the Grenadines",
-        "caption": "Tobago Cays",
-        "credit": "Photograph credit: Wikimedia Commons"
+      "dza-tassili-n-ajjer": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tassili_n'Ajjer.jpg?width=1280",
+        "alt": "A photograph of Tassili n'Ajjer",
+        "caption": "Tassili n'Ajjer",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "AGO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalandula_Falls.jpg?width=1280",
+      "alt": "A photograph of Angola",
+      "caption": "Angola",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ago-mbanza-kongo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mbanza_Kongo.jpg?width=1280",
+        "alt": "A photograph of Mbanza Kongo",
+        "caption": "Mbanza Kongo",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BEN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ganvie_Benin.jpg?width=1280",
+      "alt": "A photograph of Benin",
+      "caption": "Benin",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ben-royal-palaces-of-abomey": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Abomey_Royal_Palaces.jpg?width=1280",
+        "alt": "A photograph of Royal Palaces of Abomey",
+        "caption": "Royal Palaces of Abomey",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BWA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Okavango_Delta.jpg?width=1280",
+      "alt": "A photograph of Botswana",
+      "caption": "Botswana",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bwa-tsodilo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsodilo_Hills.jpg?width=1280",
+        "alt": "A photograph of Tsodilo",
+        "caption": "Tsodilo",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BFA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Mosque_Bobo-Dioulasso.jpg?width=1280",
+      "alt": "A photograph of Burkina Faso",
+      "caption": "Burkina Faso",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bfa-ruins-of-lorop-ni": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Loropeni_ruins.jpg?width=1280",
+        "alt": "A photograph of Ruins of Loropeni",
+        "caption": "Ruins of Loropeni",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BDI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Tanganyika.jpg?width=1280",
+      "alt": "A photograph of Burundi",
+      "caption": "Burundi",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bdi-gishora-drum-sanctuary": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gishora_drummers.jpg?width=1280",
+        "alt": "A photograph of Gishora Drum Sanctuary",
+        "caption": "Gishora Drum Sanctuary",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CMR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Cameroon.jpg?width=1280",
+      "alt": "A photograph of Cameroon",
+      "caption": "Cameroon",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "cmr-dja-faunal-reserve": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dja_Faunal_Reserve.jpg?width=1280",
+        "alt": "A photograph of Dja Faunal Reserve",
+        "caption": "Dja Faunal Reserve",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CPV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pico_do_Fogo.jpg?width=1280",
+      "alt": "A photograph of Cape Verde",
+      "caption": "Cape Verde",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "cpv-cidade-velha": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cidade_Velha.jpg?width=1280",
+        "alt": "A photograph of Cidade Velha",
+        "caption": "Cidade Velha",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CAF": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dzanga-Sangha_forest.jpg?width=1280",
+      "alt": "A photograph of Central African Republic",
+      "caption": "Central African Republic",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "caf-manovo-gounda-st-floris-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Manovo-Gounda_St_Floris_National_Park.jpg?width=1280",
+        "alt": "A photograph of Manovo-Gounda St Floris National Park",
+        "caption": "Manovo-Gounda St Floris National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TCD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zakouma_National_Park.jpg?width=1280",
+      "alt": "A photograph of Chad",
+      "caption": "Chad",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tcd-lakes-of-ounianga": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lakes_of_Ounianga.jpg?width=1280",
+        "alt": "A photograph of Lakes of Ounianga",
+        "caption": "Lakes of Ounianga",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "COM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grande_Comore.jpg?width=1280",
+      "alt": "A photograph of Comoros",
+      "caption": "Comoros",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "com-karthala-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Karthala.jpg?width=1280",
+        "alt": "A photograph of Karthala National Park",
+        "caption": "Karthala National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "COG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Odzala-Kokoua_National_Park.jpg?width=1280",
+      "alt": "A photograph of Congo",
+      "caption": "Congo",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "cog-sangha-trinational": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sangha_River.jpg?width=1280",
+        "alt": "A photograph of Sangha Trinational",
+        "caption": "Sangha Trinational",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "DJI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Abbe.jpg?width=1280",
+      "alt": "A photograph of Djibouti",
+      "caption": "Djibouti",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "dji-lake-assal": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Assal.jpg?width=1280",
+        "alt": "A photograph of Lake Assal",
+        "caption": "Lake Assal",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "COD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Congo_River.jpg?width=1280",
+      "alt": "A photograph of DR Congo",
+      "caption": "DR Congo",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "cod-virunga-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Virunga_National_Park.jpg?width=1280",
+        "alt": "A photograph of Virunga National Park",
+        "caption": "Virunga National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "EGY": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyramids_of_the_Giza_Necropolis.jpg?width=1280",
+      "alt": "A photograph of Egypt",
+      "caption": "Egypt",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "egy-memphis-and-its-necropolis": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Saqqara_Step_Pyramid.jpg?width=1280",
+        "alt": "A photograph of Memphis and its Necropolis",
+        "caption": "Memphis and its Necropolis",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GNQ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bioko_Island.jpg?width=1280",
+      "alt": "A photograph of Equatorial Guinea",
+      "caption": "Equatorial Guinea",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "gnq-luba-crater-scientific-reserve": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Luba_Crater.jpg?width=1280",
+        "alt": "A photograph of Luba Crater Scientific Reserve",
+        "caption": "Luba Crater Scientific Reserve",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ERI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Massawa.jpg?width=1280",
+      "alt": "A photograph of Eritrea",
+      "caption": "Eritrea",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "eri-asmara-a-modernist-african-city": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Asmara_Fiat_Tagliero.jpg?width=1280",
+        "alt": "A photograph of Asmara: A Modernist African City",
+        "caption": "Asmara: A Modernist African City",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SWZ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mlilwane_Wildlife_Sanctuary.jpg?width=1280",
+      "alt": "A photograph of Eswatini",
+      "caption": "Eswatini",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "swz-ngwenya-mine": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ngwenya_Mine.jpg?width=1280",
+        "alt": "A photograph of Ngwenya Mine",
+        "caption": "Ngwenya Mine",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ETH": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Simien_Mountains.jpg?width=1280",
+      "alt": "A photograph of Ethiopia",
+      "caption": "Ethiopia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "eth-rock-hewn-churches-of-lalibela": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lalibela_Church_of_St_George.jpg?width=1280",
+        "alt": "A photograph of Rock-Hewn Churches of Lalibela",
+        "caption": "Rock-Hewn Churches of Lalibela",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GAB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Loango_National_Park.jpg?width=1280",
+      "alt": "A photograph of Gabon",
+      "caption": "Gabon",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "gab-lop-okanda": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lope_National_Park.jpg?width=1280",
+        "alt": "A photograph of Lop'-Okanda",
+        "caption": "Lop'-Okanda",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GMB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arch_22_Banjul.jpg?width=1280",
+      "alt": "A photograph of Gambia",
+      "caption": "Gambia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "gmb-kunta-kinteh-island-and-related-sites": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kunta_Kinteh_Island.jpg?width=1280",
+        "alt": "A photograph of Kunta Kinteh Island and Related Sites",
+        "caption": "Kunta Kinteh Island and Related Sites",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GIN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fouta_Djallon.jpg?width=1280",
+      "alt": "A photograph of Guinea",
+      "caption": "Guinea",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "gin-mount-nimba-strict-nature-reserve": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Nimba.jpg?width=1280",
+        "alt": "A photograph of Mount Nimba Strict Nature Reserve",
+        "caption": "Mount Nimba Strict Nature Reserve",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GNB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bolama.jpg?width=1280",
+      "alt": "A photograph of Guinea-Bissau",
+      "caption": "Guinea-Bissau",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "gnb-bijagos-archipelago": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bijagos_Archipelago.jpg?width=1280",
+        "alt": "A photograph of Bijagos Archipelago",
+        "caption": "Bijagos Archipelago",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CIV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_Our_Lady_of_Peace_Yamoussoukro.jpg?width=1280",
+      "alt": "A photograph of Ivory Coast",
+      "caption": "Ivory Coast",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "civ-grand-bassam": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand-Bassam.jpg?width=1280",
+        "alt": "A photograph of Historic Town of Grand-Bassam",
+        "caption": "Historic Town of Grand-Bassam",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "KEN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maasai_Mara.jpg?width=1280",
+      "alt": "A photograph of Kenya",
+      "caption": "Kenya",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ken-sacred-mijikenda-kaya-forests": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaya_Kinondo.jpg?width=1280",
+        "alt": "A photograph of Sacred Mijikenda Kaya Forests",
+        "caption": "Sacred Mijikenda Kaya Forests",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LSO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maletsunyane_Falls.jpg?width=1280",
+      "alt": "A photograph of Lesotho",
+      "caption": "Lesotho",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lso-maloti-drakensberg-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Drakensberg_Lesotho.jpg?width=1280",
+        "alt": "A photograph of Maloti-Drakensberg Park",
+        "caption": "Maloti-Drakensberg Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LBR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sapo_National_Park.jpg?width=1280",
+      "alt": "A photograph of Liberia",
+      "caption": "Liberia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lbr-providence-island": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Providence_Island_Monrovia.jpg?width=1280",
+        "alt": "A photograph of Providence Island",
+        "caption": "Providence Island",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LBY": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghadames.jpg?width=1280",
+      "alt": "A photograph of Libya",
+      "caption": "Libya",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lby-archaeological-site-of-leptis-magna": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leptis_Magna.jpg?width=1280",
+        "alt": "A photograph of Archaeological Site of Leptis Magna",
+        "caption": "Archaeological Site of Leptis Magna",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MDG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Avenue_of_the_Baobabs.jpg?width=1280",
+      "alt": "A photograph of Madagascar",
+      "caption": "Madagascar",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mdg-tsingy-de-bemaraha-strict-nature-reserve": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsingy_de_Bemaraha.jpg?width=1280",
+        "alt": "A photograph of Tsingy de Bemaraha Strict Nature Reserve",
+        "caption": "Tsingy de Bemaraha Strict Nature Reserve",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MWI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Malawi.jpg?width=1280",
+      "alt": "A photograph of Malawi",
+      "caption": "Malawi",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mwi-lake-malawi-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Malawi_National_Park.jpg?width=1280",
+        "alt": "A photograph of Lake Malawi National Park",
+        "caption": "Lake Malawi National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MLI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Mosque_of_Djenne.jpg?width=1280",
+      "alt": "A photograph of Mali",
+      "caption": "Mali",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mli-timbuktu": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Timbuktu_Djinguereber_Mosque.jpg?width=1280",
+        "alt": "A photograph of Timbuktu",
+        "caption": "Timbuktu",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MRT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Banc_d'Arguin.jpg?width=1280",
+      "alt": "A photograph of Mauritania",
+      "caption": "Mauritania",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mrt-ancient-ksour-of-ouadane-chinguetti-tichitt-and-oualata": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinguetti.jpg?width=1280",
+        "alt": "A photograph of Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+        "caption": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MUS": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Morne_Brabant.jpg?width=1280",
+      "alt": "A photograph of Mauritius",
+      "caption": "Mauritius",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mus-aapravasi-ghat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aapravasi_Ghat.jpg?width=1280",
+        "alt": "A photograph of Aapravasi Ghat",
+        "caption": "Aapravasi Ghat",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MAR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chefchaouen.jpg?width=1280",
+      "alt": "A photograph of Morocco",
+      "caption": "Morocco",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mar-medina-of-fez": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fes_el_Bali.jpg?width=1280",
+        "alt": "A photograph of Medina of Fez",
+        "caption": "Medina of Fez",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MOZ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gorongosa_National_Park.jpg?width=1280",
+      "alt": "A photograph of Mozambique",
+      "caption": "Mozambique",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "moz-island-of-mozambique": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Island_of_Mozambique.jpg?width=1280",
+        "alt": "A photograph of Island of Mozambique",
+        "caption": "Island of Mozambique",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NAM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sossusvlei.jpg?width=1280",
+      "alt": "A photograph of Namibia",
+      "caption": "Namibia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "nam-twyfelfontein": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Twyfelfontein.jpg?width=1280",
+        "alt": "A photograph of Twyfelfontein /Ui-//aes",
+        "caption": "Twyfelfontein /Ui-//aes",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NER": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Agadez_Mosque.jpg?width=1280",
+      "alt": "A photograph of Niger",
+      "caption": "Niger",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ner-air-and-t-n-r-natural-reserves": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_Mountains.jpg?width=1280",
+        "alt": "A photograph of Air and T'n'r' Natural Reserves",
+        "caption": "Air and T'n'r' Natural Reserves",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NGA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuma_Rock.jpg?width=1280",
+      "alt": "A photograph of Nigeria",
+      "caption": "Nigeria",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "nga-sukur-cultural-landscape": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukur.jpg?width=1280",
+        "alt": "A photograph of Sukur Cultural Landscape",
+        "caption": "Sukur Cultural Landscape",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "RWA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcanoes_National_Park_Rwanda.jpg?width=1280",
+      "alt": "A photograph of Rwanda",
+      "caption": "Rwanda",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "rwa-nyungwe-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyungwe_Forest.jpg?width=1280",
+        "alt": "A photograph of Nyungwe National Park",
+        "caption": "Nyungwe National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SEN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Retba.jpg?width=1280",
+      "alt": "A photograph of Senegal",
+      "caption": "Senegal",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "sen-djoudj-national-bird-sanctuary": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Djoudj_National_Bird_Sanctuary.jpg?width=1280",
+        "alt": "A photograph of Djoudj National Bird Sanctuary",
+        "caption": "Djoudj National Bird Sanctuary",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SYC": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anse_Source_d'Argent.jpg?width=1280",
+      "alt": "A photograph of Seychelles",
+      "caption": "Seychelles",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "syc-aldabra-atoll": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aldabra_Atoll.jpg?width=1280",
+        "alt": "A photograph of Aldabra Atoll",
+        "caption": "Aldabra Atoll",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SLE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bunce_Island.jpg?width=1280",
+      "alt": "A photograph of Sierra Leone",
+      "caption": "Sierra Leone",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "sle-tiwai-island-wildlife-sanctuary": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiwai_Island.jpg?width=1280",
+        "alt": "A photograph of Tiwai Island Wildlife Sanctuary",
+        "caption": "Tiwai Island Wildlife Sanctuary",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SOM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Berbera.jpg?width=1280",
+      "alt": "A photograph of Somalia",
+      "caption": "Somalia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "som-laas-geel": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Laas_Geel.jpg?width=1280",
+        "alt": "A photograph of Laas Geel",
+        "caption": "Laas Geel",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ZAF": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Table_Mountain_Cape_Town.jpg?width=1280",
+      "alt": "A photograph of South Africa",
+      "caption": "South Africa",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "zaf-robben-island": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Robben_Island.jpg?width=1280",
+        "alt": "A photograph of Robben Island",
+        "caption": "Robben Island",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SSD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Boma_National_Park.jpg?width=1280",
+      "alt": "A photograph of South Sudan",
+      "caption": "South Sudan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ssd-sudd-wetlands": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sudd_wetlands.jpg?width=1280",
+        "alt": "A photograph of Sudd wetlands",
+        "caption": "Sudd wetlands",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SDN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyramids_of_Meroe.jpg?width=1280",
+      "alt": "A photograph of Sudan",
+      "caption": "Sudan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "sdn-gebel-barkal-and-the-sites-of-the-napatan-region": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jebel_Barkal.jpg?width=1280",
+        "alt": "A photograph of Gebel Barkal and the Sites of the Napatan Region",
+        "caption": "Gebel Barkal and the Sites of the Napatan Region",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "STP": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pico_Cao_Grande.jpg?width=1280",
+      "alt": "A photograph of São Tomé and Príncipe",
+      "caption": "São Tomé and Príncipe",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "stp-obo-natural-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Obo_Natural_Park.jpg?width=1280",
+        "alt": "A photograph of Obo Natural Park",
+        "caption": "Obo Natural Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TZA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Kilimanjaro.jpg?width=1280",
+      "alt": "A photograph of Tanzania",
+      "caption": "Tanzania",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tza-serengeti-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Serengeti_National_Park.jpg?width=1280",
+        "alt": "A photograph of Serengeti National Park",
+        "caption": "Serengeti National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TGO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fazao_Malfakassa.jpg?width=1280",
+      "alt": "A photograph of Togo",
+      "caption": "Togo",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tgo-koutammakou-the-land-of-the-batammariba": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Koutammakou.jpg?width=1280",
+        "alt": "A photograph of Koutammakou, the Land of the Batammariba",
+        "caption": "Koutammakou, the Land of the Batammariba",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TUN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi_Bou_Said.jpg?width=1280",
+      "alt": "A photograph of Tunisia",
+      "caption": "Tunisia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tun-dougga-thugga": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dougga.jpg?width=1280",
+        "alt": "A photograph of Dougga / Thugga",
+        "caption": "Dougga / Thugga",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "UGA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Murchison_Falls.jpg?width=1280",
+      "alt": "A photograph of Uganda",
+      "caption": "Uganda",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "uga-bwindi-impenetrable-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bwindi_Impenetrable_Forest.jpg?width=1280",
+        "alt": "A photograph of Bwindi Impenetrable National Park",
+        "caption": "Bwindi Impenetrable National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ZMB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lower_Zambezi_National_Park.jpg?width=1280",
+      "alt": "A photograph of Zambia",
+      "caption": "Zambia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "zmb-mosi-oa-tunya-victoria-falls": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Falls.jpg?width=1280",
+        "alt": "A photograph of Mosi-oa-Tunya / Victoria Falls",
+        "caption": "Mosi-oa-Tunya / Victoria Falls",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ZWE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Zimbabwe.jpg?width=1280",
+      "alt": "A photograph of Zimbabwe",
+      "caption": "Zimbabwe",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "zwe-mana-pools-national-park": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mana_Pools_National_Park.jpg?width=1280",
+        "alt": "A photograph of Mana Pools National Park",
+        "caption": "Mana Pools National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "AFG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Band-e_Amir.jpg?width=1280",
+      "alt": "A photograph of Afghanistan",
+      "caption": "Afghanistan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "afg-bamiyan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bamiyan_Valley.jpg?width=1280",
+        "alt": "A photograph of Bamiyan Valley",
+        "caption": "Bamiyan Valley",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "afg-jam": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Minaret_of_Jam.jpg?width=1280",
+        "alt": "A photograph of Minaret of Jam",
+        "caption": "Minaret of Jam",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "afg-herat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Herat_Citadel.jpg?width=1280",
+        "alt": "A photograph of Herat Citadel",
+        "caption": "Herat Citadel",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ARM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Khor_Virap.jpg?width=1280",
+      "alt": "A photograph of Armenia",
+      "caption": "Armenia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "arm-geghard": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geghard_Monastery.jpg?width=1280",
+        "alt": "A photograph of Geghard Monastery",
+        "caption": "Geghard Monastery",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "arm-haghpat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Haghpat_Monastery.jpg?width=1280",
+        "alt": "A photograph of Haghpat Monastery",
+        "caption": "Haghpat Monastery",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "arm-zvartnots": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zvartnots_Cathedral.jpg?width=1280",
+        "alt": "A photograph of Zvartnots Cathedral",
+        "caption": "Zvartnots Cathedral",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "AZE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Flame_Towers_Baku.jpg?width=1280",
+      "alt": "A photograph of Azerbaijan",
+      "caption": "Azerbaijan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "aze-baku": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Baku_Old_City.jpg?width=1280",
+        "alt": "A photograph of Walled City of Baku",
+        "caption": "Walled City of Baku",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "aze-gobustan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gobustan_Rock_Art.jpg?width=1280",
+        "alt": "A photograph of Gobustan Rock Art",
+        "caption": "Gobustan Rock Art",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "aze-sheki": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheki_Khan's_Palace.jpg?width=1280",
+        "alt": "A photograph of Sheki Khan's Palace",
+        "caption": "Sheki Khan's Palace",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BHR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Fateh_Grand_Mosque.jpg?width=1280",
+      "alt": "A photograph of Bahrain",
+      "caption": "Bahrain",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bhr-qalat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Qal'at_al-Bahrain.jpg?width=1280",
+        "alt": "A photograph of Qal'at al-Bahrain",
+        "caption": "Qal'at al-Bahrain",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bhr-pearling": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahrain_Pearling_Path.jpg?width=1280",
+        "alt": "A photograph of Pearling Path",
+        "caption": "Pearling Path",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bhr-dilmun": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dilmun_Burial_Mounds.jpg?width=1280",
+        "alt": "A photograph of Dilmun Burial Mounds",
+        "caption": "Dilmun Burial Mounds",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BGD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lalbagh_Fort.jpg?width=1280",
+      "alt": "A photograph of Bangladesh",
+      "caption": "Bangladesh",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bgd-sundarbans": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sundarbans.jpg?width=1280",
+        "alt": "A photograph of The Sundarbans",
+        "caption": "The Sundarbans",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bgd-bagerhat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sixty_Dome_Mosque.jpg?width=1280",
+        "alt": "A photograph of Historic Mosque City of Bagerhat",
+        "caption": "Historic Mosque City of Bagerhat",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bgd-paharpur": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Somapura_Mahavihara.jpg?width=1280",
+        "alt": "A photograph of Somapura Mahavihara",
+        "caption": "Somapura Mahavihara",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BTN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tashichho_Dzong.jpg?width=1280",
+      "alt": "A photograph of Bhutan",
+      "caption": "Bhutan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "btn-taktsang": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paro_Taktsang.jpg?width=1280",
+        "alt": "A photograph of Paro Taktsang",
+        "caption": "Paro Taktsang",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "btn-punakha": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Punakha_Dzong.jpg?width=1280",
+        "alt": "A photograph of Punakha Dzong",
+        "caption": "Punakha Dzong",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "btn-trongsa": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trongsa_Dzong.jpg?width=1280",
+        "alt": "A photograph of Trongsa Dzong",
+        "caption": "Trongsa Dzong",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BRN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jame'asr_Hassanil_Bolkiah_Mosque.jpg?width=1280",
+      "alt": "A photograph of Brunei",
+      "caption": "Brunei",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "brn-omar-ali": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Omar_Ali_Saifuddien_Mosque.jpg?width=1280",
+        "alt": "A photograph of Sultan Omar Ali Saifuddien Mosque",
+        "caption": "Sultan Omar Ali Saifuddien Mosque",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "brn-kampong-ayer": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kampong_Ayer.jpg?width=1280",
+        "alt": "A photograph of Kampong Ayer",
+        "caption": "Kampong Ayer",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "brn-ulu-temburong": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulu_Temburong_National_Park.jpg?width=1280",
+        "alt": "A photograph of Ulu Temburong National Park",
+        "caption": "Ulu Temburong National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "KHM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayon_Temple.jpg?width=1280",
+      "alt": "A photograph of Cambodia",
+      "caption": "Cambodia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "khm-angkor": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Wat.jpg?width=1280",
+        "alt": "A photograph of Angkor Archaeological Park",
+        "caption": "Angkor Archaeological Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "khm-preah-vihear": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Preah_Vihear_Temple.jpg?width=1280",
+        "alt": "A photograph of Temple of Preah Vihear",
+        "caption": "Temple of Preah Vihear",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "khm-sambor": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sambor_Prei_Kuk.jpg?width=1280",
+        "alt": "A photograph of Sambor Prei Kuk",
+        "caption": "Sambor Prei Kuk",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CHN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Heaven.jpg?width=1280",
+      "alt": "A photograph of China",
+      "caption": "China",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "chn-great-wall": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wall_of_China_July_2006.jpg?width=1280",
+        "alt": "A photograph of The Great Wall of China",
+        "caption": "The Great Wall of China",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "chn-forbidden-city": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing.jpg?width=1280",
+        "alt": "A photograph of Forbidden City",
+        "caption": "Forbidden City",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "chn-terracotta": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Terracotta_Army.jpg?width=1280",
+        "alt": "A photograph of Terracotta Army",
+        "caption": "Terracotta Army",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CYP": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kykkos_Monastery.jpg?width=1280",
+      "alt": "A photograph of Cyprus",
+      "caption": "Cyprus",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "cyp-paphos": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paphos_Archaeological_Park.jpg?width=1280",
+        "alt": "A photograph of Archaeological Site of Paphos",
+        "caption": "Archaeological Site of Paphos",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "cyp-khirokitia": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Choirokoitia.jpg?width=1280",
+        "alt": "A photograph of Choirokoitia",
+        "caption": "Choirokoitia",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "cyp-troodos": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Troodos_painted_church.jpg?width=1280",
+        "alt": "A photograph of Painted Churches of Troodos",
+        "caption": "Painted Churches of Troodos",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GEO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church.jpg?width=1280",
+      "alt": "A photograph of Georgia",
+      "caption": "Georgia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "geo-mtskheta": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Svetitskhoveli_Cathedral.jpg?width=1280",
+        "alt": "A photograph of Historical Monuments of Mtskheta",
+        "caption": "Historical Monuments of Mtskheta",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "geo-gelati": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gelati_Monastery.jpg?width=1280",
+        "alt": "A photograph of Gelati Monastery",
+        "caption": "Gelati Monastery",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "geo-svaneti": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ushguli_Svaneti.jpg?width=1280",
+        "alt": "A photograph of Upper Svaneti",
+        "caption": "Upper Svaneti",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "IND": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amer_Fort.jpg?width=1280",
+      "alt": "A photograph of India",
+      "caption": "India",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ind-taj": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited).jpeg?width=1280",
+        "alt": "A photograph of Taj Mahal",
+        "caption": "Taj Mahal",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "ind-hampi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hampi_Virupaksha_Temple.jpg?width=1280",
+        "alt": "A photograph of Group of Monuments at Hampi",
+        "caption": "Group of Monuments at Hampi",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "ind-kaziranga": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaziranga_National_Park.jpg?width=1280",
+        "alt": "A photograph of Kaziranga National Park",
+        "caption": "Kaziranga National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "IDN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Bromo.jpg?width=1280",
+      "alt": "A photograph of Indonesia",
+      "caption": "Indonesia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "idn-borobudur": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Borobudur_Temple.jpg?width=1280",
+        "alt": "A photograph of Borobudur Temple",
+        "caption": "Borobudur Temple",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "idn-komodo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_National_Park.jpg?width=1280",
+        "alt": "A photograph of Komodo National Park",
+        "caption": "Komodo National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "idn-prambanan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prambanan_Temple.jpg?width=1280",
+        "alt": "A photograph of Prambanan Temple Compounds",
+        "caption": "Prambanan Temple Compounds",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "IRN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vakil_Mosque.jpg?width=1280",
+      "alt": "A photograph of Iran",
+      "caption": "Iran",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "irn-persepolis": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Persepolis.jpg?width=1280",
+        "alt": "A photograph of Persepolis",
+        "caption": "Persepolis",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "irn-naqsh": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Naqsh-e_Jahan_Square.jpg?width=1280",
+        "alt": "A photograph of Naqsh-e Jahan Square",
+        "caption": "Naqsh-e Jahan Square",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "irn-golestan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Golestan_Palace.jpg?width=1280",
+        "alt": "A photograph of Golestan Palace",
+        "caption": "Golestan Palace",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "IRQ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Mosque_of_Samarra.jpg?width=1280",
+      "alt": "A photograph of Iraq",
+      "caption": "Iraq",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "irq-babylon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Babylon_Iraq.jpg?width=1280",
+        "alt": "A photograph of Babylon",
+        "caption": "Babylon",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "irq-ur": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggurat_of_Ur.jpg?width=1280",
+        "alt": "A photograph of Ur Archaeological Site",
+        "caption": "Ur Archaeological Site",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "irq-erbil": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Erbil_Citadel.jpg?width=1280",
+        "alt": "A photograph of Erbil Citadel",
+        "caption": "Erbil Citadel",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ISR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_Wall.jpg?width=1280",
+      "alt": "A photograph of Israel",
+      "caption": "Israel",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "isr-masada": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Masada.jpg?width=1280",
+        "alt": "A photograph of Masada",
+        "caption": "Masada",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "isr-acre": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Acre_Old_City.jpg?width=1280",
+        "alt": "A photograph of Old City of Acre",
+        "caption": "Old City of Acre",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "isr-white-city": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Aviv_White_City.jpg?width=1280",
+        "alt": "A photograph of White City of Tel Aviv",
+        "caption": "White City of Tel Aviv",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "JOR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_Jordan.jpg?width=1280",
+      "alt": "A photograph of Jordan",
+      "caption": "Jordan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "jor-petra": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_Jordan_BW_21.JPG?width=1280",
+        "alt": "A photograph of Petra",
+        "caption": "Petra",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "jor-wadi-rum": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Rum.jpg?width=1280",
+        "alt": "A photograph of Wadi Rum Protected Area",
+        "caption": "Wadi Rum Protected Area",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "jor-quseir-amra": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Quseir_Amra.jpg?width=1280",
+        "alt": "A photograph of Quseir Amra",
+        "caption": "Quseir Amra",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "KAZ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayterek_Tower.jpg?width=1280",
+      "alt": "A photograph of Kazakhstan",
+      "caption": "Kazakhstan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "kaz-yasawi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum_of_Khoja_Ahmed_Yasawi.jpg?width=1280",
+        "alt": "A photograph of Mausoleum of Khoja Ahmed Yasawi",
+        "caption": "Mausoleum of Khoja Ahmed Yasawi",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kaz-tamgaly": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tamgaly_petroglyphs.jpg?width=1280",
+        "alt": "A photograph of Tamgaly Petroglyphs",
+        "caption": "Tamgaly Petroglyphs",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kaz-saryarka": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Korgalzhyn_Nature_Reserve.jpg?width=1280",
+        "alt": "A photograph of Saryarka Steppe and Lakes",
+        "caption": "Saryarka Steppe and Lakes",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "KWT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Liberation_Tower_Kuwait.jpg?width=1280",
+      "alt": "A photograph of Kuwait",
+      "caption": "Kuwait",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "kwt-towers": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuwait_Towers.jpg?width=1280",
+        "alt": "A photograph of Kuwait Towers",
+        "caption": "Kuwait Towers",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kwt-failaka": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Failaka_Island.jpg?width=1280",
+        "alt": "A photograph of Failaka Island",
+        "caption": "Failaka Island",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kwt-grand-mosque": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Mosque_Kuwait.jpg?width=1280",
+        "alt": "A photograph of Grand Mosque of Kuwait",
+        "caption": "Grand Mosque of Kuwait",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "KGZ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Issyk-Kul.jpg?width=1280",
+      "alt": "A photograph of Kyrgyzstan",
+      "caption": "Kyrgyzstan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "kgz-sulaiman": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sulayman_Mountain.jpg?width=1280",
+        "alt": "A photograph of Sulaiman-Too Sacred Mountain",
+        "caption": "Sulaiman-Too Sacred Mountain",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kgz-burana": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Burana_Tower.jpg?width=1280",
+        "alt": "A photograph of Burana Tower",
+        "caption": "Burana Tower",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kgz-tash-rabat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tash_Rabat.jpg?width=1280",
+        "alt": "A photograph of Tash Rabat Caravanserai",
+        "caption": "Tash Rabat Caravanserai",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LAO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pha_That_Luang.jpg?width=1280",
+      "alt": "A photograph of Laos",
+      "caption": "Laos",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lao-luang-prabang": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Luang_Prabang.jpg?width=1280",
+        "alt": "A photograph of Town of Luang Prabang",
+        "caption": "Town of Luang Prabang",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lao-vat-phou": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vat_Phou.jpg?width=1280",
+        "alt": "A photograph of Vat Phou",
+        "caption": "Vat Phou",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lao-plain-jars": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Plain_of_Jars.jpg?width=1280",
+        "alt": "A photograph of Plain of Jars",
+        "caption": "Plain of Jars",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LBN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Raouche_Rocks.jpg?width=1280",
+      "alt": "A photograph of Lebanon",
+      "caption": "Lebanon",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lbn-baalbek": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Baalbek_Temple_of_Bacchus.jpg?width=1280",
+        "alt": "A photograph of Baalbek",
+        "caption": "Baalbek",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lbn-byblos": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Byblos_harbour.jpg?width=1280",
+        "alt": "A photograph of Byblos",
+        "caption": "Byblos",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lbn-tyre": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tyre_Lebanon.jpg?width=1280",
+        "alt": "A photograph of Tyre",
+        "caption": "Tyre",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MYS": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Petronas_Towers.jpg?width=1280",
+      "alt": "A photograph of Malaysia",
+      "caption": "Malaysia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mys-melaka": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Malacca_Stadthuys.jpg?width=1280",
+        "alt": "A photograph of Historic City of Melaka",
+        "caption": "Historic City of Melaka",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mys-george-town": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Town_Penang.jpg?width=1280",
+        "alt": "A photograph of George Town",
+        "caption": "George Town",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mys-kinabalu": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Kinabalu.jpg?width=1280",
+        "alt": "A photograph of Kinabalu Park",
+        "caption": "Kinabalu Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MDV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Baa_Atoll.jpg?width=1280",
+      "alt": "A photograph of Maldives",
+      "caption": "Maldives",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mdv-male-mosque": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hukuru_Miskiy.jpg?width=1280",
+        "alt": "A photograph of Malé Friday Mosque",
+        "caption": "Malé Friday Mosque",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mdv-fenfushi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fenfushi_Friday_Mosque.jpg?width=1280",
+        "alt": "A photograph of Fenfushi Friday Mosque",
+        "caption": "Fenfushi Friday Mosque",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mdv-meedhoo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Meedhoo_Friday_Mosque.jpg?width=1280",
+        "alt": "A photograph of Meedhoo Friday Mosque",
+        "caption": "Meedhoo Friday Mosque",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MNG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gobi_Desert.jpg?width=1280",
+      "alt": "A photograph of Mongolia",
+      "caption": "Mongolia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mng-orkhon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Orkhon_Valley.jpg?width=1280",
+        "alt": "A photograph of Orkhon Valley Cultural Landscape",
+        "caption": "Orkhon Valley Cultural Landscape",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mng-karakorum": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Erdene_Zuu_Monastery.jpg?width=1280",
+        "alt": "A photograph of Erdene Zuu Monastery",
+        "caption": "Erdene Zuu Monastery",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mng-altai": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mongolian_Altai_petroglyphs.jpg?width=1280",
+        "alt": "A photograph of Mongolian Altai Petroglyphs",
+        "caption": "Mongolian Altai Petroglyphs",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MMR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Inle_Lake.jpg?width=1280",
+      "alt": "A photograph of Myanmar",
+      "caption": "Myanmar",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mmr-bagan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagan.jpg?width=1280",
+        "alt": "A photograph of Bagan Archaeological Zone",
+        "caption": "Bagan Archaeological Zone",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mmr-shwedagon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Shwedagon_Pagoda.jpg?width=1280",
+        "alt": "A photograph of Shwedagon Pagoda",
+        "caption": "Shwedagon Pagoda",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mmr-pyu": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyu_Ancient_Cities_Sri_Ksetra.jpg?width=1280",
+        "alt": "A photograph of Pyu Ancient Cities",
+        "caption": "Pyu Ancient Cities",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NPL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pashupatinath_Temple.jpg?width=1280",
+      "alt": "A photograph of Nepal",
+      "caption": "Nepal",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "npl-kathmandu": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathmandu_Durbar_Square.jpg?width=1280",
+        "alt": "A photograph of Kathmandu Valley",
+        "caption": "Kathmandu Valley",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "npl-lumbini": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lumbini_Maya_Devi_Temple.jpg?width=1280",
+        "alt": "A photograph of Lumbini",
+        "caption": "Lumbini",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "npl-sagarmatha": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagarmatha_National_Park.jpg?width=1280",
+        "alt": "A photograph of Sagarmatha National Park",
+        "caption": "Sagarmatha National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PRK": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Juche_Tower.jpg?width=1280",
+      "alt": "A photograph of North Korea",
+      "caption": "North Korea",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "prk-koguryo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Koguryo_tombs.jpg?width=1280",
+        "alt": "A photograph of Complex of Koguryo Tombs",
+        "caption": "Complex of Koguryo Tombs",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "prk-kaesong": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaesong.jpg?width=1280",
+        "alt": "A photograph of Historic Monuments and Sites in Kaesong",
+        "caption": "Historic Monuments and Sites in Kaesong",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "prk-kumgang": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Kumgang.jpg?width=1280",
+        "alt": "A photograph of Mount Kumgang",
+        "caption": "Mount Kumgang",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "OMN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Qaboos_Grand_Mosque.jpg?width=1280",
+      "alt": "A photograph of Oman",
+      "caption": "Oman",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "omn-bahla": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahla_Fort.jpg?width=1280",
+        "alt": "A photograph of Bahla Fort",
+        "caption": "Bahla Fort",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "omn-bat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bat_Oman_tombs.jpg?width=1280",
+        "alt": "A photograph of Bat, Al-Khutm and Al-Ayn",
+        "caption": "Bat, Al-Khutm and Al-Ayn",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "omn-aflaj": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Falaj_Oman.jpg?width=1280",
+        "alt": "A photograph of Aflaj Irrigation Systems",
+        "caption": "Aflaj Irrigation Systems",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PAK": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Badshahi_Mosque.jpg?width=1280",
+      "alt": "A photograph of Pakistan",
+      "caption": "Pakistan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "pak-mohenjo-daro": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohenjo-daro.jpg?width=1280",
+        "alt": "A photograph of Mohenjo-daro",
+        "caption": "Mohenjo-daro",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "pak-taxila": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Taxila.jpg?width=1280",
+        "alt": "A photograph of Taxila",
+        "caption": "Taxila",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "pak-lahore-fort": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lahore_Fort.jpg?width=1280",
+        "alt": "A photograph of Lahore Fort",
+        "caption": "Lahore Fort",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PSE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hisham's_Palace.jpg?width=1280",
+      "alt": "A photograph of Palestine",
+      "caption": "Palestine",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "pse-jericho": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tell_es-Sultan_Jericho.jpg?width=1280",
+        "alt": "A photograph of Ancient Jericho (Tell es-Sultan)",
+        "caption": "Ancient Jericho (Tell es-Sultan)",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "pse-bethlehem": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_the_Nativity.jpg?width=1280",
+        "alt": "A photograph of Church of the Nativity",
+        "caption": "Church of the Nativity",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "pse-battir": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Battir.jpg?width=1280",
+        "alt": "A photograph of Battir Cultural Landscape",
+        "caption": "Battir Cultural Landscape",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PHL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_Hills.jpg?width=1280",
+      "alt": "A photograph of Philippines",
+      "caption": "Philippines",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "phl-rice-terraces": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Banaue_Rice_Terraces.jpg?width=1280",
+        "alt": "A photograph of Rice Terraces of the Philippine Cordilleras",
+        "caption": "Rice Terraces of the Philippine Cordilleras",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "phl-vigan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vigan_Calle_Crisologo.jpg?width=1280",
+        "alt": "A photograph of Historic City of Vigan",
+        "caption": "Historic City of Vigan",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "phl-tubbataha": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tubbataha_Reef.jpg?width=1280",
+        "alt": "A photograph of Tubbataha Reefs Natural Park",
+        "caption": "Tubbataha Reefs Natural Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "QAT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Katara_Cultural_Village.jpg?width=1280",
+      "alt": "A photograph of Qatar",
+      "caption": "Qatar",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "qat-zubarah": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Zubarah_Fort.jpg?width=1280",
+        "alt": "A photograph of Al Zubarah Archaeological Site",
+        "caption": "Al Zubarah Archaeological Site",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "qat-mia": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Museum_of_Islamic_Art_Doha.jpg?width=1280",
+        "alt": "A photograph of Museum of Islamic Art",
+        "caption": "Museum of Islamic Art",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "qat-souq": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Souq_Waqif.jpg?width=1280",
+        "alt": "A photograph of Souq Waqif",
+        "caption": "Souq Waqif",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SAU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Masmak_Fortress.jpg?width=1280",
+      "alt": "A photograph of Saudi Arabia",
+      "caption": "Saudi Arabia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "sau-hegra": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hegra_Saudi_Arabia.jpg?width=1280",
+        "alt": "A photograph of Hegra Archaeological Site",
+        "caption": "Hegra Archaeological Site",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "sau-diriyah": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/At-Turaif.jpg?width=1280",
+        "alt": "A photograph of At-Turaif District in ad-Dir'iyah",
+        "caption": "At-Turaif District in ad-Dir'iyah",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "sau-al-ahsa": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Ahsa_Oasis.jpg?width=1280",
+        "alt": "A photograph of Al-Ahsa Oasis",
+        "caption": "Al-Ahsa Oasis",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SGP": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina_Bay_Sands.jpg?width=1280",
+      "alt": "A photograph of Singapore",
+      "caption": "Singapore",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "sgp-botanic": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Singapore_Botanic_Gardens.jpg?width=1280",
+        "alt": "A photograph of Singapore Botanic Gardens",
+        "caption": "Singapore Botanic Gardens",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "sgp-fort-canning": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Canning_Park.jpg?width=1280",
+        "alt": "A photograph of Fort Canning Park",
+        "caption": "Fort Canning Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "sgp-kampong-glam": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kampong_Glam.jpg?width=1280",
+        "alt": "A photograph of Kampong Glam",
+        "caption": "Kampong Glam",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "KOR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung.jpg?width=1280",
+      "alt": "A photograph of South Korea",
+      "caption": "South Korea",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "kor-changdeokgung": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Changdeokgung.jpg?width=1280",
+        "alt": "A photograph of Changdeokgung Palace Complex",
+        "caption": "Changdeokgung Palace Complex",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kor-bulguksa": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa.jpg?width=1280",
+        "alt": "A photograph of Bulguksa Temple",
+        "caption": "Bulguksa Temple",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "kor-jeju": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeju_Island.jpg?width=1280",
+        "alt": "A photograph of Jeju Volcanic Island and Lava Tubes",
+        "caption": "Jeju Volcanic Island and Lava Tubes",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LKA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_the_Tooth.jpg?width=1280",
+      "alt": "A photograph of Sri Lanka",
+      "caption": "Sri Lanka",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lka-sigiriya": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya.jpg?width=1280",
+        "alt": "A photograph of Ancient City of Sigiriya",
+        "caption": "Ancient City of Sigiriya",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lka-galle": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Galle_Fort.jpg?width=1280",
+        "alt": "A photograph of Old Town of Galle and its Fortifications",
+        "caption": "Old Town of Galle and its Fortifications",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lka-dambulla": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dambulla_cave_temple.jpg?width=1280",
+        "alt": "A photograph of Rangiri Dambulla Cave Temple",
+        "caption": "Rangiri Dambulla Cave Temple",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SYR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Krak_des_Chevaliers.jpg?width=1280",
+      "alt": "A photograph of Syria",
+      "caption": "Syria",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "syr-damascus": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Umayyad_Mosque_Damascus.jpg?width=1280",
+        "alt": "A photograph of Ancient City of Damascus",
+        "caption": "Ancient City of Damascus",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "syr-palmyra": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Palmyra.jpg?width=1280",
+        "alt": "A photograph of Ancient City of Palmyra",
+        "caption": "Ancient City of Palmyra",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "syr-aleppo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aleppo_Citadel.jpg?width=1280",
+        "alt": "A photograph of Ancient City of Aleppo",
+        "caption": "Ancient City of Aleppo",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TJK": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Iskanderkul.jpg?width=1280",
+      "alt": "A photograph of Tajikistan",
+      "caption": "Tajikistan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tjk-sarazm": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarazm.jpg?width=1280",
+        "alt": "A photograph of Proto-urban Site of Sarazm",
+        "caption": "Proto-urban Site of Sarazm",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tjk-pamir": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamir_Mountains_Tajikistan.jpg?width=1280",
+        "alt": "A photograph of Tajik National Park (Mountains of the Pamirs)",
+        "caption": "Tajik National Park (Mountains of the Pamirs)",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tjk-hissar": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hissar_Fortress.jpg?width=1280",
+        "alt": "A photograph of Hissar Fortress",
+        "caption": "Hissar Fortress",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "THA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Arun.jpg?width=1280",
+      "alt": "A photograph of Thailand",
+      "caption": "Thailand",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tha-ayutthaya": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayutthaya_Historical_Park.jpg?width=1280",
+        "alt": "A photograph of Historic City of Ayutthaya",
+        "caption": "Historic City of Ayutthaya",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tha-sukhothai": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhothai_Historical_Park.jpg?width=1280",
+        "alt": "A photograph of Historic Town of Sukhothai",
+        "caption": "Historic Town of Sukhothai",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tha-dongphayayen": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Khao_Yai_National_Park.jpg?width=1280",
+        "alt": "A photograph of Dong Phayayen-Khao Yai Forest Complex",
+        "caption": "Dong Phayayen-Khao Yai Forest Complex",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TLS": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Atauro_Island.jpg?width=1280",
+      "alt": "A photograph of Timor-Leste",
+      "caption": "Timor-Leste",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tls-cristo-rei": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristo_Rei_Dili.jpg?width=1280",
+        "alt": "A photograph of Cristo Rei of Dili",
+        "caption": "Cristo Rei of Dili",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tls-resistance-museum": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Timor-Leste_Resistance_Museum.jpg?width=1280",
+        "alt": "A photograph of Timorese Resistance Archive and Museum",
+        "caption": "Timorese Resistance Archive and Museum",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tls-nino-konis": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nino_Konis_Santana_National_Park.jpg?width=1280",
+        "alt": "A photograph of Nino Konis Santana National Park",
+        "caption": "Nino Konis Santana National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TKM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Darvaza_gas_crater.jpg?width=1280",
+      "alt": "A photograph of Turkmenistan",
+      "caption": "Turkmenistan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tkm-merv": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Merv.jpg?width=1280",
+        "alt": "A photograph of Ancient Merv",
+        "caption": "Ancient Merv",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tkm-kunya": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kunya-Urgench.jpg?width=1280",
+        "alt": "A photograph of Kunya-Urgench",
+        "caption": "Kunya-Urgench",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tkm-nisa": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nisa_Turkmenistan.jpg?width=1280",
+        "alt": "A photograph of Parthian Fortresses of Nisa",
+        "caption": "Parthian Fortresses of Nisa",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TUR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamukkale.jpg?width=1280",
+      "alt": "A photograph of Türkiye",
+      "caption": "Türkiye",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tur-hagia-sophia": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia.jpg?width=1280",
+        "alt": "A photograph of Historic Areas of Istanbul",
+        "caption": "Historic Areas of Istanbul",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tur-cappadocia": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappadocia.jpg?width=1280",
+        "alt": "A photograph of Göreme National Park and the Rock Sites of Cappadocia",
+        "caption": "Göreme National Park and the Rock Sites of Cappadocia",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "tur-ephesus": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_Library_of_Celsus.jpg?width=1280",
+        "alt": "A photograph of Ephesus",
+        "caption": "Ephesus",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ARE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa.jpg?width=1280",
+      "alt": "A photograph of United Arab Emirates",
+      "caption": "United Arab Emirates",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "are-al-ain": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Jahili_Fort.jpg?width=1280",
+        "alt": "A photograph of Cultural Sites of Al Ain",
+        "caption": "Cultural Sites of Al Ain",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "are-qasr-al-hosn": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr_Al_Hosn.jpg?width=1280",
+        "alt": "A photograph of Qasr Al Hosn",
+        "caption": "Qasr Al Hosn",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "are-hatta": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hatta_Heritage_Village.jpg?width=1280",
+        "alt": "A photograph of Hatta Heritage Village",
+        "caption": "Hatta Heritage Village",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "UZB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gur-e-Amir.jpg?width=1280",
+      "alt": "A photograph of Uzbekistan",
+      "caption": "Uzbekistan",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "uzb-samarkand": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Registan_Samarkand.jpg?width=1280",
+        "alt": "A photograph of Samarkand – Crossroad of Cultures",
+        "caption": "Samarkand – Crossroad of Cultures",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "uzb-bukhara": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Po-i-Kalyan_Bukhara.jpg?width=1280",
+        "alt": "A photograph of Historic Centre of Bukhara",
+        "caption": "Historic Centre of Bukhara",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "uzb-itchan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Itchan_Kala_Khiva.jpg?width=1280",
+        "alt": "A photograph of Itchan Kala",
+        "caption": "Itchan Kala",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "VNM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Phong_Nha-Ke_Bang_National_Park.jpg?width=1280",
+      "alt": "A photograph of Vietnam",
+      "caption": "Vietnam",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "vnm-hoi-an": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoi_An_Ancient_Town.jpg?width=1280",
+        "alt": "A photograph of Hoi An Ancient Town",
+        "caption": "Hoi An Ancient Town",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "vnm-hue": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hue_Imperial_City.jpg?width=1280",
+        "alt": "A photograph of Complex of Hué Monuments",
+        "caption": "Complex of Hué Monuments",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "vnm-ha-long": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ha_Long_Bay.jpg?width=1280",
+        "alt": "A photograph of Ha Long Bay",
+        "caption": "Ha Long Bay",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "YEM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_al-Hajar.jpg?width=1280",
+      "alt": "A photograph of Yemen",
+      "caption": "Yemen",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "yem-shibam": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam_Yemen.jpg?width=1280",
+        "alt": "A photograph of Old Walled City of Shibam",
+        "caption": "Old Walled City of Shibam",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "yem-sanaa": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_of_Sana'a.jpg?width=1280",
+        "alt": "A photograph of Old City of Sana'a",
+        "caption": "Old City of Sana'a",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "yem-socotra": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Socotra_Dragon_Blood_Tree.jpg?width=1280",
+        "alt": "A photograph of Socotra Archipelago",
+        "caption": "Socotra Archipelago",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ATG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirley_Heights.jpg?width=1280",
+      "alt": "A photograph of Antigua and Barbuda",
+      "caption": "Antigua and Barbuda",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "atg-naval-dockyard": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson's_Dockyard.jpg?width=1280",
+        "alt": "A photograph of Antigua Naval Dockyard and Related Archaeological Sites",
+        "caption": "Antigua Naval Dockyard and Related Archaeological Sites",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BHS": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Exuma_Cays.jpg?width=1280",
+      "alt": "A photograph of Bahamas",
+      "caption": "Bahamas",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bhs-nassau": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nassau_Bahamas.jpg?width=1280",
+        "alt": "A photograph of Nassau",
+        "caption": "Nassau",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BRB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Harrison's_Cave.jpg?width=1280",
+      "alt": "A photograph of Barbados",
+      "caption": "Barbados",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "brb-bridgetown-garrison": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgetown_Garrison.jpg?width=1280",
+        "alt": "A photograph of Historic Bridgetown and its Garrison",
+        "caption": "Historic Bridgetown and its Garrison",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BLZ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Caracol_Belize.jpg?width=1280",
+      "alt": "A photograph of Belize",
+      "caption": "Belize",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "blz-barrier-reef": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belize_Barrier_Reef.jpg?width=1280",
+        "alt": "A photograph of Belize Barrier Reef Reserve System",
+        "caption": "Belize Barrier Reef Reserve System",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CRI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arenal_Volcano.jpg?width=1280",
+      "alt": "A photograph of Costa Rica",
+      "caption": "Costa Rica",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "cri-cocos-island": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cocos_Island.jpg?width=1280",
+        "alt": "A photograph of Cocos Island National Park",
+        "caption": "Cocos Island National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "DMA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Boiling_Lake_Dominica.jpg?width=1280",
+      "alt": "A photograph of Dominica",
+      "caption": "Dominica",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "dma-morne-trois-pitons": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Morne_Trois_Pitons_National_Park.jpg?width=1280",
+        "alt": "A photograph of Morne Trois Pitons National Park",
+        "caption": "Morne Trois Pitons National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "DOM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Altos_de_Chavon.jpg?width=1280",
+      "alt": "A photograph of Dominican Republic",
+      "caption": "Dominican Republic",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "dom-colonial-santo-domingo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Santo_Domingo_Colonial_Zone.jpg?width=1280",
+        "alt": "A photograph of Colonial City of Santo Domingo",
+        "caption": "Colonial City of Santo Domingo",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SLV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Ana_Volcano.jpg?width=1280",
+      "alt": "A photograph of El Salvador",
+      "caption": "El Salvador",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "slv-joya-de-ceren": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Joya_de_Ceren.jpg?width=1280",
+        "alt": "A photograph of Joya de Cerén Archaeological Site",
+        "caption": "Joya de Cerén Archaeological Site",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GRD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Anse_Beach.jpg?width=1280",
+      "alt": "A photograph of Grenada",
+      "caption": "Grenada",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "grd-st-georges": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/St._George's_Grenada.jpg?width=1280",
+        "alt": "A photograph of St George's",
+        "caption": "St George's",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "HTI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bassin_Bleu_Haiti.jpg?width=1280",
+      "alt": "A photograph of Haiti",
+      "caption": "Haiti",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "hti-citadelle-sans-souci": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_Laferriere.jpg?width=1280",
+        "alt": "A photograph of National History Park: Citadel, Sans Souci, Ramiers",
+        "caption": "National History Park: Citadel, Sans Souci, Ramiers",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "HND": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roatan.jpg?width=1280",
+      "alt": "A photograph of Honduras",
+      "caption": "Honduras",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "hnd-copan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Copan_Ruinas.jpg?width=1280",
+        "alt": "A photograph of Maya Site of Copán",
+        "caption": "Maya Site of Copán",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "JAM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dunn's_River_Falls.jpg?width=1280",
+      "alt": "A photograph of Jamaica",
+      "caption": "Jamaica",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "jam-blue-john-crow-mountains": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Mountains_Jamaica.jpg?width=1280",
+        "alt": "A photograph of Blue and John Crow Mountains",
+        "caption": "Blue and John Crow Mountains",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NIC": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Masaya_Volcano.jpg?width=1280",
+      "alt": "A photograph of Nicaragua",
+      "caption": "Nicaragua",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "nic-leon-viejo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Viejo.jpg?width=1280",
+        "alt": "A photograph of Ruins of León Viejo",
+        "caption": "Ruins of León Viejo",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "nic-leon-cathedral": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Cathedral_Nicaragua.jpg?width=1280",
+        "alt": "A photograph of Cathedral of León",
+        "caption": "Cathedral of León",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PAN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Panama_Canal.jpg?width=1280",
+      "alt": "A photograph of Panama",
+      "caption": "Panama",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "pan-portobelo-san-lorenzo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_San_Lorenzo.jpg?width=1280",
+        "alt": "A photograph of Fortifications of Portobelo and San Lorenzo",
+        "caption": "Fortifications of Portobelo and San Lorenzo",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "KNA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Liamuiga.jpg?width=1280",
+      "alt": "A photograph of Saint Kitts and Nevis",
+      "caption": "Saint Kitts and Nevis",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "kna-brimstone-hill": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brimstone_Hill_Fortress.jpg?width=1280",
+        "alt": "A photograph of Brimstone Hill Fortress National Park",
+        "caption": "Brimstone Hill Fortress National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LCA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marigot_Bay.jpg?width=1280",
+      "alt": "A photograph of Saint Lucia",
+      "caption": "Saint Lucia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lca-pitons": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pitons_Saint_Lucia.jpg?width=1280",
+        "alt": "A photograph of Pitons Management Area",
+        "caption": "Pitons Management Area",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "VCT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bequia.jpg?width=1280",
+      "alt": "A photograph of Saint Vincent and the Grenadines",
+      "caption": "Saint Vincent and the Grenadines",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "vct-la-soufriere": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Soufriere_Saint_Vincent.jpg?width=1280",
+        "alt": "A photograph of La Soufrière",
+        "caption": "La Soufrière",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "TTO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pitch_Lake.jpg?width=1280",
+      "alt": "A photograph of Trinidad and Tobago",
+      "caption": "Trinidad and Tobago",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "tto-port-of-spain": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_of_Spain.jpg?width=1280",
+        "alt": "A photograph of Port of Spain",
+        "caption": "Port of Spain",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CUB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Havana.jpg?width=1280",
+      "alt": "A photograph of Cuba",
+      "caption": "Cuba",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "GTM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tikal.jpg?width=1280",
+      "alt": "A photograph of Guatemala",
+      "caption": "Guatemala",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "MEX": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chichen_Itza_3.jpg?width=1280",
+      "alt": "A photograph of Mexico",
+      "caption": "Mexico",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "CAN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Banff_National_Park.jpg?width=1280",
+      "alt": "A photograph of Canada",
+      "caption": "Canada",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "USA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty,_NY.jpg?width=1280",
+      "alt": "A photograph of United States",
+      "caption": "United States",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "ARG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Perito_Moreno_Glacier.jpg?width=1280",
+      "alt": "A photograph of Argentina",
+      "caption": "Argentina",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "BOL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Salar_de_Uyuni.jpg?width=1280",
+      "alt": "A photograph of Bolivia",
+      "caption": "Bolivia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "BRA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_the_Redeemer_-_Cristo_Redentor.jpg?width=1280",
+      "alt": "A photograph of Brazil",
+      "caption": "Brazil",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "CHL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Torres_del_Paine.jpg?width=1280",
+      "alt": "A photograph of Chile",
+      "caption": "Chile",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "COL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cano_Cristales.jpg?width=1280",
+      "alt": "A photograph of Colombia",
+      "caption": "Colombia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {}
+  },
+  "ECU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cotopaxi.jpg?width=1280",
+      "alt": "A photograph of Ecuador",
+      "caption": "Ecuador",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ecu-galapagos": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Galapagos_Islands.jpg?width=1280",
+        "alt": "A photograph of Galápagos Islands",
+        "caption": "Galápagos Islands",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "ecu-quito": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Quito_Historic_Centre.jpg?width=1280",
+        "alt": "A photograph of City of Quito",
+        "caption": "City of Quito",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GUY": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/St._George's_Cathedral_Georgetown.jpg?width=1280",
+      "alt": "A photograph of Guyana",
+      "caption": "Guyana",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "guy-kaieteur-falls": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaieteur_Falls.jpg?width=1280",
+        "alt": "A photograph of Kaieteur Falls",
+        "caption": "Kaieteur Falls",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PRY": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Itaipu_Dam.jpg?width=1280",
+      "alt": "A photograph of Paraguay",
+      "caption": "Paraguay",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "pry-jesuit-missions": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinidad_Jesuit_Mission.jpg?width=1280",
+        "alt": "A photograph of Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangué",
+        "caption": "Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangué",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PER": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Titicaca.jpg?width=1280",
+      "alt": "A photograph of Peru",
+      "caption": "Peru",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "per-machu-picchu": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg?width=1280",
+        "alt": "A photograph of Historic Sanctuary of Machu Picchu",
+        "caption": "Historic Sanctuary of Machu Picchu",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "per-cusco": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cusco_Plaza_de_Armas.jpg?width=1280",
+        "alt": "A photograph of City of Cuzco",
+        "caption": "City of Cuzco",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SUR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brownsberg_Nature_Park.jpg?width=1280",
+      "alt": "A photograph of Suriname",
+      "caption": "Suriname",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "sur-paramaribo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paramaribo_Historic_Centre.jpg?width=1280",
+        "alt": "A photograph of Historic Inner City of Paramaribo",
+        "caption": "Historic Inner City of Paramaribo",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "URY": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Palacio_Salvo.jpg?width=1280",
+      "alt": "A photograph of Uruguay",
+      "caption": "Uruguay",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ury-colonia-del-sacramento": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonia_del_Sacramento.jpg?width=1280",
+        "alt": "A photograph of Historic Quarter of Colonia del Sacramento",
+        "caption": "Historic Quarter of Colonia del Sacramento",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
   },
