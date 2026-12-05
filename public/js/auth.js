@@ -1,11 +1,10 @@
-// Submits login and registration forms through the shared JSON request helper.
+// Submits login and registration forms through the shared JSON request helper
 
 var form = document.getElementById('auth-form');
 var message = document.getElementById('form-message');
 var button = document.getElementById('auth-button');
 
-form.onsubmit = function ()
-{
+form.onsubmit = function () {
     message.textContent = '';
     button.disabled = true;
 
@@ -16,6 +15,7 @@ form.onsubmit = function ()
         if (field.name) data[field.name] = field.value;
     }
 
+    // Sending the form to the server, redirects the user on success or shows an error message on failure
     postJSON(form.getAttribute('data-endpoint'), data, function (status, reply){
         if (status == 200 || status == 201) {
             window.location.href = returnTarget();

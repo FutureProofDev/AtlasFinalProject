@@ -4,11 +4,13 @@
 ini_set('session.use_only_cookies', 1);
 session_start();
 
+// Giving each new session a fresh ID
 if (!isset($_SESSION['initiated'])){
     session_regenerate_id();
     $_SESSION['initiated'] = 1;
 }
 
+// Creates the session's secret CSRF token once, allowing the server to reject forged requests
 if (!isset($_SESSION['csrf'])){
     $_SESSION['csrf'] = bin2hex(random_bytes(32));
 }

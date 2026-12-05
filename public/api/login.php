@@ -1,6 +1,7 @@
 <?php
 // Authenticates a POST request and starts a session for a valid account.
 
+// Loading the shared API helpers and login-attempt limiter
 require_once __DIR__ . '/../../includes/api.php';
 require_once __DIR__ . '/../../includes/rate_limit.php';
 
