@@ -27,8 +27,6 @@ require dirname(__DIR__) . '/includes/header.php';
         <p class="eyebrow">Your personal atlas</p>
         <h1>My Collection</h1>
         <p>Saved to your account. Log in on another device to access the same collection.</p>
-
-        //javascript writes loading, empty and error messages here
         <p id="collection-status" role="status"></p>
         <div id="collection-list"></div>
     </section>
