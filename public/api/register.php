@@ -1,6 +1,7 @@
 <?php
 // Creates a new account and logs the user in
 
+// Loading the shared API helpers and login-attempt limiter
 require_once __DIR__ . '/../../includes/api.php';
 require_once __DIR__ . '/../../includes/rate_limit.php';
 
@@ -19,6 +20,7 @@ $email = strtolower(trim(string_field($body, 'email')));
 $password = string_field($body, 'password');
 $confirmation = string_field($body, 'confirmation');
 
+// Verification of user input
 if ($name === '' || strlen($name) > 80) {
     json_response(array('error' => 'Enter a name of at most 80 characters.'), 422);
 }

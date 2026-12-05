@@ -5,6 +5,7 @@ function postJSON(url, data, callback) {
     request.open('POST', url, true);
     request.setRequestHeader('Content-Type', 'application/json');
 
+    // Turning JSON text into an object, and passing the status and reply to the callback function
     request.onreadystatechange = function () {
         if (this.readyState == 4) {
             var reply = {};
