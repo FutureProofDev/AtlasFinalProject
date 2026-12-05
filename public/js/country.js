@@ -223,11 +223,16 @@ async function initialise() {
 
     find('#site-filter').addEventListener('change', renderSites);
 
-    for (const image of Object.values(country.images?.sites || {})) {
+    const galleryImages = Object.values(country.images?.sites || {});
+    if (galleryImages.length === 0 && hero) {
+      galleryImages.push(hero);
+    }
+
+    for (const image of galleryImages) {
       find('#gallery').append(renderPicture(image));
     }
 
-    if (!country.images) {
+    if (galleryImages.length === 0) {
       find('#gallery').append(
         textElement('p', 'Pictures have not been added yet.')
       );
