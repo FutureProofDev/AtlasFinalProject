@@ -1,86 +1,262 @@
 {
-  "GHA": {
-  "hero": {
-    "src": "assets/images/gha/hero.jpg",
-    "alt": "A view of Ghana",
-    "caption": "Ghana",
-    "credit": "Photograph credit: [add source]"
+  "AUS": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_Australia.jpg?width=1200",
+      "alt": "Sydney Opera House beside the water in Sydney, Australia",
+      "caption": "Sydney Opera House, Australia",
+      "credit": "Photograph credit: Wikimedia Commons — Thomas Schoch (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "aus-opera-house": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_Australia.jpg?width=1200",
+        "alt": "Sydney Opera House architectural landmark on Bennelong Point",
+        "caption": "Sydney Opera House",
+        "credit": "Photograph credit: Wikimedia Commons — Thomas Schoch (CC BY-SA 2.5)"
+      }
+    }
   },
-  "sites": {
-    "gha-cape": {
-      "src": "assets/images/gha/gha-cape.jpg",
-      "alt": "Cape Coast Castle",
-      "caption": "Cape Coast Castle",
-      "credit": "Photograph credit: [add source]"
+  "FJI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bounty_Island_beach_Fiji.jpg?width=1200",
+      "alt": "Sandy beach and clear water in Fiji",
+      "caption": "Fiji coastline",
+      "credit": "Photograph credit: Wikimedia Commons — JaredWiltshire (CC BY-SA 3.0)"
     },
-    "gha-kakum": {
-      "src": "assets/images/gha/gha-kakum.jpg",
-      "alt": "Kakum National Park canopy walkway",
-      "caption": "Kakum National Park",
-      "credit": "Photograph credit: [add source]"
+    "sites": {
+      "fji-bounty-beach": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bounty_Island_beach_Fiji.jpg?width=1200",
+        "alt": "Beach in the Mamanuca Islands, Fiji",
+        "caption": "Mamanuca Islands beach",
+        "credit": "Photograph credit: Wikimedia Commons — JaredWiltshire (CC BY-SA 3.0)"
+      },
+      "fji-public-beach": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiji_Public_Beach.jpg?width=1200",
+        "alt": "Coastal shoreline on Viti Levu, Fiji",
+        "caption": "Viti Levu shoreline",
+        "credit": "Photograph credit: Wikimedia Commons — Keith Yahl (CC BY 2.0)"
+      }
+    }
+  },
+  "KIR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beru_Kiribati.jpg?width=1200",
+      "alt": "Aerial view of Beru atoll in Kiribati",
+      "caption": "Beru, Kiribati",
+      "credit": "Photograph credit: Wikimedia Commons — NASA (Public Domain)"
     },
-    "gha-bosomtwe": {
-      "src": "assets/images/gha/gha-bosomtwe.jpg",
-      "alt": "Lake Bosomtwe",
-      "caption": "Lake Bosomtwe",
-      "credit": "Photograph credit: [add source]"
+    "sites": {
+      "kir-beru": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beru_Kiribati.jpg?width=1200",
+        "alt": "Beru atoll in the Gilbert Islands, Kiribati",
+        "caption": "Beru Atoll",
+        "credit": "Photograph credit: Wikimedia Commons — NASA (Public Domain)"
+      },
+      "kir-millennium": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Millennium_Island,_Kiribati.jpg?width=1200",
+        "alt": "Satellite view of Millennium Island lagoon and reefs in Kiribati",
+        "caption": "Millennium Island",
+        "credit": "Photograph credit: Wikimedia Commons — NASA Earth Observatory (Public Domain)"
+      }
+    }
+  },
+  "MHL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Majuro_in_the_marshall_islands_(40325365).jpg?width=1200",
+      "alt": "Coastal view of Majuro in the Marshall Islands",
+      "caption": "Majuro, Marshall Islands",
+      "credit": "Photograph credit: Wikimedia Commons — Christopher Michel (CC BY 2.0)"
+    },
+    "sites": {
+      "mhl-majuro-coast": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Majuro_in_the_marshall_islands_(40325365).jpg?width=1200",
+        "alt": "Majuro atoll shoreline in the Marshall Islands",
+        "caption": "Majuro Atoll",
+        "credit": "Photograph credit: Wikimedia Commons — Christopher Michel (CC BY 2.0)"
+      },
+      "mhl-majuro-lagoon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Marshall_Islands_-_Majuro_-_Rusty.jpg?width=1200",
+        "alt": "Tropical waters and shore on Majuro, Marshall Islands",
+        "caption": "Majuro Lagoon",
+        "credit": "Photograph credit: Wikimedia Commons — Stefan Lins (CC BY 2.0)"
+      }
+    }
+  },
+  "FSM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pohnpei_of_Micronesia.jpg?width=1200",
+      "alt": "Landscape view of Pohnpei in the Federated States of Micronesia",
+      "caption": "Pohnpei, Micronesia",
+      "credit": "Photograph credit: Wikimedia Commons — Euniceminjeong (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "fsm-pohnpei": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pohnpei_of_Micronesia.jpg?width=1200",
+        "alt": "Pohnpei island in the Federated States of Micronesia",
+        "caption": "Pohnpei",
+        "credit": "Photograph credit: Wikimedia Commons — Euniceminjeong (CC BY-SA 4.0)"
+      }
+    }
+  },
+  "NRU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_east_of_Nauru.jpg?width=1200",
+      "alt": "Aerial view of the eastern coast of Nauru",
+      "caption": "Eastern Nauru",
+      "credit": "Photograph credit: Wikimedia Commons — Cedri© (CC BY-SA 2.0)"
+    },
+    "sites": {
+      "nru-east-coast": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_east_of_Nauru.jpg?width=1200",
+        "alt": "Aerial view of Nauru coastline near Anibare",
+        "caption": "East Coast & Anibare",
+        "credit": "Photograph credit: Wikimedia Commons — Cedri© (CC BY-SA 2.0)"
+      },
+      "nru-interior": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_Nauru.jpg?width=1200",
+        "alt": "Aerial view of limestone terrain on Nauru Island",
+        "caption": "Nauru Limestone Interior",
+        "credit": "Photograph credit: Wikimedia Commons — U.S. DOE ARM Program"
+      }
+    }
+  },
+  "NZL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Cook_NZ.jpg?width=1200",
+      "alt": "Aoraki / Mount Cook near Lake Pukaki in New Zealand",
+      "caption": "Aoraki / Mount Cook, New Zealand",
+      "credit": "Photograph credit: Wikimedia Commons — Krzysztof Golik (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "nzl-mount-cook": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Cook_NZ.jpg?width=1200",
+        "alt": "Aoraki / Mount Cook from Peter's Lookout near Lake Pukaki",
+        "caption": "Aoraki / Mount Cook",
+        "credit": "Photograph credit: Wikimedia Commons — Krzysztof Golik (CC BY-SA 4.0)"
+      },
+      "nzl-rotorua": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geothermal_pools,_Rotorua,_New_Zealand-01.jpg?width=1200",
+        "alt": "Geothermal pool near Rotorua, New Zealand",
+        "caption": "Rotorua Geothermal Pools",
+        "credit": "Photograph credit: Wikimedia Commons — GeeCee75 (CC0)"
+      }
+    }
+  },
+  "PLW": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Islands,_Palau.jpg?width=1200",
+      "alt": "Limestone Rock Islands surrounded by turquoise water in Palau",
+      "caption": "Rock Islands, Palau",
+      "credit": "Photograph credit: Wikimedia Commons — Charles J Sharp (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "plw-rock-islands": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Islands,_Palau.jpg?width=1200",
+        "alt": "Rock Islands in Palau",
+        "caption": "Rock Islands",
+        "credit": "Photograph credit: Wikimedia Commons — Charles J Sharp (CC BY-SA 4.0)"
+      },
+      "plw-lagoon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg?width=1200",
+        "alt": "Lagoon view of the Rock Islands in Palau",
+        "caption": "Rock Islands Lagoon",
+        "credit": "Photograph credit: Wikimedia Commons — Luka Peternel (CC BY-SA 4.0)"
+      }
+    }
+  },
+  "PNG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Papua_New_Guinea_(5986599443).jpg?width=1200",
+      "alt": "Mountain highland landscape in Papua New Guinea",
+      "caption": "Highlands, Papua New Guinea",
+      "credit": "Photograph credit: Wikimedia Commons (CC BY)"
+    },
+    "sites": {
+      "png-highlands": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Papua_New_Guinea_(5986599443).jpg?width=1200",
+        "alt": "Highland mountain scenery in Papua New Guinea",
+        "caption": "Papua New Guinea Highlands",
+        "credit": "Photograph credit: Wikimedia Commons (CC BY)"
+      }
+    }
+  },
+  "WSM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Samoa_beach_fale_2009.jpg?width=1200",
+      "alt": "Traditional beach fale beside the ocean in Samoa",
+      "caption": "Beach fale, Samoa",
+      "credit": "Photograph credit: Wikimedia Commons — Sarah Kelemen (CC BY 2.0)"
+    },
+    "sites": {
+      "wsm-beach-fale": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Samoa_beach_fale_2009.jpg?width=1200",
+        "alt": "Open-sided beach fale in Samoa",
+        "caption": "Samoan Beach Fale",
+        "credit": "Photograph credit: Wikimedia Commons — Sarah Kelemen (CC BY 2.0)"
+      }
+    }
+  },
+  "SLB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Visale,_Solomon_Islands.JPG?width=1200",
+      "alt": "View of Visale beach on Guadalcanal, Solomon Islands",
+      "caption": "Visale, Solomon Islands",
+      "credit": "Photograph credit: Wikimedia Commons — StewyOz (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "slb-visale": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Visale,_Solomon_Islands.JPG?width=1200",
+        "alt": "Visale beach on Guadalcanal in the Solomon Islands",
+        "caption": "Visale Beach, Guadalcanal",
+        "credit": "Photograph credit: Wikimedia Commons — StewyOz (CC BY-SA 4.0)"
+      }
+    }
+  },
+  "TON": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonga_banner_Beach_with_palms.jpg?width=1200",
+      "alt": "Palm-lined beach near Tongatapu, Tonga",
+      "caption": "Beach with palms, Tonga",
+      "credit": "Photograph credit: Wikimedia Commons — Haanofonua (CC BY-SA 3.0)"
+    },
+    "sites": {
+      "ton-atata-beach": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonga_banner_Beach_with_palms.jpg?width=1200",
+        "alt": "Coastal beach and palms in Tonga",
+        "caption": "Tongan Coastline",
+        "credit": "Photograph credit: Wikimedia Commons — Haanofonua (CC BY-SA 3.0)"
+      }
+    }
+  },
+  "TUV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll.JPG?width=1200",
+      "alt": "Funafuti atoll in Tuvalu",
+      "caption": "Funafuti Atoll, Tuvalu",
+      "credit": "Photograph credit: Wikimedia Commons — Gabriella Jacobi (CC BY-SA 3.0)"
+    },
+    "sites": {
+      "tuv-funafuti": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll.JPG?width=1200",
+        "alt": "View of Funafuti atoll in Tuvalu",
+        "caption": "Funafuti Atoll",
+        "credit": "Photograph credit: Wikimedia Commons — Gabriella Jacobi (CC BY-SA 3.0)"
+      }
+    }
+  },
+  "VUT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vog_from_Vanuatu_volcanoes_(MODIS_2017-11-07).jpg?width=1200",
+      "alt": "Satellite view of volcanic activity over Vanuatu",
+      "caption": "Vanuatu volcanic plume",
+      "credit": "Photograph credit: Wikimedia Commons — NASA Aqua MODIS (Public Domain)"
+    },
+    "sites": {
+      "vut-volcanoes": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vog_from_Vanuatu_volcanoes_(MODIS_2017-11-07).jpg?width=1200",
+        "alt": "NASA satellite image showing volcanic emissions over Vanuatu",
+        "caption": "Vanuatu Volcanic Arc",
+        "credit": "Photograph credit: Wikimedia Commons — NASA Aqua MODIS (Public Domain)"
+      }
     }
   }
-},
-  "JPN": {
-  "hero": {
-    "src": "assets/images/jpn/hero-jpn.jpg",
-    "alt": "A photograph of Japan",
-    "caption": "Japan",
-    "credit": "Photograph credit: [add source]"
-  },
-  "sites": {
-    "jpn-amano": {
-      "src": "assets/images/jpn/jpn-amano.jpg",
-      "alt": "A photograph of Amano Iwato Shrine",
-      "caption": "Amano Iwato Shrine",
-      "credit": "Photograph credit: [add source]"
-    },
-    "jpn-takachiho": {
-      "src": "assets/images/jpn/jpn-takachiho.jpg",
-      "alt": "A photograph of Takachiho Gorge",
-      "caption": "Takachiho Gorge",
-      "credit": "Photograph credit: [add source]"
-    },
-    "jpn-yasukawara": {
-      "src": "assets/images/jpn/jpn-yasukawara.jpg",
-      "alt": "A photograph of Amano Yasukawara",
-      "caption": "Amano Yasukawara",
-      "credit": "Photograph credit: [add source]"
-    }
-  }
-},
-  "GRC": {
-  "hero": {
-    "src": "assets/images/grc/hero-grc.jpg",
-    "alt": "A photograph of Greece",
-    "caption": "Greece",
-    "credit": "Photograph credit: [add source]"
-  },
-  "sites": {
-    "grc-acropolis": {
-      "src": "assets/images/grc/grc-acropolis.jpg",
-      "alt": "The Acropolis of Athens",
-      "caption": "Acropolis of Athens",
-      "credit": "Photograph credit: [add source]"
-    },
-    "grc-delphi": {
-      "src": "assets/images/grc/grc-delphi.jpg",
-      "alt": "The archaeological site of Delphi",
-      "caption": "Archaeological Site of Delphi",
-      "credit": "Photograph credit: [add source]"
-    },
-    "grc-olympia": {
-      "src": "assets/images/grc/grc-olympia.jpg",
-      "alt": "The archaeological site of Olympia",
-      "caption": "Archaeological Site of Olympia",
-      "credit": "Photograph credit: [add source]"
-    }
-  }
-}
 }

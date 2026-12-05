@@ -22,9 +22,7 @@
       "text": "A desert cultural and natural landscape featuring sandstone monoliths and rock domes deeply tied to Aṉangu traditions.",
       "lat": -25.3333,
       "lng": 131.0,
-      "source": "https://whc.unesco.org/en/list/447/",
-      "image": "https://commons.wikimedia.org/wiki/File:Uluru_Australia.jpg",
-      "imageAttribution": "Wikimedia Commons — File:Uluru Australia.jpg"
+      "source": "https://whc.unesco.org/en/list/447/"
     },
     {
       "id": "aus-opera-house",
@@ -33,9 +31,7 @@
       "text": "A landmark of 20th-century architecture designed by Jørn Utzon on Bennelong Point in Sydney Harbour.",
       "lat": -33.8568,
       "lng": 151.2153,
-      "source": "https://whc.unesco.org/en/list/166/",
-      "image": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House._(19667312379).jpg",
-      "imageAttribution": "Wikimedia Commons — File:Sydney Opera House. (19667312379).jpg"
+      "source": "https://whc.unesco.org/en/list/166/"
     },
     {
       "id": "aus-great-barrier-reef",
@@ -44,9 +40,7 @@
       "text": "An extensive coral reef system along Australia's northeast coast supporting rich marine biodiversity.",
       "lat": -18.2871,
       "lng": 147.6992,
-      "source": "https://whc.unesco.org/en/statesparties/au/",
-      "image": null,
-      "imageAttribution": null
+      "source": "https://whc.unesco.org/en/statesparties/au/"
     }
   ],
   "facts": [
