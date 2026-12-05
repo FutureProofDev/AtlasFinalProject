@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Desert forts. Ocean journeys. Heritage shaped by trade.",
+  "intro": "Explore Oman through its historic forts, traditional crafts and striking natural landscapes. Its location along the Arabian Sea helped shape centuries of maritime trade and cultural connections with Africa, Asia and the Middle East.",
+  "history": {
+    "title": "The beginning of modern Omani independence",
+    "text": "Oman ended its status as a British protectorate in 1951, although it had maintained considerable autonomy under its ruling sultans. The country later experienced major modernisation under Sultan Qaboos bin Said, who came to power in 1970.",
+    "source": "https://www.britannica.com/place/Oman/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The tradition of Omani dhow building",
+    "tradition": "Traditional maritime craftsmanship",
+    "text": "Traditional wooden dhow boats played an important role in Oman's maritime history. They were used for fishing, transporting goods and sailing across the Indian Ocean, connecting Omani coastal communities with trading partners in East Africa, India and beyond.",
+    "source": "https://www.oman.om/",
+    "label": "Oman Government Portal"
+  },
+  "sites": [
+    {
+      "id": "omn-bahla",
+      "name": "Bahla Fort",
+      "category": "Architecture",
+      "text": "A large historic fort built from mud brick and stone, surrounded by a defensive wall. It reflects the influence and power of the Banu Nebhan dynasty in medieval Oman.",
+      "lat": 22.9644,
+      "lng": 57.2994,
+      "source": "https://whc.unesco.org/en/list/433/"
+    },
+    {
+      "id": "omn-bat",
+      "name": "Bat, Al-Khutm and Al-Ayn",
+      "category": "Archaeology",
+      "text": "An archaeological landscape containing Bronze Age settlements, tombs and tower structures that provide evidence of early communities in the region.",
+      "lat": 23.2700,
+      "lng": 56.7460,
+      "source": "https://whc.unesco.org/en/list/434/"
+    },
+    {
+      "id": "omn-aflaj",
+      "name": "Aflaj Irrigation Systems",
+      "category": "Engineering",
+      "text": "A network of traditional water channels that distributes water from underground sources and springs to farms and settlements. These systems demonstrate centuries of local engineering and water management.",
+      "lat": 23.1333,
+      "lng": 57.3833,
+      "source": "https://whc.unesco.org/en/list/1207/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Oman has five properties inscribed on the UNESCO World Heritage List, including Bahla Fort, the archaeological sites of Bat and the Aflaj irrigation systems.",
+      "source": "https://whc.unesco.org/en/statesparties/om/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Oman's Aflaj irrigation systems represent an ancient approach to water distribution that continues to support agriculture and communities.",
+      "source": "https://whc.unesco.org/en/list/1207/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

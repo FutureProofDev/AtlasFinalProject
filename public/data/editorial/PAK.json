@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient civilisations. Mountain horizons. Traditions written in the stars.",
+  "intro": "Explore Pakistan through its ancient archaeological sites, historic architecture and diverse cultural traditions. Its heritage reflects the legacy of the Indus Valley Civilisation, centuries of regional trade and the influence of different communities.",
+  "history": {
+    "title": "Independence in 1947",
+    "text": "Pakistan emerged as an independent state on 14 August 1947, following the end of British colonial rule in the Indian subcontinent. Muhammad Ali Jinnah became its first Governor-General.",
+    "source": "https://na.gov.pk/en/content.php?id=75",
+    "label": "National Assembly of Pakistan"
+  },
+  "culture": {
+    "title": "The traditional knowledge of Suri Jagek",
+    "tradition": "Kalasha astronomical and environmental knowledge",
+    "text": "Suri Jagek, meaning observing the sun, is a traditional knowledge system practised by the Kalasha community in northern Pakistan. It involves observing the sun, moon, stars and shadows to determine seasonal changes and guide farming activities, festivals and community events. UNESCO recognises it as intangible cultural heritage in need of urgent safeguarding.",
+    "source": "https://ich.unesco.org/en/USL/suri-jagek-observing-the-sun-01381",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "pak-mohenjo-daro",
+      "name": "Mohenjo-daro",
+      "category": "Archaeology",
+      "text": "The remains of a major Indus Valley Civilisation city dating to the third millennium BCE, known for its organised streets, drainage systems and carefully planned buildings.",
+      "lat": 27.3290,
+      "lng": 68.1380,
+      "source": "https://whc.unesco.org/en/list/138/"
+    },
+    {
+      "id": "pak-taxila",
+      "name": "Taxila",
+      "category": "History",
+      "text": "An ancient archaeological region containing remains of settlements, Buddhist monasteries and monuments that reflect centuries of cultural exchange between Persia, Greece and Central Asia.",
+      "lat": 33.7450,
+      "lng": 72.7870,
+      "source": "https://whc.unesco.org/en/list/139/"
+    },
+    {
+      "id": "pak-lahore-fort",
+      "name": "Lahore Fort",
+      "category": "Architecture",
+      "text": "A historic Mughal fortress featuring impressive gates, palaces and decorative artwork. Together with the nearby Shalimar Gardens, it represents an important achievement of Mughal architecture.",
+      "lat": 31.5880,
+      "lng": 74.3150,
+      "source": "https://whc.unesco.org/en/list/171/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Pakistan has six UNESCO World Heritage properties, including Mohenjo-daro, Taxila, Lahore Fort and Shalimar Gardens, and Rohtas Fort.",
+      "source": "https://whc.unesco.org/en/statesparties/pk/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Mohenjo-daro was one of the major urban centres of the Indus Valley Civilisation, which developed sophisticated city planning and drainage systems.",
+      "source": "https://whc.unesco.org/en/list/138/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

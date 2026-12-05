@@ -1,0 +1,60 @@
+
+{
+  "tagline": "Island traditions. Mountain landscapes. A story of resilience.",
+  "intro": "Explore Timor-Leste through its traditional textiles, historic landmarks and diverse natural landscapes. Its heritage reflects Indigenous traditions, Portuguese colonial influences, maritime connections and a long journey towards independence.",
+  "history": {
+    "title": "The restoration of independence in 2002",
+    "text": "Timor-Leste first proclaimed independence from Portugal on 28 November 1975. Following Indonesian occupation and a United Nations-supervised referendum in 1999, independence was restored on 20 May 2002, when the country became a fully sovereign state.",
+    "source": "https://timor-leste.gov.tl/?lang=en&p=29",
+    "label": "Government of Timor-Leste"
+  },
+  "culture": {
+    "title": "The traditional art of Tais weaving",
+    "tradition": "Traditional textile craftsmanship",
+    "text": "Tais is a traditional handwoven textile made by Timorese women using cotton threads and natural dyes. Its colours and patterns vary between communities, and the fabric is used in ceremonies, celebrations and traditional clothing. UNESCO added Tais to its List of Intangible Cultural Heritage in Need of Urgent Safeguarding in 2021.",
+    "source": "https://ich.unesco.org/en/USL/tais-traditional-textile-01688",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "tls-cristo-rei",
+      "name": "Cristo Rei of Dili",
+      "category": "Culture",
+      "text": "A large statue of Christ overlooking the coast of Dili. Located on a hill above the sea, it is one of the country's best-known landmarks and offers views of the surrounding coastline.",
+      "lat": -8.5260,
+      "lng": 125.6070,
+      "source": "https://timorleste.tl/about"
+    },
+    {
+      "id": "tls-resistance-museum",
+      "name": "Timorese Resistance Archive and Museum",
+      "category": "History",
+      "text": "A museum in Dili documenting the country's struggle for independence through historical records, photographs, personal accounts and exhibits about the resistance movement.",
+      "lat": -8.5580,
+      "lng": 125.5790,
+      "source": "https://timor-leste.gov.tl/?lang=en&p=29"
+    },
+    {
+      "id": "tls-nino-konis",
+      "name": "Nino Konis Santana National Park",
+      "category": "Nature",
+      "text": "A protected landscape in eastern Timor-Leste featuring tropical forests, coastal ecosystems, coral reefs and important wildlife habitats. It became the country's first UNESCO Biosphere Reserve in 2026.",
+      "lat": -8.4000,
+      "lng": 127.2500,
+      "source": "https://www.unesco.org/en/articles/nino-konis-santana-designated-timor-lestes-first-unesco-biosphere-reserve"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Timor-Leste restored its independence on 20 May 2002 and became the first new sovereign state of the twenty-first century.",
+      "source": "https://timor-leste.gov.tl/?cat=37&lang=en",
+      "label": "Government of Timor-Leste"
+    },
+    {
+      "text": "Nino Konis Santana National Park became Timor-Leste's first UNESCO Biosphere Reserve in June 2026.",
+      "source": "https://www.unesco.org/en/articles/nino-konis-santana-designated-timor-lestes-first-unesco-biosphere-reserve",
+      "label": "UNESCO"
+    }
+  ]
+}
+

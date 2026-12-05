@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Island heritage and ancient trade.",
+  "intro": "Explore Bahrain through its ancient archaeological sites, historic pearling industry and maritime traditions. Its location in the Arabian Gulf helped make it an important centre of trade.",
+  "history": {
+    "title": "Independence in 1971",
+    "text": "Bahrain became independent from British protection on 15 August 1971. The country had been an important trading centre in the Arabian Gulf for centuries.",
+    "source": "https://www.bahrain.com/en/about-bahrain",
+    "label": "Bahrain Tourism"
+  },
+  "culture": {
+    "title": "The heritage of pearl diving",
+    "tradition": "Traditional pearling",
+    "text": "Pearl diving was central to Bahrain's economy and way of life for generations. The traditional pearling industry shaped coastal communities, trade and local culture before the growth of the oil industry. Its history is preserved along Bahrain's Pearling Path.",
+    "source": "https://whc.unesco.org/en/list/1364/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "bhr-qalat",
+      "name": "Qal'at al-Bahrain",
+      "category": "History",
+      "text": "An archaeological site and former capital of the ancient Dilmun civilisation, containing remains of settlements and a historic Portuguese fort.",
+      "lat": 26.2336,
+      "lng": 50.5206,
+      "source": "https://whc.unesco.org/en/list/1192/"
+    },
+    {
+      "id": "bhr-pearling",
+      "name": "Pearling Path",
+      "category": "Culture",
+      "text": "A collection of historic buildings, oyster beds and coastal sites in Muharraq that tell the story of Bahrain's traditional pearling economy.",
+      "lat": 26.2536,
+      "lng": 50.6117,
+      "source": "https://whc.unesco.org/en/list/1364/"
+    },
+    {
+      "id": "bhr-dilmun",
+      "name": "Dilmun Burial Mounds",
+      "category": "Archaeology",
+      "text": "Thousands of ancient burial mounds dating to the Early Dilmun period, providing evidence of the island's ancient civilisation and social traditions.",
+      "lat": 26.151,
+      "lng": 50.517,
+      "source": "https://whc.unesco.org/en/list/1542/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Bahrain has three UNESCO World Heritage properties: Qal'at al-Bahrain, the Pearling Path and the Dilmun Burial Mounds.",
+      "source": "https://whc.unesco.org/en/statesparties/bh/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Dilmun Burial Mounds include approximately 11,774 burial mounds constructed between 2200 and 1750 BCE.",
+      "source": "https://whc.unesco.org/en/list/1542/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

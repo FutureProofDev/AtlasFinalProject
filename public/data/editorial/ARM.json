@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient monasteries and Living traditions.",
+  "intro": "Explore Armenia through its historic monasteries, architecture and rich cultural traditions. Its heritage reflects centuries of religious, and cultural development in the South Caucasus.",
+  "history": {
+    "title": "Independence in 1991",
+    "text": "Armenia declared independence from the Soviet Union following a nationwide referendum held on 21 September 1991. The country marks this date as its Independence Day.",
+    "source": "https://gov.am/en/general-information/",
+    "label": "Government of Armenia"
+  },
+  "culture": {
+    "title": "The haunting sound of the duduk",
+    "tradition": "Traditional Armenian music",
+    "text": "The duduk is a traditional Armenian woodwind instrument made from apricot wood. Its warm, expressive sound is an important part of Armenian musical heritage, and its music is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/duduk-and-its-music-00092",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "arm-geghard",
+      "name": "Geghard Monastery",
+      "category": "History",
+      "text": "A medieval monastery complex partly carved into rock, surrounded by the dramatic landscape of the Upper Azat Valley.",
+      "lat": 40.140,
+      "lng": 44.818,
+      "source": "https://whc.unesco.org/en/list/960/"
+    },
+    {
+      "id": "arm-haghpat",
+      "name": "Haghpat Monastery",
+      "category": "Architecture",
+      "text": "A medieval monastery known for its stone architecture and role as an important centre of Armenian religious and cultural learning.",
+      "lat": 41.093,
+      "lng": 44.711,
+      "source": "https://whc.unesco.org/en/list/777/"
+    },
+    {
+      "id": "arm-zvartnots",
+      "name": "Zvartnots Cathedral",
+      "category": "History",
+      "text": "The archaeological remains of a remarkable seventh-century cathedral, known for its distinctive circular architectural design.",
+      "lat": 40.160,
+      "lng": 44.336,
+      "source": "https://whc.unesco.org/en/list/1011/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Armenia has three properties inscribed on the UNESCO World Heritage List, all recognised for their cultural significance.",
+      "source": "https://whc.unesco.org/en/statesparties/am/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Armenian tradition of carving and decorating cross-stones, known as khachkars, is recognised by UNESCO as intangible cultural heritage.",
+      "source": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434",
+      "label": "UNESCO"
+    }
+  ]
+}

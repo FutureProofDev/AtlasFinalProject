@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient dynasties. Timeless inventions. A civilisation of stories.",
+  "intro": "Explore China through its ancient landmarks, traditional performing arts and remarkable historical achievements. Its heritage reflects thousands of years of innovation, philosophy, craftsmanship and cultural exchange.",
+  "history": {
+    "title": "The founding of the People's Republic of China",
+    "text": "On 1 October 1949, Mao Zedong proclaimed the establishment of the People's Republic of China in Beijing, following the Chinese Civil War. The date is celebrated annually as China's National Day.",
+    "source": "https://english.www.gov.cn/archive/lawregulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html",
+    "label": "Government of China"
+  },
+  "culture": {
+    "title": "The colourful art of Peking opera",
+    "tradition": "Traditional Chinese performing arts",
+    "text": "Peking opera combines singing, spoken performance, acting, acrobatics and martial arts. Performers use elaborate costumes, symbolic facial makeup and carefully choreographed movements to tell stories about Chinese history, society and everyday life.",
+    "source": "https://ich.unesco.org/en/decisions/5.COM/6.7",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "chn-great-wall",
+      "name": "The Great Wall of China",
+      "category": "History",
+      "text": "An extensive system of defensive walls, fortresses and watchtowers built by successive Chinese dynasties over many centuries. It is one of the most recognisable architectural landmarks in the world.",
+      "lat": 40.4319,
+      "lng": 116.5704,
+      "source": "https://whc.unesco.org/en/list/438/"
+    },
+    {
+      "id": "chn-forbidden-city",
+      "name": "Forbidden City",
+      "category": "Architecture",
+      "text": "A vast imperial palace complex in Beijing that served as the home of Chinese emperors and the centre of government for centuries during the Ming and Qing dynasties.",
+      "lat": 39.9163,
+      "lng": 116.3972,
+      "source": "https://whc.unesco.org/en/list/439/"
+    },
+    {
+      "id": "chn-terracotta",
+      "name": "Terracotta Army",
+      "category": "Archaeology",
+      "text": "Thousands of life-sized clay soldiers, horses and chariots buried near the tomb of China's first emperor, Qin Shi Huang, to protect him in the afterlife.",
+      "lat": 34.3841,
+      "lng": 109.2733,
+      "source": "https://whc.unesco.org/en/list/441/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "China has 61 properties inscribed on the UNESCO World Heritage List, including cultural, natural and mixed heritage sites.",
+      "source": "https://whc.unesco.org/en/statesparties/cn/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Great Wall extends for more than 20,000 kilometres and was constructed across different periods, from the third century BCE to the seventeenth century CE.",
+      "source": "https://whc.unesco.org/en/list/438/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

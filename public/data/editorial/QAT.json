@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Desert heritage. Gulf traditions. A modern skyline.",
+  "intro": "Explore Qatar through its historic trading settlements, traditional gathering places and modern cultural landmarks. Its heritage reflects centuries of maritime trade, pearling, hospitality and life along the Arabian Gulf.",
+  "history": {
+    "title": "Qatar's independence in 1971",
+    "text": "On 3 September 1971, Qatar declared independence from British protection after the dissolution of the 1916 Anglo-Qatari Treaty. This marked the beginning of a new chapter as an independent state.",
+    "source": "https://www.diwan.gov.qa/ar-QA/About-Qatar/History-of-Qatar?sc_lang=en",
+    "label": "The Amiri Diwan"
+  },
+  "culture": {
+    "title": "The tradition of the majlis",
+    "tradition": "Qatari hospitality and social gatherings",
+    "text": "The majlis is a traditional gathering space where family members and guests meet for conversation, storytelling and discussion. Visitors are often welcomed with Arabic coffee and dates. The tradition reflects the importance of hospitality and community in Qatari society and is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/state/qatar-QA",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "qat-zubarah",
+      "name": "Al Zubarah Archaeological Site",
+      "category": "History",
+      "text": "The remains of an eighteenth-century coastal town that flourished as a centre for pearl fishing and trade. Its preserved houses, mosques, streets and defensive walls offer insight into historic Gulf trading communities.",
+      "lat": 25.9760,
+      "lng": 51.0260,
+      "source": "https://whc.unesco.org/en/list/1402/"
+    },
+    {
+      "id": "qat-mia",
+      "name": "Museum of Islamic Art",
+      "category": "Culture",
+      "text": "A landmark museum on Doha's waterfront, designed by architect I. M. Pei. Its collections feature Islamic art and objects from different regions and periods, including manuscripts, ceramics, textiles and metalwork.",
+      "lat": 25.2956,
+      "lng": 51.5387,
+      "source": "https://mia.org.qa/en/about-us/"
+    },
+    {
+      "id": "qat-souq",
+      "name": "Souq Waqif",
+      "category": "Culture",
+      "text": "A traditional marketplace in central Doha where visitors can explore shops, local foods, spices, handicrafts and cultural activities. The market reflects Qatar's historic trading traditions.",
+      "lat": 25.2867,
+      "lng": 51.5333,
+      "source": "https://imo.gov.qa/priorities/tourism"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Qatar currently has one property on UNESCO's World Heritage List: the Al Zubarah Archaeological Site, inscribed in 2013.",
+      "source": "https://whc.unesco.org/en/statesparties/qa/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The majlis was jointly inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2015 by Qatar, the United Arab Emirates, Oman and Saudi Arabia.",
+      "source": "https://ich.unesco.org/en/state/qatar-QA",
+      "label": "UNESCO"
+    }
+  ]
+}

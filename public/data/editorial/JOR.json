@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Desert wonders. Ancient kingdoms. Traditions of hospitality.",
+  "intro": "Explore Jordan through its ancient archaeological sites, dramatic desert landscapes and rich traditions of hospitality. Its heritage reflects the influence of Nabataean, Roman and Islamic civilisations.",
+  "history": {
+    "title": "Independence in 1946",
+    "text": "Jordan became an independent kingdom on 25 May 1946, ending the British Mandate period. The country was established as the Hashemite Kingdom of Transjordan before later adopting the name Hashemite Kingdom of Jordan.",
+    "source": "https://2012-2025.eca.state.gov/files/bureau/jordan_public_summary.pdf",
+    "label": "United States Department of State"
+  },
+  "culture": {
+    "title": "The tradition of Jordanian mansaf",
+    "tradition": "Traditional Jordanian cuisine and hospitality",
+    "text": "Mansaf is a traditional Jordanian dish made with lamb, rice and a fermented dried yoghurt sauce called jameed. It is commonly served during celebrations and social gatherings, symbolising generosity, hospitality and community. UNESCO recognises its cultural significance.",
+    "source": "https://ich.unesco.org/en/RL/al-mansaf-in-jordan-a-festive-banquet-and-its-social-and-cultural-meanings-01849",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "jor-petra",
+      "name": "Petra",
+      "category": "History",
+      "text": "An ancient Nabataean city partly carved into rose-coloured rock. It was once an important trading centre connecting Arabia, Egypt and the Mediterranean world.",
+      "lat": 30.3285,
+      "lng": 35.4444,
+      "source": "https://whc.unesco.org/en/list/326/"
+    },
+    {
+      "id": "jor-wadi-rum",
+      "name": "Wadi Rum Protected Area",
+      "category": "Nature",
+      "text": "A spectacular desert landscape featuring sandstone mountains, natural arches, narrow gorges and ancient rock carvings that record thousands of years of human activity.",
+      "lat": 29.5759,
+      "lng": 35.4210,
+      "source": "https://whc.unesco.org/en/list/1377/"
+    },
+    {
+      "id": "jor-quseir-amra",
+      "name": "Quseir Amra",
+      "category": "Architecture",
+      "text": "An eighth-century desert palace known for its remarkably preserved frescoes depicting human figures, animals and scenes from everyday life during the Umayyad period.",
+      "lat": 32.3286,
+      "lng": 36.5930,
+      "source": "https://whc.unesco.org/en/list/327/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Petra was an important centre of the Nabataean civilisation, with an advanced water management system that supported settlement in its dry surroundings.",
+      "source": "https://whc.unesco.org/en/list/326/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Wadi Rum contains approximately 25,000 rock carvings and 20,000 inscriptions, documenting around 12,000 years of human occupation.",
+      "source": "https://whc.unesco.org/en/list/1377/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

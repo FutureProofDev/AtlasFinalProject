@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Mountain horizons. Nomadic traditions. Stories of the Silk Road.",
+  "intro": "Explore Kyrgyzstan through its dramatic mountain landscapes, historic trading routes and nomadic cultural traditions. Its heritage reflects centuries of pastoral life, craftsmanship and connections across Central Asia.",
+  "history": {
+    "title": "Independence in 1991",
+    "text": "Kyrgyzstan declared its independence from the Soviet Union on 31 August 1991. The country marks this date annually as Independence Day.",
+    "source": "https://digitallibrary.un.org/record/275337/files/HRI_CORE_1_Add.101-EN.pdf",
+    "label": "United Nations"
+  },
+  "culture": {
+    "title": "The art of traditional felt carpets",
+    "tradition": "Ala-kiyiz and Shyrdak craftsmanship",
+    "text": "Kyrgyz felt carpets, known as ala-kiyiz and shyrdak, are made using traditional wool-processing and decorative techniques. Their colourful patterns often reflect nature and nomadic life. The craftsmanship is passed down through generations and recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/state/kyrgyzstan-KG",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "kgz-sulaiman",
+      "name": "Sulaiman-Too Sacred Mountain",
+      "category": "History",
+      "text": "A sacred mountain overlooking the city of Osh, containing ancient places of worship, caves with rock carvings and historic religious structures. It has been an important spiritual landmark for more than 1,500 years.",
+      "lat": 40.5317,
+      "lng": 72.7985,
+      "source": "https://whc.unesco.org/en/list/1230/"
+    },
+    {
+      "id": "kgz-burana",
+      "name": "Burana Tower",
+      "category": "Architecture",
+      "text": "A historic minaret near the remains of Balasagun, an important medieval city along the Silk Road. The tower is a reminder of the region's role in historic trade and cultural exchange.",
+      "lat": 42.7467,
+      "lng": 75.2500,
+      "source": "https://egov.kg/en/about-country"
+    },
+    {
+      "id": "kgz-tash-rabat",
+      "name": "Tash Rabat Caravanserai",
+      "category": "History",
+      "text": "A historic stone caravanserai in the Tian Shan mountains that provided shelter for travellers and traders moving along Central Asian trade routes.",
+      "lat": 40.8217,
+      "lng": 75.2950,
+      "source": "https://egov.kg/en/about-country"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kyrgyzstan has three UNESCO World Heritage properties: Sulaiman-Too Sacred Mountain, the Silk Roads Chang'an-Tianshan Corridor and Western Tien-Shan.",
+      "source": "https://whc.unesco.org/en/statesparties/KG/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Kyrgyz epic trilogy, Manas, Semetey and Seytek, preserves stories about the history, identity and traditions of the Kyrgyz people.",
+      "source": "https://ich.unesco.org/en/state/kyrgyzstan-KG",
+      "label": "UNESCO"
+    }
+  ]
+}

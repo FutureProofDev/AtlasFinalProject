@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient kingdoms. Sacred temples. Island landscapes.",
+  "intro": "Explore Sri Lanka through its ancient cities, Buddhist heritage and tropical landscapes. Its history reflects centuries of kingdoms, Indian Ocean trade, religious traditions and cultural exchange.",
+  "history": {
+    "title": "Sri Lanka's independence in 1948",
+    "text": "On 4 February 1948, Ceylon, now known as Sri Lanka, gained independence from British colonial rule and became a Dominion within the Commonwealth. In 1972, it became a republic and adopted the name Republic of Sri Lanka.",
+    "source": "https://www.mfa.gov.lk/en/about-us/history/milestone-list",
+    "label": "Sri Lanka Ministry of Foreign Affairs"
+  },
+  "culture": {
+    "title": "The traditional art of Rūkada Nātya",
+    "tradition": "Traditional string puppet theatre",
+    "text": "Rūkada Nātya is a traditional form of puppet theatre performed by family groups, particularly in southern coastal communities. Wooden puppets are used to present folktales, Buddhist stories and historical narratives, often combining entertainment with moral lessons. UNESCO recognised the tradition as intangible cultural heritage in 2018.",
+    "source": "https://ich.unesco.org/en/RL/rukada-natya-traditional-string-puppet-drama-in-sri-lanka-01370",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "lka-sigiriya",
+      "name": "Ancient City of Sigiriya",
+      "category": "History",
+      "text": "An ancient rock fortress and royal complex built on a dramatic rock formation. The site is known for its gardens, frescoes and remarkable historical engineering.",
+      "lat": 7.9570,
+      "lng": 80.7603,
+      "source": "https://whc.unesco.org/en/list/202/"
+    },
+    {
+      "id": "lka-galle",
+      "name": "Old Town of Galle and its Fortifications",
+      "category": "History",
+      "text": "A historic coastal town featuring a fortified settlement shaped by Portuguese, Dutch and British colonial influences. Its streets and architecture reflect centuries of Indian Ocean maritime trade.",
+      "lat": 6.0260,
+      "lng": 80.2168,
+      "source": "https://whc.unesco.org/en/list/451/"
+    },
+    {
+      "id": "lka-dambulla",
+      "name": "Rangiri Dambulla Cave Temple",
+      "category": "Culture",
+      "text": "A major Buddhist pilgrimage site featuring cave shrines decorated with religious paintings and statues. The temple complex preserves centuries of Buddhist artistic and religious traditions.",
+      "lat": 7.8567,
+      "lng": 80.6492,
+      "source": "https://whc.unesco.org/en/list/561/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Sri Lanka has eight UNESCO World Heritage properties: six cultural sites and two natural sites.",
+      "source": "https://whc.unesco.org/en/statesparties/lk",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Rūkada Nātya, Sri Lanka's traditional string puppet drama, was added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2018.",
+      "source": "https://ich.unesco.org/en/RL/rukada-natya-traditional-string-puppet-drama-in-sri-lanka-01370",
+      "label": "UNESCO"
+    }
+  ]
+}

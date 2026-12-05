@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Himalayan peaks. Sacred monasteries. Traditions of happiness.",
+  "intro": "Explore Bhutan through its mountain landscapes, Buddhist heritage and distinctive traditions. Its cultural identity is closely connected to Buddhism, traditional architecture and the development philosophy of Gross National Happiness.",
+  "history": {
+    "title": "The beginning of the Wangchuck monarchy",
+    "text": "On 17 December 1907, Ugyen Wangchuck was unanimously elected as Bhutan's first hereditary monarch, uniting the country under a central authority. Bhutan later adopted a democratic constitutional monarchy under its 2008 Constitution.",
+    "source": "https://www.mfa.gov.bt/rbedelhi/bhutan-at-glance/history/",
+    "label": "Royal Bhutanese Embassy"
+  },
+  "culture": {
+    "title": "The masked drum dance of Drametse",
+    "tradition": "Drametse Ngacham",
+    "text": "Drametse Ngacham is a sacred masked dance originating in eastern Bhutan. Performers wear colourful costumes and animal masks while dancing to drums and other instruments. The dance is performed during festivals and is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/mask-dance-of-the-drums-from-drametse-00161",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "btn-taktsang",
+      "name": "Paro Taktsang",
+      "category": "Culture",
+      "text": "Also known as the Tiger's Nest Monastery, this sacred Buddhist site is built into a cliffside overlooking the Paro Valley.",
+      "lat": 27.4916,
+      "lng": 89.3639,
+      "source": "https://bhutan.travel/"
+    },
+    {
+      "id": "btn-punakha",
+      "name": "Punakha Dzong",
+      "category": "Architecture",
+      "text": "A historic fortress-monastery situated at the meeting point of the Pho Chhu and Mo Chhu rivers. It has played an important role in Bhutan's religious and political history.",
+      "lat": 27.5916,
+      "lng": 89.8797,
+      "source": "https://whc.unesco.org/en/tentativelists/5695/"
+    },
+    {
+      "id": "btn-trongsa",
+      "name": "Trongsa Dzong",
+      "category": "History",
+      "text": "A major historic fortress overlooking the Mangde Chhu valley, closely associated with the history of Bhutan's monarchy.",
+      "lat": 27.5026,
+      "lng": 90.5079,
+      "source": "https://whc.unesco.org/en/tentativelists/5695/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Gross National Happiness is Bhutan's development philosophy, which considers wellbeing beyond economic growth alone.",
+      "source": "https://digitallibrary.un.org/record/4018395/files/HRI_CORE_BTN_2023-EN.pdf",
+      "label": "United Nations"
+    },
+    {
+      "text": "Bhutan currently has no properties inscribed on the UNESCO World Heritage List, although it has eight sites on UNESCO's Tentative List.",
+      "source": "https://whc.unesco.org/en/statesparties/bt/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

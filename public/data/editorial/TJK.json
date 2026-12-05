@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Mountain kingdoms. Silk Road heritage. Living traditions.",
+  "intro": "Explore Tajikistan through its ancient settlements, dramatic mountain landscapes and traditional crafts. Its heritage reflects Persian cultural influences, historic trade routes and centuries of life in Central Asia.",
+  "history": {
+    "title": "Tajikistan's independence in 1991",
+    "text": "On 9 September 1991, Tajikistan declared independence following the dissolution of the Soviet Union. The country subsequently established itself as an independent republic in Central Asia.",
+    "source": "https://www.britannica.com/place/Tajikistan/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The traditional music of Shashmaqom",
+    "tradition": "Classical Central Asian music",
+    "text": "Shashmaqom is a traditional musical genre combining vocal performances with instrumental music and poetry. It developed in the historic cultural centres of Central Asia and is shared by Tajik and Uzbek communities. UNESCO recognises it as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/shashmaqom-00089",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "tjk-sarazm",
+      "name": "Proto-urban Site of Sarazm",
+      "category": "Archaeology",
+      "text": "An ancient settlement dating back more than 5,500 years, with archaeological remains showing early agriculture, metalworking and trade connections across Central Asia.",
+      "lat": 39.5070,
+      "lng": 67.4650,
+      "source": "https://whc.unesco.org/en/list/1141/"
+    },
+    {
+      "id": "tjk-pamir",
+      "name": "Tajik National Park (Mountains of the Pamirs)",
+      "category": "Nature",
+      "text": "A vast mountain landscape featuring glaciers, high-altitude lakes and dramatic peaks. It forms part of the Pamir mountain system, often described as the Roof of the World.",
+      "lat": 38.7500,
+      "lng": 72.2500,
+      "source": "https://whc.unesco.org/en/list/1252/"
+    },
+    {
+      "id": "tjk-hissar",
+      "name": "Hissar Fortress",
+      "category": "History",
+      "text": "A historic fortress near Dushanbe associated with the region's past as a centre of settlement and trade. Its surviving entrance gate is a prominent reminder of the area's architectural heritage.",
+      "lat": 38.5250,
+      "lng": 68.5510,
+      "source": "https://www.advantour.com/tajikistan/hissar-fortress.htm"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Tajikistan has two UNESCO World Heritage properties: the Proto-urban Site of Sarazm and Tajik National Park.",
+      "source": "https://whc.unesco.org/en/statesparties/tj/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Shashmaqom is a musical tradition shared by Tajikistan and Uzbekistan and was proclaimed a UNESCO Masterpiece of the Oral and Intangible Heritage of Humanity in 2003.",
+      "source": "https://ich.unesco.org/en/RL/shashmaqom-00089",
+      "label": "UNESCO"
+    }
+  ]
+}

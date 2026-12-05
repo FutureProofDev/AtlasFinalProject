@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Mediterranean shores. Ancient kingdoms. Byzantine treasures.",
+  "intro": "Explore Cyprus through its archaeological treasures, historic towns and distinctive Mediterranean culture. Its position at the crossroads of Europe, Asia and Africa has shaped centuries of cultural exchange.",
+  "history": {
+    "title": "Independence in 1960",
+    "text": "Cyprus gained independence from British colonial rule on 16 August 1960, becoming the Republic of Cyprus. Its independence followed agreements reached between Britain, Greece, Turkey and representatives of the Cypriot communities.",
+    "source": "https://www.gov.cy/en/",
+    "label": "Government of Cyprus"
+  },
+  "culture": {
+    "title": "The tradition of Byzantine icon painting",
+    "tradition": "Byzantine religious art",
+    "text": "Byzantine icon painting is an important part of Cyprus's religious and artistic heritage. The island preserves historic churches decorated with intricate religious paintings that reflect centuries of Orthodox Christian tradition.",
+    "source": "https://ich.unesco.org/en/RL/byzantine-churches-of-troodos-region-00006",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "cyp-paphos",
+      "name": "Archaeological Site of Paphos",
+      "category": "Archaeology",
+      "text": "An important archaeological area containing ancient villas, theatres, tombs and remarkable Roman mosaics depicting scenes from mythology.",
+      "lat": 34.7580,
+      "lng": 32.4050,
+      "source": "https://whc.unesco.org/en/list/79/"
+    },
+    {
+      "id": "cyp-khirokitia",
+      "name": "Choirokoitia",
+      "category": "History",
+      "text": "A well-preserved Neolithic settlement that provides evidence of early farming communities and organised village life in Cyprus.",
+      "lat": 34.7960,
+      "lng": 33.3430,
+      "source": "https://whc.unesco.org/en/list/848/"
+    },
+    {
+      "id": "cyp-troodos",
+      "name": "Painted Churches of Troodos",
+      "category": "Culture",
+      "text": "A collection of historic Byzantine churches in the Troodos Mountains, known for their richly decorated interiors and religious paintings.",
+      "lat": 34.9840,
+      "lng": 32.8000,
+      "source": "https://whc.unesco.org/en/list/351/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Cyprus has three UNESCO World Heritage properties: Paphos, Choirokoitia and the Painted Churches of the Troodos Region.",
+      "source": "https://whc.unesco.org/en/statesparties/cy/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The archaeological site of Paphos is closely associated with the ancient Greek goddess Aphrodite, who was worshipped on the island.",
+      "source": "https://whc.unesco.org/en/list/79/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

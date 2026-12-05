@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Garden city. Cultural crossroads. Stories of transformation.",
+  "intro": "Explore Singapore through its historic landmarks, multicultural food traditions and carefully preserved green spaces. Its heritage reflects centuries of maritime trade, migration and development into a modern global city.",
+  "history": {
+    "title": "Singapore's independence in 1965",
+    "text": "On 9 August 1965, Singapore became an independent and sovereign republic following its separation from Malaysia. This marked the beginning of its development as an independent nation.",
+    "source": "https://sso.agc.gov.sg/Act/RSIA1965",
+    "label": "Singapore Statutes Online"
+  },
+  "culture": {
+    "title": "The community tradition of hawker culture",
+    "tradition": "Multicultural food and community dining",
+    "text": "Hawker culture brings people together in shared dining spaces where independent food vendors prepare affordable local dishes. The tradition reflects Singapore's multicultural society, with food influences from Chinese, Malay, Indian and other communities. UNESCO recognised Singapore's hawker culture as intangible cultural heritage in 2020.",
+    "source": "https://ich.unesco.org/en/state/singapore-SG",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "sgp-botanic",
+      "name": "Singapore Botanic Gardens",
+      "category": "Nature",
+      "text": "A historic tropical garden established in 1859, known for its botanical research, conservation work and landscaped grounds. It became Singapore's first UNESCO World Heritage Site in 2015.",
+      "lat": 1.3138,
+      "lng": 103.8159,
+      "source": "https://whc.unesco.org/en/list/1483/"
+    },
+    {
+      "id": "sgp-fort-canning",
+      "name": "Fort Canning Park",
+      "category": "History",
+      "text": "A historic hill in central Singapore associated with early settlements, colonial administration and important events during the Second World War. Today, it is a popular heritage and recreational park.",
+      "lat": 1.2950,
+      "lng": 103.8460,
+      "source": "https://www.nparks.gov.sg/visit/parks/park-detail/fort-canning-park"
+    },
+    {
+      "id": "sgp-kampong-glam",
+      "name": "Kampong Glam",
+      "category": "Culture",
+      "text": "A historic neighbourhood known for its Malay and Muslim heritage, traditional businesses, colourful shophouses and the prominent Sultan Mosque.",
+      "lat": 1.3020,
+      "lng": 103.8590,
+      "source": "https://www.roots.gov.sg/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Singapore Botanic Gardens is the country's only UNESCO World Heritage property and was inscribed in 2015.",
+      "source": "https://whc.unesco.org/en/statesparties/sg/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Singapore's hawker culture was added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2020.",
+      "source": "https://ich.unesco.org/en/state/singapore-SG",
+      "label": "UNESCO"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient palaces. Mountain temples. A culture that inspires.",
+  "intro": "Explore South Korea through its historic palaces, Buddhist temples and distinctive food traditions. Its heritage reflects centuries of royal history, philosophical traditions and cultural exchange, alongside rapid modern development.",
+  "history": {
+    "title": "The establishment of the Republic of Korea in 1948",
+    "text": "Following liberation from Japanese colonial rule in 1945, the Korean Peninsula was divided into northern and southern occupation zones. The Republic of Korea was officially established in the south on 15 August 1948, with Seoul as its capital.",
+    "source": "https://www.korea.net/Government/Constitution-and-Government/Constitution",
+    "label": "Korea.net — Official Government Website"
+  },
+  "culture": {
+    "title": "Kimjang: the tradition of making and sharing kimchi",
+    "tradition": "Korean food and community traditions",
+    "text": "Kimjang is the traditional practice of preparing and sharing large quantities of kimchi, especially before winter. Families and neighbours work together to preserve vegetables through fermentation. The practice strengthens community relationships and is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/kimjang-00881",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "kor-changdeokgung",
+      "name": "Changdeokgung Palace Complex",
+      "category": "History",
+      "text": "A royal palace built during the Joseon Dynasty, known for its traditional Korean architecture and harmonious relationship with its surrounding gardens. It served as an important royal residence for centuries.",
+      "lat": 37.5794,
+      "lng": 126.9910,
+      "source": "https://whc.unesco.org/en/list/816/"
+    },
+    {
+      "id": "kor-bulguksa",
+      "name": "Bulguksa Temple",
+      "category": "Culture",
+      "text": "An important Buddhist temple in Gyeongju, originally constructed during the Silla Kingdom. Its stone pagodas, bridges and temple buildings demonstrate the artistic and architectural achievements of ancient Korea.",
+      "lat": 35.7900,
+      "lng": 129.3320,
+      "source": "https://whc.unesco.org/en/list/736/"
+    },
+    {
+      "id": "kor-jeju",
+      "name": "Jeju Volcanic Island and Lava Tubes",
+      "category": "Nature",
+      "text": "A volcanic landscape featuring dramatic rock formations, lava tubes and Mount Hallasan, South Korea's highest mountain. Its geological features provide insight into volcanic activity and the formation of the island.",
+      "lat": 33.3617,
+      "lng": 126.5292,
+      "source": "https://whc.unesco.org/en/list/1264/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "South Korea has 17 properties on UNESCO's World Heritage List, including 15 cultural properties and two natural properties.",
+      "source": "https://whc.unesco.org/en/statesparties/KR",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kimjang, the making and sharing of kimchi, was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2013.",
+      "source": "https://ich.unesco.org/en/RL/kimjang-00881",
+      "label": "UNESCO"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient kingdoms. Towering cities. Heritage across the desert.",
+  "intro": "Explore Yemen through its ancient settlements, historic architecture and traditional customs. Its heritage reflects centuries of trade, agriculture, craftsmanship and cultural exchange across the Arabian Peninsula and Indian Ocean.",
+  "history": {
+    "title": "The unification of Yemen in 1990",
+    "text": "On 22 May 1990, the Yemen Arab Republic in the north and the People's Democratic Republic of Yemen in the south united to form the Republic of Yemen. Sana'a became the capital of the unified country.",
+    "source": "https://www.britannica.com/place/Yemen/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The traditional use of henna",
+    "tradition": "Henna rituals and social celebrations",
+    "text": "Henna is traditionally used in Yemen and other communities across the region to decorate hands and feet during weddings, celebrations and important social occasions. The practice involves preparing natural henna paste and applying decorative patterns, often as part of shared family and community rituals. UNESCO recognises these traditions as intangible cultural heritage shared by several countries.",
+    "source": "https://ich.unesco.org/en/RL/henna-rituals-aesthetic-and-social-practices-02116",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "yem-shibam",
+      "name": "Old Walled City of Shibam",
+      "category": "History",
+      "text": "A historic city famous for its tall mud-brick tower houses, some rising several storeys above the ground. Its distinctive architecture has earned it the nickname Manhattan of the Desert.",
+      "lat": 15.9260,
+      "lng": 48.6260,
+      "source": "https://whc.unesco.org/en/list/192/"
+    },
+    {
+      "id": "yem-sanaa",
+      "name": "Old City of Sana'a",
+      "category": "Culture",
+      "text": "A historic city known for its distinctive multi-storey tower houses, decorated façades, traditional markets and ancient mosques. Its architecture reflects centuries of settlement and craftsmanship.",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "source": "https://whc.unesco.org/en/list/385/"
+    },
+    {
+      "id": "yem-socotra",
+      "name": "Socotra Archipelago",
+      "category": "Nature",
+      "text": "An island group in the Arabian Sea known for its unusual plant life and high number of endemic species. Its distinctive landscapes include the famous dragon blood tree, which has an umbrella-shaped canopy.",
+      "lat": 12.5000,
+      "lng": 53.8000,
+      "source": "https://whc.unesco.org/en/list/1263/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Yemen has five properties on UNESCO's World Heritage List, including the ancient cities of Shibam and Sana'a, the Socotra Archipelago and the Landmarks of the Ancient Kingdom of Saba.",
+      "source": "https://whc.unesco.org/en/statesparties/ye/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Henna rituals and social practices were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2024 as a tradition shared by several countries, including Yemen.",
+      "source": "https://ich.unesco.org/en/RL/henna-rituals-aesthetic-and-social-practices-02116",
+      "label": "UNESCO"
+    }
+  ]
+}

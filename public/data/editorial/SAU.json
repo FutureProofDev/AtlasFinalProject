@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Desert landscapes. Ancient trade routes. Traditions of hospitality.",
+  "intro": "Explore Saudi Arabia through its archaeological treasures, historic settlements and traditional customs. Its heritage reflects centuries of trade, religious history, desert life and cultural exchange across the Arabian Peninsula.",
+  "history": {
+    "title": "The unification of Saudi Arabia in 1932",
+    "text": "After decades of unifying different regions of the Arabian Peninsula, King Abdulaziz issued a royal decree establishing the Kingdom of Saudi Arabia. The unified kingdom officially came into existence on 23 September 1932, a date now celebrated as Saudi National Day.",
+    "source": "https://www.mofa.gov.sa/en/ksa/Pages/nationalday.aspx",
+    "label": "Saudi Ministry of Foreign Affairs"
+  },
+  "culture": {
+    "title": "The tradition of Arabic coffee",
+    "tradition": "Arabic coffee and hospitality",
+    "text": "Arabic coffee, commonly served with dates, is an important part of Saudi hospitality. It is traditionally offered to welcome guests and during family and community gatherings. The preparation and serving of Arabic coffee are recognised by UNESCO as intangible cultural heritage shared by several countries.",
+    "source": "https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-01074",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "sau-hegra",
+      "name": "Hegra Archaeological Site",
+      "category": "Archaeology",
+      "text": "An ancient Nabataean city featuring monumental rock-cut tombs and inscriptions. Hegra was an important trading settlement and is Saudi Arabia's first UNESCO World Heritage property.",
+      "lat": 26.8040,
+      "lng": 37.9530,
+      "source": "https://whc.unesco.org/en/list/1293/"
+    },
+    {
+      "id": "sau-diriyah",
+      "name": "At-Turaif District in ad-Dir'iyah",
+      "category": "History",
+      "text": "A historic district near Riyadh that served as the first capital of the Saudi dynasty. Its traditional Najdi mud-brick architecture reflects an important period in the region's political and cultural history.",
+      "lat": 24.7333,
+      "lng": 46.5733,
+      "source": "https://whc.unesco.org/en/list/1329/"
+    },
+    {
+      "id": "sau-al-ahsa",
+      "name": "Al-Ahsa Oasis",
+      "category": "Nature",
+      "text": "A vast oasis landscape featuring palm groves, springs, canals and historic settlements. It demonstrates how communities have adapted to and cultivated life in an arid environment over many generations.",
+      "lat": 25.3833,
+      "lng": 49.5833,
+      "source": "https://whc.unesco.org/en/list/1563/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Saudi Arabia has eight properties on UNESCO's World Heritage List, including Hegra, At-Turaif and Al-Ahsa Oasis.",
+      "source": "https://whc.unesco.org/en/statesparties/sa/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Arabic coffee is recognised by UNESCO as a symbol of generosity and a tradition shared by Saudi Arabia and several other countries.",
+      "source": "https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-01074",
+      "label": "UNESCO"
+    }
+  ]
+}

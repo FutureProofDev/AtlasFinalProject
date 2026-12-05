@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Tropical rainforests. Cultural crossroads. Heritage in every detail.",
+  "intro": "Explore Malaysia through its historic cities, diverse cultural traditions and remarkable natural landscapes. Its position along important maritime trade routes has shaped a society influenced by Malay, Chinese, Indian and Indigenous communities.",
+  "history": {
+    "title": "The formation of modern Malaysia in 1963",
+    "text": "Malaysia was formed on 16 September 1963 through the federation of Malaya, Sabah, Sarawak and Singapore. Singapore later separated from the federation in 1965.",
+    "source": "https://www.malaysia.gov.my/portal/content/30114",
+    "label": "Government of Malaysia"
+  },
+  "culture": {
+    "title": "The art of Malaysian batik",
+    "tradition": "Traditional textile craftsmanship",
+    "text": "Malaysian batik is a textile art that uses wax-resist dyeing to create colourful patterns on fabric. Designs often feature flowers, leaves and other natural forms. Batik is worn for everyday occasions and special celebrations, reflecting Malaysia's artistic traditions.",
+    "source": "https://www.malaysia.gov.my/portal/content/30114",
+    "label": "Government of Malaysia"
+  },
+  "sites": [
+    {
+      "id": "mys-melaka",
+      "name": "Historic City of Melaka",
+      "category": "History",
+      "text": "A historic port city shaped by centuries of trade and cultural exchange, with architectural influences from Malay, Portuguese, Dutch and British periods.",
+      "lat": 2.1944,
+      "lng": 102.2491,
+      "source": "https://whc.unesco.org/en/list/1223/"
+    },
+    {
+      "id": "mys-george-town",
+      "name": "George Town",
+      "category": "Culture",
+      "text": "A historic city in Penang known for its multicultural architecture, traditional shophouses, temples and long history as a trading port.",
+      "lat": 5.4141,
+      "lng": 100.3288,
+      "source": "https://whc.unesco.org/en/list/1223/"
+    },
+    {
+      "id": "mys-kinabalu",
+      "name": "Kinabalu Park",
+      "category": "Nature",
+      "text": "A protected mountain landscape in Sabah, home to Mount Kinabalu and a remarkable variety of plant and animal life across different ecological zones.",
+      "lat": 6.0750,
+      "lng": 116.5580,
+      "source": "https://whc.unesco.org/en/list/1012/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Malaysia has five UNESCO World Heritage properties, including cultural sites and natural landscapes.",
+      "source": "https://whc.unesco.org/en/statesparties/my/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The historic cities of Melaka and George Town reflect centuries of trade and cultural exchange between Asia and Europe.",
+      "source": "https://whc.unesco.org/en/list/1223/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

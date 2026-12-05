@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Endless steppes. Nomadic traditions. Ancient Silk Road stories.",
+  "intro": "Explore Kazakhstan through its vast steppe landscapes, historic monuments and nomadic cultural traditions. Its position in Central Asia made it an important part of the historic Silk Road trade networks.",
+  "history": {
+    "title": "Independence in 1991",
+    "text": "Kazakhstan declared its independence from the Soviet Union on 16 December 1991, becoming the last Soviet republic to do so. The country marks this date annually as Independence Day.",
+    "source": "https://www.gov.kz/memleket/entities/mfa/press/article/details/676?lang=en",
+    "label": "Ministry of Foreign Affairs of Kazakhstan"
+  },
+  "culture": {
+    "title": "The music of the dombra",
+    "tradition": "Traditional Kazakh music",
+    "text": "The dombra is a traditional two-stringed instrument closely associated with Kazakh culture. It is used to perform kuy, instrumental compositions that communicate stories, emotions and memories. The traditional art of dombra kuy is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/kazakh-traditional-art-of-dombra-kuy-00996",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "kaz-yasawi",
+      "name": "Mausoleum of Khoja Ahmed Yasawi",
+      "category": "Architecture",
+      "text": "A monumental mausoleum in Turkestan built between 1389 and 1405. Its impressive dome, decorative brickwork and architectural design reflect the achievements of the Timurid period.",
+      "lat": 43.2977,
+      "lng": 68.2740,
+      "source": "https://whc.unesco.org/en/list/1103/"
+    },
+    {
+      "id": "kaz-tamgaly",
+      "name": "Tamgaly Petroglyphs",
+      "category": "Archaeology",
+      "text": "An archaeological landscape containing thousands of ancient rock carvings depicting animals, people and scenes from prehistoric life and early communities.",
+      "lat": 43.8000,
+      "lng": 75.5333,
+      "source": "https://whc.unesco.org/en/list/1145/"
+    },
+    {
+      "id": "kaz-saryarka",
+      "name": "Saryarka Steppe and Lakes",
+      "category": "Nature",
+      "text": "A protected natural landscape of open grasslands and wetlands that provides important habitats for migratory birds, including threatened species.",
+      "lat": 50.4260,
+      "lng": 69.1880,
+      "source": "https://whc.unesco.org/en/list/1102/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kazakhstan is the world's largest landlocked country, covering a vast area of Central Asia.",
+      "source": "https://www.britannica.com/place/Kazakhstan",
+      "label": "Encyclopaedia Britannica"
+    },
+    {
+      "text": "The Mausoleum of Khoja Ahmed Yasawi was built between 1389 and 1405 and is one of the largest and best-preserved structures from the Timurid period.",
+      "source": "https://whc.unesco.org/en/list/1103/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
