@@ -1,0 +1,40 @@
+{
+  "tagline": "Providence Island: a window into Liberia's stories and landscapes.",
+  "intro": "Explore Liberia through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Providence Island and Liberia's founding",
+    "text": "On 1 January 1822, freed African Americans landed on Providence Island, which later became a meeting place for settlers and local communities. UNESCO includes the island on Liberia's Tentative List as a site connected to the country's formation.",
+    "source": "https://whc.unesco.org/en/tentativelists/6247/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Kpelle folktales",
+    "tradition": "Kpelle folktales",
+    "text": "Kpelle folktales feature NaaSi, the spider trickster, who uses wit to escape trouble and challenge stronger characters. Spider tales explore cleverness, trust and consequences. It is folklore, not a historical account.",
+    "source": "https://patricksplace.org/folktales/",
+    "label": "Liberian folktales collection"
+  },
+  "sites": [
+    {
+      "id": "lbr-providence-island",
+      "name": "Providence Island",
+      "category": "History",
+      "text": "Providence Island is a notable landscape or cultural place in Liberia; see the country's UNESCO heritage profile for its heritage context.",
+      "lat": 6.32,
+      "lng": -10.81,
+      "source": "https://whc.unesco.org/en/tentativelists/6247/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Providence Island is on Liberia's UNESCO Tentative List and is associated with the formation of the country.",
+      "source": "https://whc.unesco.org/en/tentativelists/6247/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kpelle folktales feature NaaSi, the spider trickster, who uses wit to escape trouble and challenge stronger characters.",
+      "source": "https://patricksplace.org/folktales/",
+      "label": "Liberian folktales collection"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Bijagos Archipelago: a window into Guinea-Bissau's stories and landscapes.",
+  "intro": "Explore Guinea-Bissau through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Bijagos Archipelago joins the World Heritage List",
+    "text": "UNESCO inscribed Bijagos Archipelago as a natural World Heritage property in 2025, recognizing its significance in Guinea-Bissau. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1431/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Bijago oral tradition",
+    "tradition": "Bijago oral tradition",
+    "text": "A university collection documents 25 traditional tales from Guinea-Bissau, most drawn from oral culture and retold in families, among friends and in schools. Together, the tales preserve a varied national storytelling tradition. It is folklore, not a historical account.",
+    "source": "https://www.repositorio.ufal.br/jspui/handle/123456789/14586",
+    "label": "Federal University of Alagoas Repository"
+  },
+  "sites": [
+    {
+      "id": "gnb-bijagos-archipelago",
+      "name": "Bijagos Archipelago",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Guinea-Bissau, inscribed in 2025.",
+      "lat": 11.2,
+      "lng": -16.1,
+      "source": "https://whc.unesco.org/en/list/1431/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Bijagos Archipelago as a World Heritage property in 2025.",
+      "source": "https://whc.unesco.org/en/list/1431/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "A university collection documents 25 traditional tales from Guinea-Bissau, most drawn from oral culture and retold in families, among friends and in schools.",
+      "source": "https://www.repositorio.ufal.br/jspui/handle/123456789/14586",
+      "label": "Federal University of Alagoas Repository"
+    }
+  ]
+}

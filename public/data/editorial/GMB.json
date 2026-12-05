@@ -1,0 +1,40 @@
+{
+  "tagline": "Kunta Kinteh Island and Related Sites: a window into Gambia's stories and landscapes.",
+  "intro": "Explore Gambia through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Kunta Kinteh Island and Related Sites enters the World Heritage record",
+    "text": "UNESCO inscribed Kunta Kinteh Island and Related Sites as a cultural World Heritage property in 2003, recognizing its significance in Gambia. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/761/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Mandinka oral epic",
+    "tradition": "Mandinka oral epic",
+    "text": "The Epic of Sundiata tells of the Mandinka founder-king's difficult childhood, exile and eventual return to unite allies. Griots preserve and interpret the story through performance. It is folklore, not a historical account.",
+    "source": "https://www.cambridge.org/core/journals/journal-of-african-history/article/oral-tradition-as-seen-from-bamako-kuma-malinke-historiography-sundiata-keita-to-almamy-samori-toure-by-nubia-kai-lanham-md-lexington-books-2014-pp-xii-340-100-hardback-isbn-9780739182680/4063944C1008E3A31187A7F1C54CC78A",
+    "label": "Journal of African History, Cambridge University Press"
+  },
+  "sites": [
+    {
+      "id": "gmb-kunta-kinteh-island-and-related-sites",
+      "name": "Kunta Kinteh Island and Related Sites",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Gambia, inscribed in 2003.",
+      "lat": 13.317,
+      "lng": -16.36,
+      "source": "https://whc.unesco.org/en/list/761/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Kunta Kinteh Island and Related Sites on the World Heritage List in 2003.",
+      "source": "https://whc.unesco.org/en/list/761/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Epic of Sundiata tells of the Mandinka founder-king's difficult childhood, exile and eventual return to unite allies.",
+      "source": "https://www.cambridge.org/core/journals/journal-of-african-history/article/oral-tradition-as-seen-from-bamako-kuma-malinke-historiography-sundiata-keita-to-almamy-samori-toure-by-nubia-kai-lanham-md-lexington-books-2014-pp-xii-340-100-hardback-isbn-9780739182680/4063944C1008E3A31187A7F1C54CC78A",
+      "label": "Journal of African History, Cambridge University Press"
+    }
+  ]
+}

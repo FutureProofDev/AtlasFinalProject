@@ -1,0 +1,40 @@
+{
+  "tagline": "Rock-Hewn Churches of Lalibela: a window into Ethiopia's stories and landscapes.",
+  "intro": "Explore Ethiopia through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Rock-Hewn Churches of Lalibela enters the World Heritage record",
+    "text": "UNESCO inscribed Rock-Hewn Churches of Lalibela as a cultural World Heritage property in 1978, recognizing its significance in Ethiopia. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/18/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Ethiopian Christian legend",
+    "tradition": "Ethiopian Christian legend",
+    "text": "The Kebra Nagast recounts the legendary journey of the Ark of the Covenant from Jerusalem to Ethiopia with Menelik I. It is a foundational religious narrative, not independently verified history. It is folklore, not a historical account.",
+    "source": "https://www.britannica.com/topic/Kebra-Nagast",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "eth-rock-hewn-churches-of-lalibela",
+      "name": "Rock-Hewn Churches of Lalibela",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Ethiopia, inscribed in 1978.",
+      "lat": 12.031,
+      "lng": 39.047,
+      "source": "https://whc.unesco.org/en/list/18/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Rock-Hewn Churches of Lalibela on the World Heritage List in 1978.",
+      "source": "https://whc.unesco.org/en/list/18/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Kebra Nagast recounts the legendary journey of the Ark of the Covenant from Jerusalem to Ethiopia with Menelik I.",
+      "source": "https://www.britannica.com/topic/Kebra-Nagast",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

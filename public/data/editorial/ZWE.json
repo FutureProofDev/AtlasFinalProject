@@ -1,0 +1,40 @@
+{
+  "tagline": "Mana Pools National Park: a window into Zimbabwe's stories and landscapes.",
+  "intro": "Explore Zimbabwe through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Mana Pools National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Mana Pools National Park as a natural World Heritage property in 1984, recognizing its significance in Zimbabwe. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/302/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Tonga folklore",
+    "tradition": "Tonga folklore",
+    "text": "Tonga stories tell of Nyami Nyami, the river spirit said to protect the people of the Zambezi Valley. The account is associated with the river's power and the disruption caused by the Kariba Dam. It is folklore, not a historical account.",
+    "source": "https://en.wikipedia.org/wiki/Nyami_Nyami",
+    "label": "Nyami Nyami folklore overview"
+  },
+  "sites": [
+    {
+      "id": "zwe-mana-pools-national-park",
+      "name": "Mana Pools National Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Zimbabwe, inscribed in 1984.",
+      "lat": -15.75,
+      "lng": 29.4,
+      "source": "https://whc.unesco.org/en/list/302/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Mana Pools National Park on the World Heritage List in 1984.",
+      "source": "https://whc.unesco.org/en/list/302/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Tonga stories tell of Nyami Nyami, the river spirit said to protect the people of the Zambezi Valley.",
+      "source": "https://en.wikipedia.org/wiki/Nyami_Nyami",
+      "label": "Nyami Nyami folklore overview"
+    }
+  ]
+}

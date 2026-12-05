@@ -1,0 +1,40 @@
+{
+  "tagline": "Obo Natural Park: a window into Sao Tome and Principe's stories and landscapes.",
+  "intro": "Explore Sao Tome and Principe through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "The volcanic islands and Obo parks on the Tentative List",
+    "text": "UNESCO's Tentative List describes the volcanic islands of Sao Tome and Principe and notes that the Obo natural parks were established in 2006. The parks protect forest, coastal and marine ecosystems across the islands.",
+    "source": "https://whc.unesco.org/en/tentativelists/6645/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Tchiloli: a play in search of justice",
+    "tradition": "Tchiloli",
+    "text": "Tchiloli is open-air theatre built around a murder trial in which the emperor's son is judged and convicted despite his royal status. The performance presents justice as a shared community value. It is folklore, not a historical account.",
+    "source": "https://ich.unesco.org/en/RL/tchiloli-living-theatre-of-sao-tome-and-principe-in-the-quest-of-justice-02309",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "stp-obo-natural-park",
+      "name": "Obo Natural Park",
+      "category": "Nature",
+      "text": "Obo Natural Park protects forest, coastal and marine ecosystems on Sao Tome.",
+      "lat": -0.25,
+      "lng": 6.6,
+      "source": "https://whc.unesco.org/en/tentativelists/6645/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Obo natural parks were established in 2006.",
+      "source": "https://whc.unesco.org/en/tentativelists/6645/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Tchiloli's central story is a public murder trial in which an emperor's son is convicted.",
+      "source": "https://ich.unesco.org/en/RL/tchiloli-living-theatre-of-sao-tome-and-principe-in-the-quest-of-justice-02309",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

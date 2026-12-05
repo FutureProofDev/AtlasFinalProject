@@ -1,0 +1,40 @@
+{
+  "tagline": "Tsodilo: a window into Botswana's stories and landscapes.",
+  "intro": "Explore Botswana through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Tsodilo enters the World Heritage record",
+    "text": "UNESCO inscribed Tsodilo as a cultural World Heritage property in 2001, recognizing its significance in Botswana. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1021/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from San folklore",
+    "tradition": "San folklore",
+    "text": "Tsodilo is sacred to San and Hambukushu communities, whose ancestral spirits are associated with the hills. Local tradition also connects the landscape with rituals for assistance and rain. It is folklore, not a historical account.",
+    "source": "https://www.botswanatourism.co.bw/index.php/explore/tsodilo-hills",
+    "label": "Botswana Tourism Organisation"
+  },
+  "sites": [
+    {
+      "id": "bwa-tsodilo",
+      "name": "Tsodilo",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Botswana, inscribed in 2001.",
+      "lat": -18.76,
+      "lng": 21.75,
+      "source": "https://whc.unesco.org/en/list/1021/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Tsodilo on the World Heritage List in 2001.",
+      "source": "https://whc.unesco.org/en/list/1021/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Tsodilo is sacred to San and Hambukushu communities, whose ancestral spirits are associated with the hills.",
+      "source": "https://www.botswanatourism.co.bw/index.php/explore/tsodilo-hills",
+      "label": "Botswana Tourism Organisation"
+    }
+  ]
+}

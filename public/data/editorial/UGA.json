@@ -1,0 +1,40 @@
+{
+  "tagline": "Bwindi Impenetrable National Park: a window into Uganda's stories and landscapes.",
+  "intro": "Explore Uganda through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Bwindi Impenetrable National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Bwindi Impenetrable National Park as a natural World Heritage property in 1994, recognizing its significance in Uganda. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/682/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Baganda Kintu tradition",
+    "tradition": "Baganda Kintu tradition",
+    "text": "The Kintu story tells of the first man's arrival in Buganda, his marriage to Nambi and the trials that follow when she returns from heaven. The narrative explains human origins and the presence of hardship. It is folklore, not a historical account.",
+    "source": "https://searchworks.stanford.edu/view/3113032",
+    "label": "Stanford University Libraries"
+  },
+  "sites": [
+    {
+      "id": "uga-bwindi-impenetrable-national-park",
+      "name": "Bwindi Impenetrable National Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Uganda, inscribed in 1994.",
+      "lat": -1.05,
+      "lng": 29.67,
+      "source": "https://whc.unesco.org/en/list/682/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Bwindi Impenetrable National Park on the World Heritage List in 1994.",
+      "source": "https://whc.unesco.org/en/list/682/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Kintu story tells of the first man's arrival in Buganda, his marriage to Nambi and the trials that follow when she returns from heaven.",
+      "source": "https://searchworks.stanford.edu/view/3113032",
+      "label": "Stanford University Libraries"
+    }
+  ]
+}

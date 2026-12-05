@@ -1,0 +1,40 @@
+{
+  "tagline": "Virunga National Park: a window into DR Congo's stories and landscapes.",
+  "intro": "Explore DR Congo through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Virunga National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Virunga National Park as a natural World Heritage property in 1979, recognizing its significance in DR Congo. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/63/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Mongo creation tradition",
+    "tradition": "Mongo creation tradition",
+    "text": "In a Mongo creation account, the creator Bumba brings the world into being and releases the first creatures from his body. The story gives a mythic explanation of creation, not a historical account. It is folklore, not a historical account.",
+    "source": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095535192",
+    "label": "Oxford Reference"
+  },
+  "sites": [
+    {
+      "id": "cod-virunga-national-park",
+      "name": "Virunga National Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in DR Congo, inscribed in 1979.",
+      "lat": -0.5,
+      "lng": 29.5,
+      "source": "https://whc.unesco.org/en/list/63/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Virunga National Park on the World Heritage List in 1979.",
+      "source": "https://whc.unesco.org/en/list/63/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In a Mongo creation account, the creator Bumba brings the world into being and releases the first creatures from his body.",
+      "source": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095535192",
+      "label": "Oxford Reference"
+    }
+  ]
+}

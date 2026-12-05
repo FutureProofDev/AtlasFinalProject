@@ -1,0 +1,40 @@
+{
+  "tagline": "Lop'-Okanda: a window into Gabon's stories and landscapes.",
+  "intro": "Explore Gabon through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Lop'-Okanda enters the World Heritage record",
+    "text": "UNESCO inscribed Lop'-Okanda as a natural World Heritage property in 2007, recognizing its significance in Gabon. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1147/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Ekang Mvet epic tradition",
+    "tradition": "Ekang Mvet epic tradition",
+    "text": "Mvet Oyeng performers sing epic stories while playing a stringed instrument, with the audience joining in. The tradition carries community history and values through performance. It is folklore, not a historical account.",
+    "source": "https://ich.unesco.org/en/RL/mvet-oyeng-musical-art-practices-and-skills-associated-with-the-ekang-community-02253",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "gab-lop-okanda",
+      "name": "Lop'-Okanda",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Gabon, inscribed in 2007.",
+      "lat": 0.1,
+      "lng": 11.6,
+      "source": "https://whc.unesco.org/en/list/1147/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Lop'-Okanda on the World Heritage List in 2007.",
+      "source": "https://whc.unesco.org/en/list/1147/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Mvet Oyeng performers sing epic stories while playing a stringed instrument, with the audience joining in.",
+      "source": "https://ich.unesco.org/en/RL/mvet-oyeng-musical-art-practices-and-skills-associated-with-the-ekang-community-02253",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

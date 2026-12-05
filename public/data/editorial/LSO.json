@@ -1,0 +1,40 @@
+{
+  "tagline": "Maloti-Drakensberg Park: a window into Lesotho's stories and landscapes.",
+  "intro": "Explore Lesotho through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Maloti-Drakensberg Park enters the World Heritage record",
+    "text": "UNESCO inscribed Maloti-Drakensberg Park as a natural World Heritage property in 2000, recognizing its significance in Lesotho. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/985/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Basotho folklore",
+    "tradition": "Basotho folklore",
+    "text": "The Basotho folktale Phokojwe le Mokoko uses the character of Phokojwe to explore botho, or humanity expressed through relationships with others. The story highlights the consequences of lacking compassion and sincerity. It is folklore, not a historical account.",
+    "source": "https://journals.bilpubgroup.com/index.php/fls/article/view/113003",
+    "label": "Forum for Linguistic Studies"
+  },
+  "sites": [
+    {
+      "id": "lso-maloti-drakensberg-park",
+      "name": "Maloti-Drakensberg Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Lesotho, inscribed in 2000.",
+      "lat": -29.5,
+      "lng": 29.3,
+      "source": "https://whc.unesco.org/en/list/985/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Maloti-Drakensberg Park on the World Heritage List in 2000.",
+      "source": "https://whc.unesco.org/en/list/985/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Basotho folktale Phokojwe le Mokoko uses the character of Phokojwe to explore botho, or humanity expressed through relationships with others.",
+      "source": "https://journals.bilpubgroup.com/index.php/fls/article/view/113003",
+      "label": "Forum for Linguistic Studies"
+    }
+  ]
+}

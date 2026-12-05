@@ -1,0 +1,40 @@
+{
+  "tagline": "Lake Assal: a window into Djibouti's stories and landscapes.",
+  "intro": "Explore Djibouti through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Lake Assal on Djibouti's Tentative List",
+    "text": "Djibouti submitted Lake Assal to UNESCO's Tentative List on 5 January 2015. The salt lake lies in the Afar Depression and is the lowest point on the African continent.",
+    "source": "https://whc.unesco.org/en/tentativelists/5959/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Afar and Somali oral tradition",
+    "tradition": "Afar and Somali oral tradition",
+    "text": "A collection of Djibouti tales brings together traditional stories in Afar and Somali, with French translations. The written collection preserves oral narratives shared by the country's language communities. It is folklore, not a historical account.",
+    "source": "https://arcadia.sba.uniroma3.it/handle/2307/2551",
+    "label": "Roma Tre University, Centre for Somali Studies"
+  },
+  "sites": [
+    {
+      "id": "dji-lake-assal",
+      "name": "Lake Assal",
+      "category": "Nature",
+      "text": "Lake Assal is a salt lake in Djibouti's Afar Depression, listed by UNESCO as a proposed World Heritage property.",
+      "lat": 11.65,
+      "lng": 42.4,
+      "source": "https://whc.unesco.org/en/tentativelists/5959/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Lake Assal was submitted to UNESCO's Tentative List in 2015.",
+      "source": "https://whc.unesco.org/en/tentativelists/5959/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "A collection of Djibouti tales brings together traditional stories in Afar and Somali, with French translations.",
+      "source": "https://arcadia.sba.uniroma3.it/handle/2307/2551",
+      "label": "Roma Tre University, Centre for Somali Studies"
+    }
+  ]
+}

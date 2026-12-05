@@ -1,0 +1,40 @@
+{
+  "tagline": "Medina of Fez: a window into Morocco's stories and landscapes.",
+  "intro": "Explore Morocco through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Medina of Fez enters the World Heritage record",
+    "text": "UNESCO inscribed Medina of Fez as a cultural World Heritage property in 1981, recognizing its significance in Morocco. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/170/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Moroccan folklore",
+    "tradition": "Moroccan folklore",
+    "text": "Aicha Qandicha is a supernatural woman in Moroccan folklore, often associated with rivers and lonely roads. Stories about her warn of danger and reflect the way local landscapes enter popular imagination. It is folklore, not a historical account.",
+    "source": "https://journals.openedition.org/rechtrav/547?lang=en",
+    "label": "Recherches et travaux"
+  },
+  "sites": [
+    {
+      "id": "mar-medina-of-fez",
+      "name": "Medina of Fez",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Morocco, inscribed in 1981.",
+      "lat": 34.06,
+      "lng": -4.98,
+      "source": "https://whc.unesco.org/en/list/170/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Medina of Fez on the World Heritage List in 1981.",
+      "source": "https://whc.unesco.org/en/list/170/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Aicha Qandicha is a supernatural woman in Moroccan folklore, often associated with rivers and lonely roads.",
+      "source": "https://journals.openedition.org/rechtrav/547?lang=en",
+      "label": "Recherches et travaux"
+    }
+  ]
+}

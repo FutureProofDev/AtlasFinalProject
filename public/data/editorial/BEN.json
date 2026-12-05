@@ -1,0 +1,40 @@
+{
+  "tagline": "Royal Palaces of Abomey: a window into Benin's stories and landscapes.",
+  "intro": "Explore Benin through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Royal Palaces of Abomey enters the World Heritage record",
+    "text": "UNESCO inscribed Royal Palaces of Abomey as a cultural World Heritage property in 1985, recognizing its significance in Benin. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/323/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Fon and Yoruba cosmology",
+    "tradition": "Fon and Yoruba cosmology",
+    "text": "In Fon tradition, the paired creator figures Mawu and Lisa embody complementary forces and bring order to the world. Their story gives a spiritual account of creation, not a historical record. It is folklore, not a historical account.",
+    "source": "https://vodunbenin.org/en/mawu-lisa/",
+    "label": "Vodun Benin"
+  },
+  "sites": [
+    {
+      "id": "ben-royal-palaces-of-abomey",
+      "name": "Royal Palaces of Abomey",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Benin, inscribed in 1985.",
+      "lat": 7.185,
+      "lng": 1.991,
+      "source": "https://whc.unesco.org/en/list/323/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Royal Palaces of Abomey on the World Heritage List in 1985.",
+      "source": "https://whc.unesco.org/en/list/323/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In Fon tradition, the paired creator figures Mawu and Lisa embody complementary forces and bring order to the world.",
+      "source": "https://vodunbenin.org/en/mawu-lisa/",
+      "label": "Vodun Benin"
+    }
+  ]
+}

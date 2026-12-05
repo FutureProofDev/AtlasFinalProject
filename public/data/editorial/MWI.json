@@ -1,0 +1,40 @@
+{
+  "tagline": "Lake Malawi National Park: a window into Malawi's stories and landscapes.",
+  "intro": "Explore Malawi through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Lake Malawi National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Lake Malawi National Park as a natural World Heritage property in 1984, recognizing its significance in Malawi. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/289/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Chewa Kalulu tales",
+    "tradition": "Chewa Kalulu tales",
+    "text": "Kalulu the hare persuades other animals to hide their tails, then tricks them when people approach; he escapes blame through quick talk. The humorous tale makes the trickster's cleverness'and selfishness'its point. It is folklore, not a historical account.",
+    "source": "https://docslib.org/doc/4324265/kalulu-and-other-african-stories-from-northern-malawi",
+    "label": "Kalulu and Other African Stories from Northern Malawi"
+  },
+  "sites": [
+    {
+      "id": "mwi-lake-malawi-national-park",
+      "name": "Lake Malawi National Park",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Malawi, inscribed in 1984.",
+      "lat": -12.0,
+      "lng": 34.0,
+      "source": "https://whc.unesco.org/en/list/289/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Lake Malawi National Park on the World Heritage List in 1984.",
+      "source": "https://whc.unesco.org/en/list/289/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Kalulu the hare persuades other animals to hide their tails, then tricks them when people approach; he escapes blame through quick talk.",
+      "source": "https://docslib.org/doc/4324265/kalulu-and-other-african-stories-from-northern-malawi",
+      "label": "Kalulu and Other African Stories from Northern Malawi"
+    }
+  ]
+}

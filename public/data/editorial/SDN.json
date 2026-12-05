@@ -1,0 +1,40 @@
+{
+  "tagline": "Gebel Barkal and the Sites of the Napatan Region: a window into Sudan's stories and landscapes.",
+  "intro": "Explore Sudan through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Gebel Barkal and the Sites of the Napatan Region enters the World Heritage record",
+    "text": "UNESCO inscribed Gebel Barkal and the Sites of the Napatan Region as a cultural World Heritage property in 2003, recognizing its significance in Sudan. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/1073/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Sudanese oral tradition",
+    "tradition": "Sudanese oral tradition",
+    "text": "Sudanese folk narratives and riddles use everyday dilemmas, wordplay and surprise to share social knowledge. Their meaning often emerges through a teller's performance and the audience's response. It is folklore, not a historical account.",
+    "source": "https://www.academia.edu/165755334/Abdullah_al_Tayyib_Sudanese_Folk_Riddles_5th_ed_Khartoum_University_Press_2008",
+    "label": "Khartoum University Press folklore collection"
+  },
+  "sites": [
+    {
+      "id": "sdn-gebel-barkal-and-the-sites-of-the-napatan-region",
+      "name": "Gebel Barkal and the Sites of the Napatan Region",
+      "category": "History",
+      "text": "A UNESCO World Heritage property in Sudan, inscribed in 2003.",
+      "lat": 18.54,
+      "lng": 31.83,
+      "source": "https://whc.unesco.org/en/list/1073/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Gebel Barkal and the Sites of the Napatan Region on the World Heritage List in 2003.",
+      "source": "https://whc.unesco.org/en/list/1073/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Sudanese folk narratives and riddles use everyday dilemmas, wordplay and surprise to share social knowledge.",
+      "source": "https://www.academia.edu/165755334/Abdullah_al_Tayyib_Sudanese_Folk_Riddles_5th_ed_Khartoum_University_Press_2008",
+      "label": "Khartoum University Press folklore collection"
+    }
+  ]
+}

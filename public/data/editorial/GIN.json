@@ -1,0 +1,40 @@
+{
+  "tagline": "Mount Nimba Strict Nature Reserve: a window into Guinea's stories and landscapes.",
+  "intro": "Explore Guinea through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Mount Nimba Strict Nature Reserve enters the World Heritage record",
+    "text": "UNESCO inscribed Mount Nimba Strict Nature Reserve as a natural World Heritage property in 1981, recognizing its significance in Guinea. This inscription records the property's recognized heritage value.",
+    "source": "https://whc.unesco.org/en/list/155/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A story from Mande oral epic",
+    "tradition": "Mande oral epic",
+    "text": "The Epic of Sundiata recounts the rise of Sundiata Keita, who overcomes exile and hardship before founding the Mali Empire. Griots transmit the story as a living oral tradition. It is folklore, not a historical account.",
+    "source": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/david-conrad-ed-great-sogolons-house-mande-epic-from-the-conde-bards-of-fadama-guineafontes-historiae-africanae-sources-of-african-history-25-london-the-british-academy-marketed-by-liverpool-university-press-2025-isbn-978-1-83-624592-6/59B07E02CDCAF8307DC013F1B5C339C0",
+    "label": "Bulletin of SOAS, Cambridge University Press"
+  },
+  "sites": [
+    {
+      "id": "gin-mount-nimba-strict-nature-reserve",
+      "name": "Mount Nimba Strict Nature Reserve",
+      "category": "Nature",
+      "text": "A UNESCO World Heritage property in Guinea, inscribed in 1981.",
+      "lat": 7.6,
+      "lng": -8.4,
+      "source": "https://whc.unesco.org/en/list/155/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Mount Nimba Strict Nature Reserve on the World Heritage List in 1981.",
+      "source": "https://whc.unesco.org/en/list/155/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Epic of Sundiata recounts the rise of Sundiata Keita, who overcomes exile and hardship before founding the Mali Empire.",
+      "source": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/david-conrad-ed-great-sogolons-house-mande-epic-from-the-conde-bards-of-fadama-guineafontes-historiae-africanae-sources-of-african-history-25-london-the-british-academy-marketed-by-liverpool-university-press-2025-isbn-978-1-83-624592-6/59B07E02CDCAF8307DC013F1B5C339C0",
+      "label": "Bulletin of SOAS, Cambridge University Press"
+    }
+  ]
+}

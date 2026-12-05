@@ -1,0 +1,40 @@
+{
+  "tagline": "Laas Geel: a window into Somalia's stories and landscapes.",
+  "intro": "Explore Somalia through its heritage, landscapes and living traditions. This short guide pairs a documented place with a traditional narrative, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Somalia reaches independence",
+    "text": "Somalia became independent on 1 July 1960. This date marks a defining moment in the country's modern history.",
+    "source": "https://www.britannica.com/place/Somalia/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "A story from Somali folklore",
+    "tradition": "Somali folklore",
+    "text": "Dhegdheer is a cannibal woman in a Somali folktale told to schoolchildren. In one version, a widow and her son escape her through their virtue while Dhegdheer is trapped by her own wrongdoing. It is folklore, not a historical account.",
+    "source": "https://arcadia.sba.uniroma3.it/handle/2307/4746?locale=so",
+    "label": "Roma Tre University, Centre for Somali Studies"
+  },
+  "sites": [
+    {
+      "id": "som-laas-geel",
+      "name": "Laas Geel",
+      "category": "History",
+      "text": "Laas Geel is a rock-art site with painted shelters dating back several millennia.",
+      "lat": 9.77,
+      "lng": 44.44,
+      "source": "https://en.wikipedia.org/wiki/Laas_Geel"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Somalia became independent on 1 July 1960.",
+      "source": "https://www.britannica.com/place/Somalia/History",
+      "label": "Encyclopaedia Britannica"
+    },
+    {
+      "text": "Dhegdheer is a cannibal woman in a Somali folktale told to schoolchildren.",
+      "source": "https://arcadia.sba.uniroma3.it/handle/2307/4746?locale=so",
+      "label": "Roma Tre University, Centre for Somali Studies"
+    }
+  ]
+}
