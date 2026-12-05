@@ -1,0 +1,58 @@
+{
+  "tagline": "Tidal shores. Royal gardens. Everyday craft.",
+  "intro": "Explore France through Mont-Saint-Michel's tidal setting, Versailles' royal landscape and Roman engineering at the Pont du Gard.",
+  "history": {
+    "title": "A royal model at Versailles",
+    "text": "Versailles was the principal residence of French kings from Louis XIV to Louis XVI. Its architecture and gardens influenced royal residences elsewhere in Europe.",
+    "source": "https://whc.unesco.org/en/list/83/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "The craft behind the crust",
+    "tradition": "Artisan baguette making",
+    "text": "Baguette making involves careful fermentation, shaping, scoring and baking. Apprenticeship passes on the craft, while neighbourhood bakeries connect it with everyday social life.",
+    "source": "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "fra-mont-michel",
+      "name": "Mont-Saint-Michel and its Bay",
+      "category": "History",
+      "text": "A rocky tidal setting crowned by a medieval abbey and surrounded by a historic village.",
+      "lat": 48.6361,
+      "lng": -1.5114,
+      "source": "https://whc.unesco.org/en/list/80/"
+    },
+    {
+      "id": "fra-versailles",
+      "name": "Palace and Park of Versailles",
+      "category": "History",
+      "text": "A royal palace and designed landscape shaped by generations of artists and architects.",
+      "lat": 48.8049,
+      "lng": 2.1204,
+      "source": "https://whc.unesco.org/en/list/83/"
+    },
+    {
+      "id": "fra-pont-gard",
+      "name": "Pont du Gard",
+      "category": "History",
+      "text": "A monumental Roman aqueduct bridge that carried water towards Nîmes.",
+      "lat": 43.9472,
+      "lng": 4.5356,
+      "source": "https://whc.unesco.org/en/list/344/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Pont du Gard has three levels of arches and belonged to an aqueduct almost fifty kilometres long.",
+      "source": "https://whc.unesco.org/en/list/344/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "A traditional baguette uses flour, water, salt and leaven or yeast. Skilled handling makes each baker's bread distinctive.",
+      "source": "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

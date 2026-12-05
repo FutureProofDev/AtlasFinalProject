@@ -1,0 +1,58 @@
+{
+  "tagline": "Danube views. Village streets. Masks against winter.",
+  "intro": "Discover Hungary through Budapest's river landscape, Hollókő's traditional buildings and the caves of Aggtelek.",
+  "history": {
+    "title": "History along the Danube",
+    "text": "Budapest's heritage landscape includes remains of Roman Aquincum and the castle district of Buda. Its architecture records successive chapters in the capital's development.",
+    "source": "https://whc.unesco.org/en/list/400/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A masked farewell to winter",
+    "tradition": "Busó festivities of Mohács",
+    "text": "Costumed busós wear carved masks during an end-of-winter carnival. Processions, music and a symbolic winter-burning ceremony belong to festive tradition.",
+    "source": "https://ich.unesco.org/en/RL/busojaras-at-mohacs-masked-end-of-winter-carnival-custom-00252",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "hun-budapest",
+      "name": "Budapest's Danube and Castle District",
+      "category": "History",
+      "text": "A riverfront urban landscape with historic monuments and layers of architecture.",
+      "lat": 47.496,
+      "lng": 19.0399,
+      "source": "https://whc.unesco.org/en/list/400/"
+    },
+    {
+      "id": "hun-holloko",
+      "name": "Old Hollókő",
+      "category": "Culture",
+      "text": "A preserved village offering insight into traditional rural buildings and settlement patterns.",
+      "lat": 47.9961,
+      "lng": 19.5917,
+      "source": "https://whc.unesco.org/en/list/401/"
+    },
+    {
+      "id": "hun-aggtelek",
+      "name": "Aggtelek Karst Caves",
+      "category": "Nature",
+      "text": "The Hungarian part of a transboundary cave landscape with varied limestone formations.",
+      "lat": 48.4717,
+      "lng": 20.4958,
+      "source": "https://whc.unesco.org/en/list/725/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Busó carnival masks are carved from wood, making craftsmanship an important part of the celebration.",
+      "source": "https://ich.unesco.org/en/RL/busojaras-at-mohacs-masked-end-of-winter-carnival-custom-00252",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "Aggtelek's World Heritage cave system is shared with neighbouring Slovakia.",
+      "source": "https://whc.unesco.org/en/list/725/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

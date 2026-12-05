@@ -1,0 +1,58 @@
+{
+  "tagline": "Open-air assemblies. Glacial landscapes. Falling water.",
+  "intro": "Explore Iceland through Þingvellir's assembly history, Vatnajökull's volcanic landscape and the two-stage waterfall of Gullfoss.",
+  "history": {
+    "title": "An assembly in the open air",
+    "text": "The Althing was established at Þingvellir in 930. It met there until 1798 to make laws and settle disputes.",
+    "source": "https://whc.unesco.org/en/list/1152/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A shared seafaring craft",
+    "tradition": "Nordic clinker boat traditions",
+    "text": "Iceland shares a Nordic boatbuilding tradition based on overlapping wooden planks. Construction, maintenance and use preserve practical knowledge connected with coastal communities.",
+    "source": "https://ich.unesco.org/en/RL/nordic-clinker-boat-traditions-01686?RL=01686",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "isl-thingvellir",
+      "name": "Þingvellir National Park",
+      "category": "History",
+      "text": "A historic assembly landscape containing traces of turf-and-stone meeting booths.",
+      "lat": 64.2559,
+      "lng": -21.1295,
+      "source": "https://whc.unesco.org/en/list/1152/"
+    },
+    {
+      "id": "isl-vatnajokull",
+      "name": "Vatnajökull National Park",
+      "category": "Nature",
+      "text": "A vast landscape where glacial ice, volcanic systems and rivers interact.",
+      "lat": 64.05,
+      "lng": -16.7,
+      "source": "https://whc.unesco.org/en/list/1604/"
+    },
+    {
+      "id": "isl-gullfoss",
+      "name": "Gullfoss Waterfall",
+      "category": "Nature",
+      "text": "A two-stage waterfall on the Hvítá River descending into a dramatic gorge.",
+      "lat": 64.3273,
+      "lng": -20.1189,
+      "source": "https://www.south.is/en/destinations/nature/national-parks-and-nature-reserves/nature-reserves/gullfoss-waterfall"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Gullfoss has two main drops, approximately eleven and twenty-one metres high.",
+      "source": "https://www.south.is/en/destinations/nature/national-parks-and-nature-reserves/nature-reserves/gullfoss-waterfall",
+      "label": "Visit South Iceland"
+    },
+    {
+      "text": "Some Vatnajökull volcanoes lie beneath glacial ice. Their interaction can produce sudden meltwater floods.",
+      "source": "https://whc.unesco.org/en/list/1604/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

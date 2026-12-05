@@ -1,0 +1,58 @@
+{
+  "tagline": "River bridges. Hidden caves. Songs that tell stories.",
+  "intro": "Explore Bosnia and Herzegovina through historic bridges, underground biodiversity and the expressive song tradition of sevdalinka.",
+  "history": {
+    "title": "Rebuilding a shared landmark",
+    "text": "Mostar's Old Bridge was destroyed during the 1990s conflict. Its internationally supported reconstruction became an important effort to recover the city's cultural heritage.",
+    "source": "https://whc.unesco.org/en/list/946/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Stories carried by song",
+    "tradition": "Sevdalinka",
+    "text": "Sevdalinka is an urban folk-song tradition shaped by South Slavic oral poetry and Ottoman musical influences. Performances place storytelling at their heart.",
+    "source": "https://ich.unesco.org/en/Decisions/19.COM/7.b.24",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "bih-mostar",
+      "name": "Old Bridge Area of Mostar",
+      "category": "History",
+      "text": "A reconstructed bridge and historic urban area spanning the Neretva River.",
+      "lat": 43.3373,
+      "lng": 17.815,
+      "source": "https://whc.unesco.org/en/list/946/"
+    },
+    {
+      "id": "bih-visegrad",
+      "name": "Mehmed Paša Sokolović Bridge",
+      "category": "History",
+      "text": "An Ottoman-era stone bridge across the Drina, designed by the architect Sinan.",
+      "lat": 43.7827,
+      "lng": 19.2875,
+      "source": "https://whc.unesco.org/en/list/1260/"
+    },
+    {
+      "id": "bih-vjetrenica",
+      "name": "Vjetrenica Cave",
+      "category": "Nature",
+      "text": "A karst cave landscape important for its distinctive underground animal life.",
+      "lat": 42.8467,
+      "lng": 17.9833,
+      "source": "https://whc.unesco.org/en/list/1673/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Višegrad bridge has eleven main masonry arches across the Drina River.",
+      "source": "https://whc.unesco.org/en/list/1260/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Some Vjetrenica species are ancient relicts whose closest relatives disappeared long ago.",
+      "source": "https://whc.unesco.org/en/list/1673/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

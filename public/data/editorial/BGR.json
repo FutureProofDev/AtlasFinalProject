@@ -1,0 +1,58 @@
+{
+  "tagline": "Mountain monasteries. Painted walls. A welcome to spring.",
+  "intro": "Discover Bulgaria through Rila Monastery, Boyana's medieval paintings and the mountain scenery of Pirin.",
+  "history": {
+    "title": "A monastery rebuilt",
+    "text": "Rila Monastery traces its foundation to the tenth century. Following a nineteenth-century fire, much of the complex was rebuilt between 1834 and 1862.",
+    "source": "https://whc.unesco.org/en/list/216/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Red and white for spring",
+    "tradition": "Martenitsa",
+    "text": "Red-and-white martenitsa threads mark the arrival of spring. Making and exchanging them connects generations. Beliefs about protection belong to the custom's symbolism.",
+    "source": "https://ich.unesco.org/en/RL/cultural-practices-associated-to-the-1st-of-march-01287",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "bgr-rila",
+      "name": "Rila Monastery",
+      "category": "History",
+      "text": "A mountain monastery associated with Saint John of Rila and Bulgarian religious history.",
+      "lat": 42.1333,
+      "lng": 23.3403,
+      "source": "https://whc.unesco.org/en/list/216/"
+    },
+    {
+      "id": "bgr-boyana",
+      "name": "Boyana Church",
+      "category": "History",
+      "text": "A church near Sofia containing an important collection of medieval wall paintings.",
+      "lat": 42.6447,
+      "lng": 23.2662,
+      "source": "https://whc.unesco.org/en/list/42/"
+    },
+    {
+      "id": "bgr-pirin",
+      "name": "Pirin National Park",
+      "category": "Nature",
+      "text": "A mountain landscape of glacial lakes, forests, rocky slopes and alpine meadows.",
+      "lat": 41.7667,
+      "lng": 23.4333,
+      "source": "https://whc.unesco.org/en/list/225/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Boyana Church's celebrated medieval frescoes include paintings dated to 1259.",
+      "source": "https://whc.unesco.org/en/list/42/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Pirin contains glacial lakes as well as forests and high mountain meadows.",
+      "source": "https://whc.unesco.org/en/list/225/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
