@@ -5,10 +5,11 @@ Atlas & Lore is a PHP web-app prototype for exploring places through history, my
 ## Current status
 
 - The homepage is available at `/`. Its globe supports rotation, zoom, country selection, and keyboard interaction; the country search supports matching and keyboard navigation.
-- The homepage story links and globe selections point to country detail pages, but those pages are not implemented yet.
-- Login, registration, logout, session, and saved-item API endpoints are implemented. They require the MySQL setup described in [SETUP.md](SETUP.md).
-- The collection page is unfinished; its page markup and presentation still need work. Editorial JSON files provide content for selected countries, and image attributions should be checked before release.
-- There is no configured test suite, dependency manager, or front-end build process.
+- Country detail pages are implemented at `/country.php?code=XXX`, including editorial sections, recommended sites, pictures, Lumi facts, and saved-item controls.
+- Login, registration, logout, session, and saved-item API endpoints are implemented. Saved items require the MySQL setup described in [SETUP.md](SETUP.md).
+- The account collection page lists saved countries and sites and allows them to be removed.
+- Editorial JSON files provide content for selected countries. Image attributions and source links should be checked before release.
+- There is no package-manager dependency or front-end build process. Python standard-library scripts provide data and integration checks.
 
 ## Technology
 
@@ -39,8 +40,8 @@ Follow [SETUP.md](SETUP.md) to create the MySQL database, configure a restricted
 | `/` | Interactive globe, country search, and story cards |
 | `/login.php` | Login form |
 | `/register.php` | Account registration form |
-| `/collection.php` | Incomplete saved-items page |
-| `/country.php?code=GHA` | Not implemented; linked from the globe and homepage |
+| `/collection.php` | Logged-in saved-items and collection page |
+| `/country.php?code=GHA` | Country detail page |
 | `/api/login.php` | Login endpoint (POST) |
 | `/api/register.php` | Registration endpoint (POST) |
 | `/api/logout.php` | Logout endpoint (POST; requires CSRF token) |
@@ -72,18 +73,28 @@ AtlasFinalProject/
 │   ├── css/                       # Shared and page-specific styles
 │   ├── data/                      # Country, boundary, image, and editorial data
 │   ├── js/                        # Globe, search, authentication, and collection scripts
-│   ├── collection.php             # Incomplete collection page
+│   ├── collection.php             # Saved-items collection page
+│   ├── country.php                # Reusable country detail page
 │   └── index.php                  # Homepage
-├── config.example.php             # Template for the private database config
-└── tests/                          # Test directory (no automated suite configured)
+├── config.php                     # Private, Git-ignored database config
+└── tests/                          # Python validation and integration scripts
 ```
 
 ## Tests
 
-No test runner or automated tests are configured yet. PHP files can be syntax-checked during development, for example:
+Run the standard-library checks from the project root:
 
 ```sh
+python tests/validate_editorial.py
+python tests/validate_country_media.py
+python tests/integration.py --skip-db
 php -l public/index.php
+```
+
+Database-backed account checks require a running PHP server and local MySQL setup:
+
+```sh
+python tests/integration.py
 ```
 
 ## Team
@@ -96,18 +107,18 @@ php -l public/index.php
 
 ### Commit contribution estimate
 
-The table counts non-merge commits reachable from the current `main` branch, grouping `dbbarimah` with Desmond Barimah and `FutureProofDev` with Vladimir Noel Aduama. Kukuwa's single lump commit is credited as 15 underlying contributions, as previously reported by the team; the other credits count non-merge commits. Merge commits are excluded.
+The table counts non-merge commits reachable from the current `main` branch and groups `dbbarimah` with Desmond Barimah and `FutureProofDev` with Vladimir Noel Aduama. Merge commits are excluded, and identity credits do not include uncommitted, other-identity, or non-code contributions.
 
 | Group member | Contribution credits | Share |
 | --- | ---: | ---: |
-| Vladimir Noel Aduama | 1 | 1.43% |
-| Natalie Rose Andzie-Mensah | 18 | 25.71% |
-| Desmond Barimah | 11 | 15.71% |
-| Nii Sowah Kwabla Sowah | 25 | 35.71% |
-| Kukuwa Amoah | 15 | 21.43% |
-| **Total** | **70** | **100.00%** |
+| Vladimir Noel Aduama | 9 | 9.38% |
+| Natalie Rose Andzie-Mensah | 32 | 33.33% |
+| Desmond Barimah | 14 | 14.58% |
+| Nii Sowah Kwabla Sowah | 38 | 39.58% |
+| Kukuwa Amoah | 3 | 3.13% |
+| **Total** | **96** | **100.00%** |
 
-These percentages describe only contribution credits attributed through the stated Git identities and lump-commit adjustment. They are not a measure of time, effort, design or other work, and do not account for contributions recorded under other identities.
+These percentages describe only contribution credits attributed through the stated Git identities. They are not a measure of time, effort, design, testing, documentation, or other work.
 
 ## Contributing
 
