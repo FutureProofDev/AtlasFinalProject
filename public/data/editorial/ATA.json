@@ -1,0 +1,58 @@
+{
+  "tagline": "Ice-bound continent. Shared science. Polar legends.",
+  "intro": "Antarctica is Earth's southernmost continent, not a sovereign country. Explore its research stations, history of international cooperation and the maritime legends that grew around polar exploration.",
+  "history": {
+    "title": "A treaty for peace and science",
+    "text": "Twelve countries signed the Antarctic Treaty in Washington on 1 December 1959, building on scientific cooperation during the 1957-58 International Geophysical Year. The treaty entered into force in 1961 and set out peaceful use and scientific cooperation as central principles for Antarctica.",
+    "source": "https://www.ats.aq/e/antarctictreaty.html",
+    "label": "Antarctic Treaty Secretariat"
+  },
+  "culture": {
+    "title": "The ghost ship Jenny",
+    "tradition": "Antarctic maritime ghost-ship lore",
+    "text": "The Jenny is a ghost-ship legend set in the Drake Passage between South America and Antarctica. A historian traced the story's versions to older Arctic ghost-ship lore and polar voyage traditions, finding no proof that the ship existed as told. It is folklore, not a historical account.",
+    "source": "https://www.cambridge.org/core/journals/polar-record/article/in-search-of-the-origin-of-an-antarctic-ghost-ship-the-legend-of-the-jenny-reevaluated/2D88EE4809DBEB54676E3904A48C3A78",
+    "label": "Polar Record, Cambridge University Press"
+  },
+  "sites": [
+    {
+      "id": "ata-mcmurdo",
+      "name": "McMurdo Station",
+      "category": "History",
+      "text": "Established in 1955 and opened in 1956, McMurdo is the largest station on the continent and a central U.S. Antarctic logistics hub.",
+      "lat": -77.8482,
+      "lng": 166.6685,
+      "source": "https://www.nsf.gov/od/opp/ail/mcmurdo-station"
+    },
+    {
+      "id": "ata-south-pole",
+      "name": "Amundsen-Scott South Pole Station",
+      "category": "History",
+      "text": "Opened in 1956 at the geographic South Pole, this year-round research station supports studies from astrophysics to glaciology.",
+      "lat": -90.0,
+      "lng": 0.0,
+      "source": "https://www.nsf.gov/od/opp/ail/amundson-scott-south-pole-station"
+    },
+    {
+      "id": "ata-palmer",
+      "name": "Palmer Station",
+      "category": "Nature",
+      "text": "Located on Anvers Island, this research station supports marine and biological science in the Antarctic Peninsula region.",
+      "lat": -64.7742,
+      "lng": -64.0533,
+      "source": "https://www.nsf.gov/od/opp/ail/palmer-station"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Antarctic Treaty was signed in 1959 and entered into force in 1961, establishing peaceful use and scientific cooperation as key principles.",
+      "source": "https://www.ats.aq/e/antarctictreaty.html",
+      "label": "Antarctic Treaty Secretariat"
+    },
+    {
+      "text": "Antarctica has no native human population and is not divided into sovereign countries.",
+      "source": "https://education.nationalgeographic.org/resource/antarctica/",
+      "label": "National Geographic Society"
+    }
+  ]
+}
