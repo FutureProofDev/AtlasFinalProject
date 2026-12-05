@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Mekong journeys. Sacred temples. Traditions of a million elephants.",
+  "intro": "Explore Laos through its Buddhist temples, ancient archaeological sites and traditional music. Its heritage reflects centuries of kingdoms, regional trade and cultural connections across Southeast Asia.",
+  "history": {
+    "title": "The establishment of the Lao People's Democratic Republic",
+    "text": "On 2 December 1975, the Lao People's Democratic Republic was established, bringing an end to the monarchy and marking a major turning point in the country's modern history.",
+    "source": "https://www.indianembassylaos.gov.in/page.php?id=information-on-laos",
+    "label": "Embassy of India in Laos"
+  },
+  "culture": {
+    "title": "The distinctive sound of the khene",
+    "tradition": "Traditional Lao music",
+    "text": "The khene is a traditional mouth organ made from bamboo pipes connected to a wooden wind chamber. Its distinctive sound is closely associated with Lao music and accompanies folk songs, dances and community celebrations. The music of the khene is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/khaen-music-of-the-lao-people-01296",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "lao-luang-prabang",
+      "name": "Town of Luang Prabang",
+      "category": "Architecture",
+      "text": "A historic town known for its Buddhist temples, traditional Lao wooden houses and French colonial architecture, beautifully situated between the Mekong and Nam Khan rivers.",
+      "lat": 19.8856,
+      "lng": 102.1347,
+      "source": "https://whc.unesco.org/en/list/479/"
+    },
+    {
+      "id": "lao-vat-phou",
+      "name": "Vat Phou",
+      "category": "History",
+      "text": "An ancient Khmer Hindu temple complex in southern Laos, set within a cultural landscape of temples, settlements and waterworks dating from the fifth to fifteenth centuries.",
+      "lat": 14.8484,
+      "lng": 105.8170,
+      "source": "https://whc.unesco.org/en/list/481/"
+    },
+    {
+      "id": "lao-plain-jars",
+      "name": "Plain of Jars",
+      "category": "Archaeology",
+      "text": "An Iron Age archaeological landscape containing thousands of large stone jars believed to have been used in ancient funerary practices.",
+      "lat": 19.4167,
+      "lng": 103.1500,
+      "source": "https://whc.unesco.org/en/list/1587/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Laos has four UNESCO World Heritage properties, including the historic town of Luang Prabang, Vat Phou, the Plain of Jars and a transboundary natural heritage property.",
+      "source": "https://whc.unesco.org/en/statesparties/la",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Plain of Jars contains more than 2,100 ancient stone jars associated with Iron Age funerary practices dating from approximately 500 BCE to 500 CE.",
+      "source": "https://whc.unesco.org/en/list/1587/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "tagline": "Medieval streets. Northern forests. A country in song.",
+  "intro": "Explore Estonia through Tallinn's trading heritage, Tartu's scientific history and Lahemaa's coastal landscapes.",
+  "history": {
+    "title": "A Baltic trading city",
+    "text": "Tallinn became an important centre of the Hanseatic League. Its merchant houses, churches and public buildings reflect the wealth of medieval Baltic trade.",
+    "source": "https://whc.unesco.org/en/list/822/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Many singers, shared celebration",
+    "tradition": "Estonian song and dance celebrations",
+    "text": "Large celebrations bring amateur choirs and dance groups together after extensive local practice. Estonia shares this Baltic tradition with Latvia and Lithuania.",
+    "source": "https://ich.unesco.org/en/RL/baltic-song-and-dance-celebrations-00087",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "est-tallinn",
+      "name": "Tallinn Old Town",
+      "category": "History",
+      "text": "A medieval urban centre with merchant houses, churches and a history of Baltic trade.",
+      "lat": 59.437,
+      "lng": 24.745,
+      "source": "https://whc.unesco.org/en/list/822/"
+    },
+    {
+      "id": "est-tartu",
+      "name": "Tartu Old Observatory",
+      "category": "History",
+      "text": "A historic observatory associated with astronomy and the international Struve Geodetic Arc.",
+      "lat": 58.3789,
+      "lng": 26.72,
+      "source": "https://muuseum.ut.ee/en/old-observatory"
+    },
+    {
+      "id": "est-lahemaa",
+      "name": "Lahemaa National Park",
+      "category": "Nature",
+      "text": "A northern coastal landscape with forests, wetlands, rocky shores and sandy beaches.",
+      "lat": 59.56,
+      "lng": 25.8,
+      "source": "https://visitestonia.com/en/where-to-go/lahemaa-national-park-estonia"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Estonia's first large song celebration in the Baltic tradition took place in 1869.",
+      "source": "https://ich.unesco.org/en/RL/baltic-song-and-dance-celebrations-00087",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "The Struve Geodetic Arc linked survey points across ten countries to help measure Earth's size and shape.",
+      "source": "https://whc.unesco.org/en/list/1187/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

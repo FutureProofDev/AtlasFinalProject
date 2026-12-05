@@ -1,0 +1,58 @@
+{
+  "tagline": "Riverside towers. Terraced hills. Songs with feeling.",
+  "intro": "Explore Portugal through Lisbon's maritime monuments, Batalha's monastery and the cultivated landscapes of the Douro.",
+  "history": {
+    "title": "A monastery commemorates a battle",
+    "text": "Batalha Monastery was built to commemorate the Portuguese victory at Aljubarrota in 1385. Its construction became a major royal project over subsequent centuries.",
+    "source": "https://whc.unesco.org/en/list/264/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Poetry carried by a voice",
+    "tradition": "Fado",
+    "text": "Fado combines poetry and music, especially in Lisbon. Solo singers are traditionally accompanied by guitar and the distinctive twelve-string Portuguese guitarra.",
+    "source": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563?RL=00563",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "prt-belem",
+      "name": "Belém Tower",
+      "category": "History",
+      "text": "A riverside monument connected with Lisbon's harbour and Portugal's maritime expansion.",
+      "lat": 38.6916,
+      "lng": -9.216,
+      "source": "https://whc.unesco.org/en/list/263/"
+    },
+    {
+      "id": "prt-batalha",
+      "name": "Batalha Monastery",
+      "category": "History",
+      "text": "A royal monastery known for Gothic architecture and later Manueline influences.",
+      "lat": 39.6592,
+      "lng": -8.8258,
+      "source": "https://whc.unesco.org/en/list/264/"
+    },
+    {
+      "id": "prt-douro",
+      "name": "Alto Douro Wine Region",
+      "category": "Culture",
+      "text": "A cultivated river landscape shaped by generations of vineyard farming and wine production.",
+      "lat": 41.16,
+      "lng": -7.55,
+      "source": "https://whc.unesco.org/en/list/1046/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Portuguese guitarra traditionally accompanying fado has twelve wire strings.",
+      "source": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563?RL=00563",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "The Alto Douro landscape reflects approximately two thousand years of wine-growing traditions.",
+      "source": "https://whc.unesco.org/en/list/1046/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

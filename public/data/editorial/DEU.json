@@ -1,0 +1,58 @@
+{
+  "tagline": "Cathedral skylines. Ancient fossils. Sound shaped by craft.",
+  "intro": "Explore Germany through imperial architecture, Cologne's cathedral-building story and the remarkable fossils of Messel.",
+  "history": {
+    "title": "A cathedral across the centuries",
+    "text": "Construction of Cologne Cathedral began in 1248 and was completed in 1880. Successive generations continued the Gothic project across several historical periods.",
+    "source": "https://whc.unesco.org/en/list/292/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Building an instrument for a place",
+    "tradition": "Organ craftsmanship and music",
+    "text": "Organ builders and musicians create instruments suited to particular spaces. The tradition combines craftsmanship, acoustics and performance, with specialist knowledge passed through training and practice.",
+    "source": "https://ich.unesco.org/en/RL?RL=01277",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "deu-aachen",
+      "name": "Aachen Cathedral",
+      "category": "History",
+      "text": "Discover the imperial chapel begun under Charlemagne and enlarged in later centuries.",
+      "lat": 50.7747,
+      "lng": 6.0839,
+      "source": "https://whc.unesco.org/en/list/3/"
+    },
+    {
+      "id": "deu-cologne",
+      "name": "Cologne Cathedral",
+      "category": "History",
+      "text": "A monumental Gothic cathedral whose construction spanned several historical periods.",
+      "lat": 50.9413,
+      "lng": 6.9583,
+      "source": "https://whc.unesco.org/en/list/292/"
+    },
+    {
+      "id": "deu-messel",
+      "name": "Messel Pit Fossil Site",
+      "category": "Nature",
+      "text": "A fossil deposit offering unusually detailed evidence of ancient mammals and their environment.",
+      "lat": 49.9175,
+      "lng": 8.7567,
+      "source": "https://whc.unesco.org/en/list/720/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Some Messel fossils preserve the contents of ancient animals' stomachs as well as their skeletons.",
+      "source": "https://whc.unesco.org/en/list/720/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "An organ is designed for the building around it, so architecture helps shape the instrument's sound.",
+      "source": "https://ich.unesco.org/en/RL?RL=01277",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

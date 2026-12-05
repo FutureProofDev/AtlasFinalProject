@@ -1,0 +1,58 @@
+{
+  "tagline": "Stone temples. Harbour cities. Songs with quick wit.",
+  "intro": "Explore Malta through prehistoric monuments, underground chambers and Valletta's concentrated architectural heritage.",
+  "history": {
+    "title": "A city linked to the Knights",
+    "text": "Valletta's development is closely linked to the Order of Saint John. Its compact urban landscape preserves a dense collection of historic monuments.",
+    "source": "https://whc.unesco.org/en/list/131/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A contest of rhyme and wit",
+    "tradition": "Għana",
+    "text": "Maltese għana includes improvised singing exchanges and longer narrative songs. Performers use rhyme, argument and humour to connect with audiences.",
+    "source": "https://ich.unesco.org/en/RL/l-gana-a-maltese-folksong-tradition-01681",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "mlt-valletta",
+      "name": "Valletta",
+      "category": "History",
+      "text": "A compact fortified capital whose monuments reflect the history of the Order of Saint John.",
+      "lat": 35.8989,
+      "lng": 14.5146,
+      "source": "https://whc.unesco.org/en/list/131/"
+    },
+    {
+      "id": "mlt-hypogeum",
+      "name": "Ħal Saflieni Hypogeum",
+      "category": "History",
+      "text": "A prehistoric underground complex containing rock-cut chambers used for burial.",
+      "lat": 35.8692,
+      "lng": 14.5069,
+      "source": "https://whc.unesco.org/en/list/130/"
+    },
+    {
+      "id": "mlt-hagar-qim",
+      "name": "Ħaġar Qim",
+      "category": "History",
+      "text": "A monumental stone temple forming part of Malta's prehistoric megalithic heritage.",
+      "lat": 35.8278,
+      "lng": 14.4422,
+      "source": "https://whc.unesco.org/en/list/132/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Hypogeum is underground: its prehistoric chambers were cut into limestone.",
+      "source": "https://whc.unesco.org/en/list/130/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Quick-wit għana turns singing into an improvised exchange of rhymes and clever arguments.",
+      "source": "https://ich.unesco.org/en/RL/l-gana-a-maltese-folksong-tradition-01681",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

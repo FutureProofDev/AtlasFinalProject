@@ -1,0 +1,40 @@
+{
+  "tagline": "Antigua Naval Dockyard: a Georgian harbour shaped by Caribbean history.",
+  "intro": "Explore Antigua and Barbuda through its naval heritage and Caribbean past. This short guide pairs a documented place with the wider story around it, and keeps interpretation distinct from historical fact.",
+  "history": {
+    "title": "Antigua Naval Dockyard enters the World Heritage record",
+    "text": "UNESCO inscribed Antigua Naval Dockyard and Related Archaeological Sites in 2016. The property is centred on a Georgian naval dockyard at English Harbour, built when Britain used Caribbean harbours to support its fleet.",
+    "source": "https://whc.unesco.org/en/list/1499/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "The dockyard and the Atlantic sugar economy",
+    "tradition": "Afro Caribbean heritage",
+    "text": "The dockyard belongs to the age of Caribbean sugar plantations and the Atlantic slave trade. Its story is therefore also the story of the enslaved people whose labour supported the colonial economy. This is a historical reading of the site, not a folk tale.",
+    "source": "https://whc.unesco.org/en/list/1499/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "atg-naval-dockyard",
+      "name": "Antigua Naval Dockyard and Related Archaeological Sites",
+      "category": "History",
+      "text": "A Georgian naval dockyard and surrounding fortifications at English Harbour, inscribed in 2016.",
+      "lat": 17.0042,
+      "lng": -61.7603,
+      "source": "https://whc.unesco.org/en/list/1499/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Antigua Naval Dockyard and Related Archaeological Sites on the World Heritage List in 2016.",
+      "source": "https://whc.unesco.org/en/list/1499/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The inscribed property is a Georgian naval dockyard at English Harbour with related archaeological sites.",
+      "source": "https://whc.unesco.org/en/list/1499/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

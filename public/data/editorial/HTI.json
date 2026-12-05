@@ -1,0 +1,40 @@
+{
+  "tagline": "A citadel and palace built by a newly free people.",
+  "intro": "Explore Haiti through monuments tied to its independence. This short guide pairs a documented place with its wider story, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "National History Park enters the World Heritage record",
+    "text": "UNESCO inscribed the National History Park: Citadel, Sans Souci, Ramiers in 1982. The buildings date from the early 19th century, soon after Haiti's independence.",
+    "source": "https://whc.unesco.org/en/list/180/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Monuments of freedom",
+    "tradition": "Haitian heritage",
+    "text": "The Citadel and Sans Souci Palace are remembered as symbols of Haiti's independence from colonial rule and slavery. This is a historical reading of the monuments, not a folk story.",
+    "source": "https://whc.unesco.org/en/list/180/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "hti-citadelle-sans-souci",
+      "name": "National History Park: Citadel, Sans Souci, Ramiers",
+      "category": "History",
+      "text": "A mountaintop fortress and nearby palace from the early 19th century, inscribed in 1982.",
+      "lat": 19.575,
+      "lng": -72.2433,
+      "source": "https://whc.unesco.org/en/list/180/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the National History Park: Citadel, Sans Souci, Ramiers on the World Heritage List in 1982.",
+      "source": "https://whc.unesco.org/en/list/180/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The property includes a fortress, a palace and the Ramiers buildings in northern Haiti.",
+      "source": "https://whc.unesco.org/en/list/180/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

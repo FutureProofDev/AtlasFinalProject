@@ -1,0 +1,58 @@
+{
+  "tagline": "Canal rings. Turning sails. Bold modern design.",
+  "intro": "Discover the Netherlands through water-management landscapes, Amsterdam's canals and the modern architecture of the Rietveld Schröder House.",
+  "history": {
+    "title": "Building a city around water",
+    "text": "Amsterdam's canal ring developed through a major expansion beginning in the late sixteenth and early seventeenth centuries, combining drainage, urban planning and commercial growth.",
+    "source": "https://whc.unesco.org/en/list/1349/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Keeping the mills turning",
+    "tradition": "The miller's craft",
+    "text": "Dutch millers maintain and operate windmills and watermills. Professional and volunteer millers pass on skills through practical training and shared knowledge.",
+    "source": "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "nld-kinderdijk",
+      "name": "Kinderdijk",
+      "category": "History",
+      "text": "A water-management landscape of windmills, reservoirs, dykes and pumping installations.",
+      "lat": 51.883,
+      "lng": 4.644,
+      "source": "https://whc.unesco.org/en/list/818/"
+    },
+    {
+      "id": "nld-amsterdam",
+      "name": "Amsterdam Canal Ring",
+      "category": "History",
+      "text": "A planned network of canals and historic urban districts developed during the city's expansion.",
+      "lat": 52.3667,
+      "lng": 4.8833,
+      "source": "https://whc.unesco.org/en/list/1349/"
+    },
+    {
+      "id": "nld-schroder",
+      "name": "Rietveld Schröder House",
+      "category": "Culture",
+      "text": "A modern house whose flexible spaces express the ideas of the De Stijl movement.",
+      "lat": 52.0853,
+      "lng": 5.1472,
+      "source": "https://whc.unesco.org/en/list/965/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kinderdijk's mills belong to a larger system designed to control water levels and drain land.",
+      "source": "https://whc.unesco.org/en/list/818/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Rietveld Schröder House was built in 1924 with a flexible arrangement of interior space.",
+      "source": "https://whc.unesco.org/en/list/965/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

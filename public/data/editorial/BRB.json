@@ -1,0 +1,40 @@
+{
+  "tagline": "Bridgetown and its Garrison: a colonial port town on the edge of the Caribbean.",
+  "intro": "Explore Barbados through its historic capital and military heritage. This short guide pairs a documented place with the story of how it grew, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Bridgetown and its Garrison enters the World Heritage record",
+    "text": "UNESCO inscribed Historic Bridgetown and its Garrison in 2011. The property preserves a 17th century British colonial town plan and the nearby garrison that defended it.",
+    "source": "https://whc.unesco.org/en/list/1376/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A port town shaped by sea trade",
+    "tradition": "Barbadian heritage",
+    "text": "Bridgetown grew around its harbour, and its street pattern and buildings reflect the trade and defence needs of a British colonial port. This describes the town's recorded heritage, not a folk story.",
+    "source": "https://whc.unesco.org/en/list/1376/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "brb-bridgetown-garrison",
+      "name": "Historic Bridgetown and its Garrison",
+      "category": "History",
+      "text": "A colonial port town and its military garrison in Barbados, inscribed in 2011.",
+      "lat": 13.0969,
+      "lng": -59.613,
+      "source": "https://whc.unesco.org/en/list/1376/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Historic Bridgetown and its Garrison on the World Heritage List in 2011.",
+      "source": "https://whc.unesco.org/en/list/1376/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The property includes both the old town of Bridgetown and its garrison.",
+      "source": "https://whc.unesco.org/en/list/1376/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

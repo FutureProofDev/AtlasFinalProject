@@ -1,0 +1,40 @@
+{
+  "tagline": "A great barrier reef and a living Garifuna tradition.",
+  "intro": "Explore Belize through its coastal ecosystems and living cultures. This short guide pairs a documented place with a traditional practice, keeping folklore distinct from historical fact.",
+  "history": {
+    "title": "Belize Barrier Reef enters the World Heritage record",
+    "text": "UNESCO inscribed the Belize Barrier Reef Reserve System in 1996. It is a natural property made up of several protected areas along the Caribbean coast.",
+    "source": "https://whc.unesco.org/en/list/764/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Garifuna language, dance and music",
+    "tradition": "Garifuna tradition",
+    "text": "The Garifuna community of Belize, along with communities in neighbouring countries, keeps a distinctive language, music and dance tradition. UNESCO recognises it as intangible cultural heritage. It is a living practice, not a historical account.",
+    "source": "https://ich.unesco.org/en/RL/language-dance-and-music-of-the-garifuna-00001",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "blz-barrier-reef",
+      "name": "Belize Barrier Reef Reserve System",
+      "category": "Nature",
+      "text": "A chain of protected reef areas off the coast of Belize, inscribed in 1996.",
+      "lat": 17.3156,
+      "lng": -87.5344,
+      "source": "https://whc.unesco.org/en/list/764/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Belize Barrier Reef Reserve System on the World Heritage List in 1996.",
+      "source": "https://whc.unesco.org/en/list/764/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "UNESCO lists the language, dance and music of the Garifuna as intangible cultural heritage.",
+      "source": "https://ich.unesco.org/en/RL/language-dance-and-music-of-the-garifuna-00001",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

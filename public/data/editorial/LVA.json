@@ -1,0 +1,58 @@
+{
+  "tagline": "Art Nouveau streets. River valleys. Voices together.",
+  "intro": "Explore Latvia through Riga's trading history, Kuldīga's preserved streets and the sandstone landscapes of Gauja.",
+  "history": {
+    "title": "Riga's trading connections",
+    "text": "Riga prospered as a Hanseatic trading centre during the thirteenth to fifteenth centuries. Later development added a notable Art Nouveau layer around the medieval core.",
+    "source": "https://whc.unesco.org/en/list/852/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A celebration built on practice",
+    "tradition": "Latvian song and dance celebrations",
+    "text": "Choirs and dance groups prepare locally before gathering for large celebrations. Latvia shares this Baltic tradition with Estonia and Lithuania.",
+    "source": "https://ich.unesco.org/en/RL/baltic-song-and-dance-celebrations-00087",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "lva-riga",
+      "name": "Historic Riga",
+      "category": "History",
+      "text": "A Baltic trading city with medieval streets and an important Art Nouveau architectural heritage.",
+      "lat": 56.9496,
+      "lng": 24.1052,
+      "source": "https://whc.unesco.org/en/list/852/"
+    },
+    {
+      "id": "lva-kuldiga",
+      "name": "Old Kuldīga",
+      "category": "History",
+      "text": "A preserved town reflecting the history of the Duchy of Courland and Semigallia.",
+      "lat": 56.9678,
+      "lng": 21.9703,
+      "source": "https://whc.unesco.org/en/list/1658/"
+    },
+    {
+      "id": "lva-gauja",
+      "name": "Gauja National Park",
+      "category": "Nature",
+      "text": "A river-valley landscape with sandstone outcrops, forests and cultural monuments.",
+      "lat": 57.25,
+      "lng": 24.85,
+      "source": "https://www.latvia.travel/en/sight/gauja-national-park?212=c4c"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Latvia's first large song celebration in the Baltic tradition took place in 1873.",
+      "source": "https://ich.unesco.org/en/RL/baltic-song-and-dance-celebrations-00087",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "Gauja is Latvia's oldest national park; it was established in 1973.",
+      "source": "https://www.latvia.travel/en/sight/gauja-national-park?212=c4c",
+      "label": "Latvia Travel"
+    }
+  ]
+}

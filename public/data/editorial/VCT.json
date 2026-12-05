@@ -1,0 +1,35 @@
+{
+  "tagline": "Saint Vincent and the Grenadines: islands of volcanic mountains and small cays.",
+  "intro": "Explore Saint Vincent and the Grenadines through its volcanic islands. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Independence in 1979",
+    "text": "Saint Vincent and the Grenadines gained independence from Britain in 1979 and remains in the Commonwealth.",
+    "source": "https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "An island of volcanic mountains",
+    "tradition": "Vincentian heritage",
+    "text": "The main island of Saint Vincent is mountainous and volcanic, with La Soufrière as its best known peak. This describes recorded geography, not folklore.",
+    "source": "https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "vct-la-soufriere",
+      "name": "La Soufrière",
+      "category": "Nature",
+      "text": "An active volcano at the northern end of Saint Vincent.",
+      "lat": 13.3333,
+      "lng": -61.1833,
+      "source": "https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Saint Vincent and the Grenadines became independent in 1979.",
+      "source": "https://www.britannica.com/place/Saint-Vincent-and-the-Grenadines",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Portobelo and San Lorenzo: Spanish forts on Panama's Caribbean coast.",
+  "intro": "Explore Panama through the colonial forts that guarded its Caribbean coast. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Portobelo and San Lorenzo enter the World Heritage record",
+    "text": "UNESCO inscribed the Fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo in 1980. They are Spanish colonial defences built to protect trade routes across the isthmus.",
+    "source": "https://whc.unesco.org/en/list/135/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Forts on a trade route",
+    "tradition": "Panamanian colonial heritage",
+    "text": "The forts reflect Panama's long role as a crossing point between oceans, protected by Spain's colonial military engineers. This is recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/135/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "pan-portobelo-san-lorenzo",
+      "name": "Fortifications of Portobelo and San Lorenzo",
+      "category": "History",
+      "text": "Spanish colonial forts on Panama's Caribbean coast, inscribed in 1980.",
+      "lat": 9.5547,
+      "lng": -79.6567,
+      "source": "https://whc.unesco.org/en/list/135/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo on the World Heritage List in 1980.",
+      "source": "https://whc.unesco.org/en/list/135/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The property consists of Spanish colonial fortifications on Panama's Caribbean coast.",
+      "source": "https://whc.unesco.org/en/list/135/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

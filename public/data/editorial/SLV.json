@@ -1,0 +1,40 @@
+{
+  "tagline": "Joya de Cerén: a Maya farming village preserved under volcanic ash.",
+  "intro": "Explore El Salvador through a rare record of everyday life in the ancient Americas. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Joya de Cerén enters the World Heritage record",
+    "text": "UNESCO inscribed the Joya de Cerén Archaeological Site in 1993. It preserves a Maya farming village that was buried by a volcanic eruption.",
+    "source": "https://whc.unesco.org/en/list/675/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Everyday life in a Maya village",
+    "tradition": "Maya heritage",
+    "text": "Because the village was covered by volcanic ash, houses, storage buildings and tools survived. Researchers can study how ordinary farming households lived, which is rarely preserved at such sites. This is archaeological evidence, not folklore.",
+    "source": "https://whc.unesco.org/en/list/675/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "slv-joya-de-ceren",
+      "name": "Joya de Cerén Archaeological Site",
+      "category": "History",
+      "text": "A Maya farming village buried by volcanic ash, inscribed in 1993.",
+      "lat": 13.8333,
+      "lng": -89.3667,
+      "source": "https://whc.unesco.org/en/list/675/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Joya de Cerén Archaeological Site on the World Heritage List in 1993.",
+      "source": "https://whc.unesco.org/en/list/675/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The site records the daily life of a farming community buried by a volcanic eruption.",
+      "source": "https://whc.unesco.org/en/list/675/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

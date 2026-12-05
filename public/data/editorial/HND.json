@@ -1,0 +1,40 @@
+{
+  "tagline": "Copán: the Maya city of carved stone and written history.",
+  "intro": "Explore Honduras through one of the great Maya cities. This short guide pairs a documented place with its record of the past, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Maya Site of Copán enters the World Heritage record",
+    "text": "UNESCO inscribed the Maya Site of Copán in 1980. It was an important Maya city whose ruins include temples, plazas and carved monuments.",
+    "source": "https://whc.unesco.org/en/list/129/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "The Hieroglyphic Stairway",
+    "tradition": "Maya tradition",
+    "text": "Copán is known for its Hieroglyphic Stairway, a long stair carved with Maya writing that records the city's rulers. It shows how Maya communities preserved history in stone. This is archaeological evidence, not folklore.",
+    "source": "https://whc.unesco.org/en/list/129/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "hnd-copan",
+      "name": "Maya Site of Copán",
+      "category": "History",
+      "text": "A Maya city with temples, plazas and carved stone monuments, inscribed in 1980.",
+      "lat": 14.84,
+      "lng": -89.1419,
+      "source": "https://whc.unesco.org/en/list/129/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Maya Site of Copán on the World Heritage List in 1980.",
+      "source": "https://whc.unesco.org/en/list/129/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Copán is known for its Hieroglyphic Stairway and sculpted monuments.",
+      "source": "https://whc.unesco.org/en/list/129/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

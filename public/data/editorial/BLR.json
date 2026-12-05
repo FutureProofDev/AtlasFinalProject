@@ -1,0 +1,58 @@
+{
+  "tagline": "Castle walls. Ancient forests. Winter performances.",
+  "intro": "Discover Belarus through historic castles, old-growth woodland and a local winter performance tradition.",
+  "history": {
+    "title": "A castle with many chapters",
+    "text": "Mir Castle began in the late fifteenth century and was later altered in Renaissance and Baroque styles. Damage, abandonment and restoration contributed to its present appearance.",
+    "source": "https://whc.unesco.org/en/list/625/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "The Christmas Tsars",
+    "tradition": "Kalyady Tsars of Semezhava",
+    "text": "In Semezhava, a winter ritual combines costumed visits, comic characters and the drama Tsar Maximilian. Its characters belong to theatrical tradition, rather than a literal historical account.",
+    "source": "https://ich.unesco.org/en/USL/rite-of-the-kalyady-tsars-christmas-tsars-00308?USL=00308",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "blr-mir",
+      "name": "Mir Castle",
+      "category": "History",
+      "text": "A fortified complex combining Gothic, Renaissance and Baroque architectural features.",
+      "lat": 53.4511,
+      "lng": 26.4728,
+      "source": "https://whc.unesco.org/en/list/625/"
+    },
+    {
+      "id": "blr-nesvizh",
+      "name": "Nesvizh Castle Complex",
+      "category": "History",
+      "text": "Explore the residence and church associated with the influential Radziwill family.",
+      "lat": 53.2228,
+      "lng": 26.6917,
+      "source": "https://whc.unesco.org/en/list/1196/"
+    },
+    {
+      "id": "blr-pushcha",
+      "name": "Belovezhskaya Pushcha",
+      "category": "Nature",
+      "text": "The Belarusian part of a transboundary forest landscape known for European bison and ancient woodland.",
+      "lat": 52.57,
+      "lng": 23.8,
+      "source": "https://whc.unesco.org/en/list/33/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Białowieża–Belovezhskaya forest landscape crosses the border between Belarus and Poland.",
+      "source": "https://whc.unesco.org/en/list/33/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Seven performers take the roles of the Christmas Tsars in Semezhava's festive drama.",
+      "source": "https://ich.unesco.org/en/USL/rite-of-the-kalyady-tsars-christmas-tsars-00308?USL=00308",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

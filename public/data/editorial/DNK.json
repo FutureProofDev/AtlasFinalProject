@@ -1,0 +1,58 @@
+{
+  "tagline": "Runic stones. Royal tombs. Boats built by hand.",
+  "intro": "Discover Denmark through Viking-age monuments, royal architecture and a maritime tradition shared across the Nordic region.",
+  "history": {
+    "title": "A change recorded in stone",
+    "text": "Jelling's monuments record a major transition in tenth-century Denmark, linking older Nordic beliefs, royal power and the adoption of Christianity.",
+    "source": "https://whc.unesco.org/en/list/697/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Overlapping planks, shared knowledge",
+    "tradition": "Nordic clinker boatbuilding",
+    "text": "Danish craftspeople share a Nordic tradition of building boats with overlapping wooden planks. Practical knowledge passes between generations of builders.",
+    "source": "https://ich.unesco.org/en/RL/nordic-clinker-boat-traditions-01686?RL=01686",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "dnk-jelling",
+      "name": "Jelling Monuments",
+      "category": "History",
+      "text": "Burial mounds, runic stones and a church associated with Denmark's Viking-age transformation.",
+      "lat": 55.7564,
+      "lng": 9.4194,
+      "source": "https://whc.unesco.org/en/list/697/"
+    },
+    {
+      "id": "dnk-roskilde",
+      "name": "Roskilde Cathedral",
+      "category": "History",
+      "text": "A brick Gothic cathedral and major burial place for Danish royalty.",
+      "lat": 55.6428,
+      "lng": 12.0803,
+      "source": "https://whc.unesco.org/en/list/695/"
+    },
+    {
+      "id": "dnk-kronborg",
+      "name": "Kronborg Castle",
+      "category": "History",
+      "text": "A Renaissance fortress overlooking the narrow sea passage between Denmark and Sweden.",
+      "lat": 56.0389,
+      "lng": 12.6211,
+      "source": "https://whc.unesco.org/en/list/696/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kronborg is known in Shakespeare's Hamlet as Elsinore, the play's castle setting.",
+      "source": "https://whc.unesco.org/en/list/696/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Roskilde Cathedral helped spread brick Gothic architecture through northern Europe.",
+      "source": "https://whc.unesco.org/en/list/695/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

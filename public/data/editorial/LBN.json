@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Phoenician shores. Ancient temples. Traditions of hospitality.",
+  "intro": "Explore Lebanon through its ancient coastal cities, archaeological treasures and rich cultural traditions. Its location along the Mediterranean has connected it to centuries of trade, cultural exchange and artistic development.",
+  "history": {
+    "title": "Independence in 1943",
+    "text": "Lebanon declared its independence from the French Mandate on 22 November 1943. The date is celebrated annually as Lebanese Independence Day.",
+    "source": "https://www.lebarmy.gov.lb/sites/default/files/field/images/11_18/thumb/booklet%20english.pdf",
+    "label": "Lebanese Armed Forces"
+  },
+  "culture": {
+    "title": "The tradition of Lebanese hospitality",
+    "tradition": "Food and social gatherings",
+    "text": "Sharing food is an important part of Lebanese social life. Meals often include mezze, a selection of small dishes served for people to share. This tradition reflects the importance of hospitality, family and community in Lebanese culture.",
+    "source": "https://www.britannica.com/place/Lebanon",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "lbn-baalbek",
+      "name": "Baalbek",
+      "category": "History",
+      "text": "An ancient city containing some of the largest and best-preserved Roman temple ruins in the world, including the temples of Jupiter and Bacchus.",
+      "lat": 34.0069,
+      "lng": 36.2039,
+      "source": "https://whc.unesco.org/en/list/294/"
+    },
+    {
+      "id": "lbn-byblos",
+      "name": "Byblos",
+      "category": "Archaeology",
+      "text": "One of the oldest continuously inhabited cities in the world, with archaeological remains reflecting thousands of years of Phoenician, Roman and medieval history.",
+      "lat": 34.1200,
+      "lng": 35.6480,
+      "source": "https://whc.unesco.org/en/list/295/"
+    },
+    {
+      "id": "lbn-tyre",
+      "name": "Tyre",
+      "category": "History",
+      "text": "An ancient Phoenician port city known for its archaeological remains, including Roman roads, public buildings and impressive ruins that reflect its importance in Mediterranean trade.",
+      "lat": 33.2705,
+      "lng": 35.2038,
+      "source": "https://whc.unesco.org/en/list/299/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Lebanon has seven properties inscribed on the UNESCO World Heritage List, including Baalbek, Byblos, Tyre and the Holy Valley of Qadisha.",
+      "source": "https://whc.unesco.org/en/statesparties/lb",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The ancient Phoenician city of Byblos played an important role in Mediterranean trade and cultural exchange and is associated with the spread of the Phoenician alphabet.",
+      "source": "https://whc.unesco.org/en/list/295/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "tagline": "Canaima and Caracas: ancient mesas and a modernist campus.",
+  "intro": "Explore Venezuela through its mountain wilderness and its modern architecture. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Canaima National Park enters the World Heritage record",
+    "text": "UNESCO inscribed Canaima National Park in 1994 as a natural property in southeastern Venezuela. It is known for its flat topped mountains and waterfalls.",
+    "source": "https://whc.unesco.org/en/list/701/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A university designed as art",
+    "tradition": "Venezuelan modernist heritage",
+    "text": "UNESCO inscribed Ciudad Universitaria de Caracas in 2000. The campus was designed by the architect Carlos Raúl Villanueva and brings together architecture and public art. This describes recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/986/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "ven-canaima",
+      "name": "Canaima National Park",
+      "category": "Nature",
+      "text": "A national park of flat topped mountains and waterfalls, inscribed in 1994.",
+      "lat": 5.9701,
+      "lng": -62.5362,
+      "source": "https://whc.unesco.org/en/list/701/"
+    },
+    {
+      "id": "ven-ciudad-universitaria",
+      "name": "Ciudad Universitaria de Caracas",
+      "category": "Culture",
+      "text": "A modernist university campus in Caracas, inscribed in 2000.",
+      "lat": 10.491,
+      "lng": -66.8903,
+      "source": "https://whc.unesco.org/en/list/986/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed Canaima National Park on the World Heritage List in 1994.",
+      "source": "https://whc.unesco.org/en/list/701/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "UNESCO inscribed Ciudad Universitaria de Caracas on the World Heritage List in 2000.",
+      "source": "https://whc.unesco.org/en/list/986/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

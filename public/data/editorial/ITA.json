@@ -1,0 +1,58 @@
+{
+  "tagline": "Ancient streets. Lagoon cities. Knights on a puppet stage.",
+  "intro": "Explore Italy through Rome's historical layers, Pompeii's excavated streets and Venice's island landscape.",
+  "history": {
+    "title": "A Roman town preserved",
+    "text": "Mount Vesuvius erupted in 79 CE, burying Pompeii and nearby settlements. Excavations have revealed buildings, paintings and everyday spaces from the Roman world.",
+    "source": "https://whc.unesco.org/en/list/829/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Knights, voices and painted stages",
+    "tradition": "Sicilian Opera dei Pupi",
+    "text": "Sicilian puppet theatre developed in the nineteenth century, drawing on chivalric literature and other stories. Its adventures belong to literary and performance traditions.",
+    "source": "https://ich.unesco.org/en/RL/opera-dei-pupi-sicilian-puppet-theatre-00011",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "ita-rome",
+      "name": "Historic Rome",
+      "category": "History",
+      "text": "An urban landscape containing ancient Roman remains alongside later Christian and civic monuments.",
+      "lat": 41.8902,
+      "lng": 12.4922,
+      "source": "https://whc.unesco.org/en/list/91/"
+    },
+    {
+      "id": "ita-pompeii",
+      "name": "Pompeii",
+      "category": "History",
+      "text": "An excavated Roman town preserving traces of life before the eruption of Vesuvius.",
+      "lat": 40.7508,
+      "lng": 14.4869,
+      "source": "https://whc.unesco.org/en/list/829/"
+    },
+    {
+      "id": "ita-venice",
+      "name": "Venice and its Lagoon",
+      "category": "History",
+      "text": "An island city shaped by maritime trade, waterways and artistic patronage.",
+      "lat": 45.4343,
+      "lng": 12.3388,
+      "source": "https://whc.unesco.org/en/list/394/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Venice's historic city spreads across 118 small islands in its lagoon.",
+      "source": "https://whc.unesco.org/en/list/394/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Palermo and Catania developed different puppet traditions, including differences in puppet size and operating techniques.",
+      "source": "https://ich.unesco.org/en/RL/opera-dei-pupi-sicilian-puppet-theatre-00011",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

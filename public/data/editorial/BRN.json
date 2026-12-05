@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Royal heritage. Golden domes. Tropical rainforests.",
+  "intro": "Explore Brunei through its historic royal institutions, Islamic architecture and rich natural environment. Its identity reflects centuries of Malay culture, Islamic traditions and connections to maritime trade.",
+  "history": {
+    "title": "Independence in 1984",
+    "text": "Brunei regained full independence from British protection on 1 January 1984, after being a British protectorate for nearly a century.",
+    "source": "https://www.mfa.gov.bn/Pages/about-brunei.aspx",
+    "label": "Ministry of Foreign Affairs, Brunei"
+  },
+  "culture": {
+    "title": "The traditions of Malay Islamic Monarchy",
+    "tradition": "Malay Islamic Monarchy",
+    "text": "Brunei's national philosophy, Melayu Islam Beraja (Malay Islamic Monarchy), combines Malay cultural identity, Islamic values and the institution of monarchy. It influences the country's national identity, customs and public life.",
+    "source": "https://www.mfa.gov.bn/Pages/about-brunei.aspx",
+    "label": "Ministry of Foreign Affairs, Brunei"
+  },
+  "sites": [
+    {
+      "id": "brn-omar-ali",
+      "name": "Sultan Omar Ali Saifuddien Mosque",
+      "category": "Architecture",
+      "text": "A landmark mosque in Bandar Seri Begawan, recognised for its golden dome, marble features and setting beside an artificial lagoon.",
+      "lat": 4.8897,
+      "lng": 114.9400,
+      "source": "https://www.bruneitourism.com/"
+    },
+    {
+      "id": "brn-kampong-ayer",
+      "name": "Kampong Ayer",
+      "category": "Culture",
+      "text": "A historic water village made up of houses and buildings connected by wooden walkways over the Brunei River. It reflects a long tradition of life on the water.",
+      "lat": 4.8833,
+      "lng": 114.9400,
+      "source": "https://www.bruneitourism.com/"
+    },
+    {
+      "id": "brn-ulu-temburong",
+      "name": "Ulu Temburong National Park",
+      "category": "Nature",
+      "text": "A protected rainforest area known for its biodiversity, river ecosystems and elevated canopy walkway through the forest.",
+      "lat": 4.4780,
+      "lng": 115.2000,
+      "source": "https://www.bruneitourism.com/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Brunei is located on the northern coast of Borneo and is surrounded by the Malaysian state of Sarawak, apart from its coastline along the South China Sea.",
+      "source": "https://www.cia.gov/the-world-factbook/countries/brunei/",
+      "label": "CIA World Factbook"
+    },
+    {
+      "text": "Kampong Ayer is often called the Venice of the East because of its extensive network of traditional water settlements.",
+      "source": "https://www.bruneitourism.com/",
+      "label": "Brunei Tourism"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "tagline": "Trinidad and Tobago: carnival, calypso and steelpan.",
+  "intro": "Explore Trinidad and Tobago through its music and festivals. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Independence in 1962",
+    "text": "Trinidad and Tobago became independent from Britain in 1962 and a republic in 1976.",
+    "source": "https://www.britannica.com/place/Trinidad-and-Tobago",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "Carnival, calypso and steelpan",
+    "tradition": "Trinidadian tradition",
+    "text": "Trinidad is known for its Carnival, calypso music and the steelpan, an instrument made from oil drums. These are living traditions, not historical accounts.",
+    "source": "https://www.britannica.com/place/Trinidad-and-Tobago",
+    "label": "Encyclopaedia Britannica"
+  },
+  "sites": [
+    {
+      "id": "tto-port-of-spain",
+      "name": "Port of Spain",
+      "category": "Culture",
+      "text": "The capital of Trinidad and Tobago, at the centre of its Carnival life.",
+      "lat": 10.6549,
+      "lng": -61.5019,
+      "source": "https://www.britannica.com/place/Trinidad-and-Tobago"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Trinidad and Tobago became independent in 1962.",
+      "source": "https://www.britannica.com/place/Trinidad-and-Tobago",
+      "label": "Encyclopaedia Britannica"
+    }
+  ]
+}

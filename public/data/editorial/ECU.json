@@ -1,0 +1,49 @@
+{
+  "tagline": "Galápagos and Quito: living laboratory and Andean capital.",
+  "intro": "Explore Ecuador through its island wildlife and its historic highland capital. This short guide pairs documented places with the stories around them, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Galápagos Islands enter the World Heritage record",
+    "text": "UNESCO inscribed the Galápagos Islands in 1978, in the first group of World Heritage sites. The volcanic archipelago lies in the Pacific Ocean off Ecuador.",
+    "source": "https://whc.unesco.org/en/list/1/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Quito's historic centre",
+    "tradition": "Ecuadorian colonial and Andean heritage",
+    "text": "UNESCO also inscribed the City of Quito in 1978. Its old centre preserves colonial churches, plazas and streets in the Andes. This describes recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/2/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "ecu-galapagos",
+      "name": "Galápagos Islands",
+      "category": "Nature",
+      "text": "A volcanic island group in the Pacific, inscribed in 1978.",
+      "lat": -0.62,
+      "lng": -90.35,
+      "source": "https://whc.unesco.org/en/list/1/"
+    },
+    {
+      "id": "ecu-quito",
+      "name": "City of Quito",
+      "category": "Culture",
+      "text": "One of the best preserved historic centres in Latin America, inscribed in 1978.",
+      "lat": -0.2201,
+      "lng": -78.5123,
+      "source": "https://whc.unesco.org/en/list/2/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Galápagos Islands on the World Heritage List in 1978.",
+      "source": "https://whc.unesco.org/en/list/1/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "UNESCO inscribed the City of Quito on the World Heritage List in 1978.",
+      "source": "https://whc.unesco.org/en/list/2/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

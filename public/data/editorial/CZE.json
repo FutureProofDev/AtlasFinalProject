@@ -1,0 +1,58 @@
+{
+  "tagline": "Castle towns. Silver stories. Wooden performers.",
+  "intro": "Explore Czechia through Prague's architecture, Český Krumlov's castle town and the mining heritage of Kutná Hora.",
+  "history": {
+    "title": "Silver builds a royal town",
+    "text": "Kutná Hora grew wealthy through silver mining and became a royal city in the fourteenth century. Its monumental churches reflect that medieval prosperity.",
+    "source": "https://whc.unesco.org/en/list/732/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Stories on strings and stages",
+    "tradition": "Czech and Slovak puppetry",
+    "text": "Wooden characters bring real and imaginary stories to life. Performers, makers and families pass on puppetry skills through practice, teaching and shared performances.",
+    "source": "https://ich.unesco.org/en/RL/puppetry-in-slovakia-and-czechia-01202?RL=01202",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "cze-prague",
+      "name": "Historic Prague",
+      "category": "History",
+      "text": "Discover architectural layers from the Middle Ages onwards along the Vltava River.",
+      "lat": 50.0878,
+      "lng": 14.4205,
+      "source": "https://whc.unesco.org/en/list/616/"
+    },
+    {
+      "id": "cze-krumlov",
+      "name": "Český Krumlov",
+      "category": "History",
+      "text": "A historic river town that developed around a thirteenth-century castle.",
+      "lat": 48.8106,
+      "lng": 14.315,
+      "source": "https://whc.unesco.org/en/list/617/"
+    },
+    {
+      "id": "cze-kutna-hora",
+      "name": "Kutná Hora",
+      "category": "History",
+      "text": "A former silver-mining centre whose churches and streets reflect medieval wealth.",
+      "lat": 49.9483,
+      "lng": 15.2683,
+      "source": "https://whc.unesco.org/en/list/732/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Český Krumlov's castle combines Gothic, Renaissance and Baroque elements.",
+      "source": "https://whc.unesco.org/en/list/617/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Puppetry involves costume makers, puppet makers and stage designers as well as performers.",
+      "source": "https://ich.unesco.org/en/RL/puppetry-in-slovakia-and-czechia-01202?RL=01202",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

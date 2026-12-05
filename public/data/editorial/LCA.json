@@ -1,0 +1,40 @@
+{
+  "tagline": "The Pitons: twin volcanic spires rising from the Caribbean Sea.",
+  "intro": "Explore Saint Lucia through its most recognisable landscape. This short guide pairs a documented place with the story around it, keeping interpretation distinct from historical fact.",
+  "history": {
+    "title": "Pitons Management Area enters the World Heritage record",
+    "text": "UNESCO inscribed the Pitons Management Area in 2004 as a natural property. It centres on two volcanic peaks that rise steeply from the sea.",
+    "source": "https://whc.unesco.org/en/list/1161/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A landscape that defines an island",
+    "tradition": "Saint Lucian heritage",
+    "text": "Gros Piton and Petit Piton are the best known landmarks of Saint Lucia and a protected landscape of forest and reef. This describes recorded heritage, not folklore.",
+    "source": "https://whc.unesco.org/en/list/1161/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "lca-pitons",
+      "name": "Pitons Management Area",
+      "category": "Nature",
+      "text": "Two volcanic spires and surrounding forest and reef on the coast of Saint Lucia, inscribed in 2004.",
+      "lat": 13.81,
+      "lng": -61.06,
+      "source": "https://whc.unesco.org/en/list/1161/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "UNESCO inscribed the Pitons Management Area on the World Heritage List in 2004.",
+      "source": "https://whc.unesco.org/en/list/1161/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The property includes the two volcanic peaks Gros Piton and Petit Piton.",
+      "source": "https://whc.unesco.org/en/list/1161/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

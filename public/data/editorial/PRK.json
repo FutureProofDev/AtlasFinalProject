@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient kingdoms. Mountain landscapes. Traditions carried through song.",
+  "intro": "Explore North Korea through its ancient archaeological sites, historic cities and traditional cultural practices. Its heritage reflects the legacy of Korean kingdoms, Buddhist traditions and centuries of craftsmanship.",
+  "history": {
+    "title": "The founding of North Korea in 1948",
+    "text": "The Democratic People's Republic of Korea was established on 9 September 1948, following the division of the Korean Peninsula after the Second World War.",
+    "source": "https://www.un.org/",
+    "label": "United Nations"
+  },
+  "culture": {
+    "title": "The enduring tradition of Arirang",
+    "tradition": "Traditional Korean folk music",
+    "text": "Arirang is a traditional Korean folk song passed down through generations. Its lyrics often express themes of separation, reunion, sorrow and happiness. Different regions have developed their own versions, making it an important part of Korean cultural identity. UNESCO recognises the North Korean tradition as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/arirang-folk-song-in-the-democratic-people-s-republic-of-korea-00914",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "prk-koguryo",
+      "name": "Complex of Koguryo Tombs",
+      "category": "Archaeology",
+      "text": "A collection of ancient tombs belonging to the Koguryo Kingdom, featuring remarkable wall paintings that reveal details of ancient Korean beliefs, daily life and artistic traditions.",
+      "lat": 38.8500,
+      "lng": 125.4000,
+      "source": "https://whc.unesco.org/en/list/1091/"
+    },
+    {
+      "id": "prk-kaesong",
+      "name": "Historic Monuments and Sites in Kaesong",
+      "category": "History",
+      "text": "A group of historic monuments from the Koryo Dynasty, including palaces, tombs, defensive structures and educational institutions that reflect the development of medieval Korean civilisation.",
+      "lat": 37.9700,
+      "lng": 126.5600,
+      "source": "https://whc.unesco.org/en/list/1278/"
+    },
+    {
+      "id": "prk-kumgang",
+      "name": "Mount Kumgang",
+      "category": "Nature",
+      "text": "A spectacular mountain landscape known for its dramatic granite peaks, waterfalls, forests and coastal scenery. It holds both natural and cultural significance in Korean history and tradition.",
+      "lat": 38.6500,
+      "lng": 128.1000,
+      "source": "https://whc.unesco.org/en/list/1718/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "North Korea has three UNESCO World Heritage properties: the Complex of Koguryo Tombs, Historic Monuments and Sites in Kaesong, and Mount Kumgang.",
+      "source": "https://whc.unesco.org/en/statesparties/KP/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "UNESCO recognises six North Korean intangible cultural heritage traditions, including Arirang folk song, traditional Korean wrestling and the Pyongyang Raengmyon custom.",
+      "source": "https://ich.unesco.org/en/state/democratic-people-s-republic-of-korea-KP",
+      "label": "UNESCO"
+    }
+  ]
+}

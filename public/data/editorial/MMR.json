@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Golden pagodas. Ancient kingdoms. Traditions of a thousand stories.",
+  "intro": "Explore Myanmar through its ancient Buddhist monuments, traditional festivals and historic cities. Its heritage reflects centuries of kingdoms, religious traditions, craftsmanship and cultural exchange across Southeast Asia.",
+  "history": {
+    "title": "Independence in 1948",
+    "text": "Myanmar, formerly known as Burma, gained independence from British colonial rule on 4 January 1948. The country became an independent republic following decades of colonial administration and a struggle for self-government.",
+    "source": "https://www.britannica.com/place/Myanmar/History",
+    "label": "Encyclopaedia Britannica"
+  },
+  "culture": {
+    "title": "The celebration of Thingyan",
+    "tradition": "Traditional Myanmar New Year festival",
+    "text": "Thingyan is Myanmar's traditional New Year celebration, usually held in April. The festival is marked by water-splashing activities, religious observances, acts of generosity and community gatherings. Water symbolically represents cleansing and renewal as people welcome the new year.",
+    "source": "https://ich.unesco.org/en/RL/thingyan-myanmar-traditional-new-year-festival-02013",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "mmr-bagan",
+      "name": "Bagan Archaeological Zone",
+      "category": "History",
+      "text": "A remarkable archaeological landscape containing thousands of Buddhist temples, pagodas and monasteries built between the ninth and thirteenth centuries, when Bagan was the centre of a powerful kingdom.",
+      "lat": 21.1717,
+      "lng": 94.8585,
+      "source": "https://whc.unesco.org/en/list/1588/"
+    },
+    {
+      "id": "mmr-shwedagon",
+      "name": "Shwedagon Pagoda",
+      "category": "Architecture",
+      "text": "A famous Buddhist religious monument in Yangon, recognised for its magnificent golden stupa and importance as a major place of pilgrimage and worship.",
+      "lat": 16.7984,
+      "lng": 96.1497,
+      "source": "https://www.myanmar.gov.mm/"
+    },
+    {
+      "id": "mmr-pyu",
+      "name": "Pyu Ancient Cities",
+      "category": "Archaeology",
+      "text": "A collection of ancient urban settlements that provide evidence of the Pyu civilisation, which flourished in Myanmar for more than a thousand years and played an important role in the spread of Buddhism.",
+      "lat": 18.8000,
+      "lng": 95.3000,
+      "source": "https://whc.unesco.org/en/list/1444/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Myanmar has two properties inscribed on the UNESCO World Heritage List: the Pyu Ancient Cities and the Bagan Archaeological Area.",
+      "source": "https://whc.unesco.org/en/statesparties/mm/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Myanmar's traditional New Year festival, Thingyan, is recognised by UNESCO as intangible cultural heritage.",
+      "source": "https://ich.unesco.org/en/RL/thingyan-myanmar-traditional-new-year-festival-02013",
+      "label": "UNESCO"
+    }
+  ]
+}

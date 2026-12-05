@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Ancient wonders. Colourful traditions. A civilisation of many stories.",
+  "intro": "Explore India through its ancient monuments, diverse cultural traditions and remarkable natural landscapes. Its heritage reflects thousands of years of philosophy, craftsmanship, literature, religion and architectural achievement.",
+  "history": {
+    "title": "Independence in 1947",
+    "text": "India gained independence from British colonial rule on 15 August 1947 after a long struggle involving numerous leaders and independence movements. On 26 January 1950, its Constitution came into effect, establishing India as a republic.",
+    "source": "https://www.india.gov.in/explore-india/facts-of-india/republic-day",
+    "label": "National Portal of India"
+  },
+  "culture": {
+    "title": "The ancient practice of yoga",
+    "tradition": "Traditional Indian wellness practice",
+    "text": "Yoga is a traditional Indian practice that combines physical postures, breathing techniques and meditation. Rooted in Indian philosophy, it promotes the connection between the mind and body. UNESCO recognises yoga as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/yoga-01163",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "ind-taj",
+      "name": "Taj Mahal",
+      "category": "Architecture",
+      "text": "A white marble mausoleum in Agra commissioned by Mughal Emperor Shah Jahan in memory of his wife Mumtaz Mahal. It is celebrated for its symmetry, intricate decoration and architectural beauty.",
+      "lat": 27.1751,
+      "lng": 78.0421,
+      "source": "https://whc.unesco.org/en/list/252/"
+    },
+    {
+      "id": "ind-hampi",
+      "name": "Group of Monuments at Hampi",
+      "category": "History",
+      "text": "The remains of the historic Vijayanagara Empire capital, featuring temples, palaces, market streets and impressive stone monuments.",
+      "lat": 15.3350,
+      "lng": 76.4600,
+      "source": "https://whc.unesco.org/en/list/241/"
+    },
+    {
+      "id": "ind-kaziranga",
+      "name": "Kaziranga National Park",
+      "category": "Nature",
+      "text": "A protected natural landscape in Assam, famous for its population of Indian one-horned rhinoceroses and diverse wetland and grassland ecosystems.",
+      "lat": 26.5775,
+      "lng": 93.1711,
+      "source": "https://whc.unesco.org/en/list/337/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "India has 45 properties inscribed on the UNESCO World Heritage List, including cultural, natural and mixed heritage sites.",
+      "source": "https://whc.unesco.org/en/statesparties/in/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Yoga originated in India and was added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2016.",
+      "source": "https://ich.unesco.org/en/RL/yoga-01163",
+      "label": "UNESCO"
+    }
+  ]
+}

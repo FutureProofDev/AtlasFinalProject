@@ -1,0 +1,58 @@
+{
+  "tagline": "Arcaded streets. Manuscript treasures. Ice-carved mountains.",
+  "intro": "Explore Switzerland through Bern's historic streets, St Gall's monastic heritage and the mountain landscapes of Jungfrau-Aletsch.",
+  "history": {
+    "title": "A medieval city within a river bend",
+    "text": "Bern was founded in the twelfth century beside the Aare. Later rebuilding preserved much of its medieval urban structure.",
+    "source": "https://whc.unesco.org/en/list/267/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Life on the summer pastures",
+    "tradition": "Alpine pasture season",
+    "text": "Farmers move livestock to high pastures during the warmer months. Animal care, cheesemaking and associated customs connect mountain communities through shared work and knowledge.",
+    "source": "https://ich.unesco.org/en/Decisions/18.COM/8.b.8",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "che-bern",
+      "name": "Old Bern",
+      "category": "History",
+      "text": "A historic city known for its arcades, fountains and coherent urban layout.",
+      "lat": 46.948,
+      "lng": 7.4474,
+      "source": "https://whc.unesco.org/en/list/267/"
+    },
+    {
+      "id": "che-st-gall",
+      "name": "Abbey of St Gall",
+      "category": "History",
+      "text": "A monastic complex with a celebrated library and important collections of manuscripts.",
+      "lat": 47.423,
+      "lng": 9.377,
+      "source": "https://whc.unesco.org/en/list/268/"
+    },
+    {
+      "id": "che-aletsch",
+      "name": "Swiss Alps Jungfrau-Aletsch",
+      "category": "Nature",
+      "text": "A high mountain landscape revealing glaciers, Alpine ecosystems and geological processes.",
+      "lat": 46.5,
+      "lng": 8.0333,
+      "source": "https://whc.unesco.org/en/list/1037/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "St Gall's library preserves a famous early architectural plan of a monastery drawn on parchment.",
+      "source": "https://whc.unesco.org/en/list/268/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Switzerland's Alpine pasture tradition includes cheesemaking as well as moving and caring for livestock.",
+      "source": "https://ich.unesco.org/en/Decisions/18.COM/8.b.8",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

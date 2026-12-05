@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Caspian shores. Ancient rock art. Musical traditions.",
+  "intro": "Explore Azerbaijan through its historic cities, striking landscapes and distinctive cultural traditions. Located at the crossroads of Eastern Europe and Western Asia, the country has a rich heritage shaped by centuries of cultural exchange.",
+  "history": {
+    "title": "Restoring independence in 1991",
+    "text": "Azerbaijan declared the restoration of its independence on 30 August 1991, following decades as part of the Soviet Union. Its independence was formally established through a Constitutional Act adopted on 18 October 1991.",
+    "source": "https://mfa.gov.az/en/category/international-organisations/azerbaycan-unesco-munasibetleri",
+    "label": "Ministry of Foreign Affairs of Azerbaijan"
+  },
+  "culture": {
+    "title": "The art of Azerbaijani mugham",
+    "tradition": "Traditional music",
+    "text": "Mugham is a traditional Azerbaijani musical form that combines singing and instrumental performance. It is known for its improvisational character and emotional expression, and is recognised by UNESCO as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/azerbaijani-mugham-00039",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "aze-baku",
+      "name": "Walled City of Baku",
+      "category": "History",
+      "text": "Also known as Icherisheher, Baku's Old City contains historic defensive walls, the Maiden Tower and the Palace of the Shirvanshahs.",
+      "lat": 40.366,
+      "lng": 49.835,
+      "source": "https://whc.unesco.org/en/list/958/"
+    },
+    {
+      "id": "aze-gobustan",
+      "name": "Gobustan Rock Art",
+      "category": "History",
+      "text": "A remarkable archaeological landscape containing thousands of ancient rock carvings that offer insight into prehistoric life in the region.",
+      "lat": 40.114,
+      "lng": 49.374,
+      "source": "https://whc.unesco.org/en/list/1076/"
+    },
+    {
+      "id": "aze-sheki",
+      "name": "Sheki Khan's Palace",
+      "category": "Architecture",
+      "text": "A historic palace celebrated for its intricate decorative details, colourful stained-glass windows and traditional craftsmanship.",
+      "lat": 41.2033,
+      "lng": 47.1875,
+      "source": "https://whc.unesco.org/en/list/1549/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Azerbaijan has five properties inscribed on the UNESCO World Heritage List, including four cultural properties and one natural property.",
+      "source": "https://whc.unesco.org/en/statesparties/az/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Traditional Azerbaijani carpet weaving is recognised by UNESCO as intangible cultural heritage, reflecting generations of craftsmanship.",
+      "source": "https://ich.unesco.org/en/RL/traditional-art-of-azerbaijani-carpet-weaving-in-the-republic-of-azerbaijan-00389",
+      "label": "UNESCO"
+    }
+  ]
+}

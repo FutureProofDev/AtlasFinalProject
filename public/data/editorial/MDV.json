@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Coral islands. Ocean traditions. Heritage carved in stone.",
+  "intro": "Explore the Maldives through its coral-built mosques, island communities and rich maritime history. Its location in the Indian Ocean shaped centuries of seafaring, trade and cultural exchange.",
+  "history": {
+    "title": "Independence in 1965",
+    "text": "The Maldives gained full independence from British protection on 26 July 1965. It became a republic on 11 November 1968, replacing the sultanate with a new form of government.",
+    "source": "https://digitallibrary.un.org/record/699265/files/HRI_CORE_MDV_2010-EN.pdf",
+    "label": "United Nations"
+  },
+  "culture": {
+    "title": "The craftsmanship of coral-stone mosques",
+    "tradition": "Traditional architecture and stone carving",
+    "text": "Traditional Maldivian mosques were built using carefully shaped coral-stone blocks, often decorated with intricate carvings and Arabic calligraphy. Their construction reflects the country's maritime history and the skills of local builders and craftspeople.",
+    "source": "https://whc.unesco.org/en/tentativelists/5812/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "mdv-male-mosque",
+      "name": "Malé Friday Mosque",
+      "category": "Architecture",
+      "text": "A historic mosque built in 1656 using finely carved coral stone. Its decorative craftsmanship and traditional construction make it one of the Maldives' most important heritage buildings.",
+      "lat": 4.1780,
+      "lng": 73.5111,
+      "source": "https://whc.unesco.org/en/tentativelists/5812/"
+    },
+    {
+      "id": "mdv-fenfushi",
+      "name": "Fenfushi Friday Mosque",
+      "category": "Culture",
+      "text": "A historic island mosque built around the turn of the eighteenth century, known for its coral-stone craftsmanship, carved wooden doors and decorative interior details.",
+      "lat": 3.4893,
+      "lng": 72.7838,
+      "source": "https://whc.unesco.org/en/tentativelists/5812/"
+    },
+    {
+      "id": "mdv-meedhoo",
+      "name": "Meedhoo Friday Mosque",
+      "category": "History",
+      "text": "A traditional coral-stone mosque believed to date from around 1705, featuring carved stonework, decorative wooden details and a historic cemetery.",
+      "lat": 5.4577,
+      "lng": 72.9546,
+      "source": "https://whc.unesco.org/en/tentativelists/5812/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Maldives has no properties inscribed on the UNESCO World Heritage List, but its Coral Stone Mosques are included on UNESCO's Tentative List.",
+      "source": "https://whc.unesco.org/en/statesparties/mv",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Maldives was historically an important centre for cowrie-shell trade and a transit point for seafarers travelling between different parts of the Indian Ocean.",
+      "source": "https://whc.unesco.org/en/tentativelists/5812/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

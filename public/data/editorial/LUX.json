@@ -1,0 +1,58 @@
+{
+  "tagline": "Fortified cliffs. Forest paths. Steps through tradition.",
+  "intro": "Discover Luxembourg through the capital's fortifications, Vianden's castle and the sandstone landscapes of Mullerthal.",
+  "history": {
+    "title": "A fortress between European powers",
+    "text": "Luxembourg's strategic position made it an important fortified city. Successive European rulers strengthened its defences before their partial dismantling in 1867.",
+    "source": "https://whc.unesco.org/en/list/699/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A procession with a different rhythm",
+    "tradition": "Hopping procession of Echternach",
+    "text": "Echternach's religious procession honours Saint Willibrord through prayer, music and rhythmic hopping. The custom has been documented since around 1100.",
+    "source": "https://ich.unesco.org/en/RL/hopping-procession-of-echternach-00392",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "lux-old-town",
+      "name": "Luxembourg Old Quarters and Fortifications",
+      "category": "History",
+      "text": "Historic neighbourhoods and defensive remains overlooking the capital's dramatic valleys.",
+      "lat": 49.61,
+      "lng": 6.132,
+      "source": "https://whc.unesco.org/en/list/699/"
+    },
+    {
+      "id": "lux-vianden",
+      "name": "Vianden Castle",
+      "category": "History",
+      "text": "A restored hilltop castle with Romanesque and Gothic architectural features.",
+      "lat": 49.935,
+      "lng": 6.202,
+      "source": "https://www.visitluxembourg.com/place/vianden-castle"
+    },
+    {
+      "id": "lux-mullerthal",
+      "name": "Mullerthal",
+      "category": "Nature",
+      "text": "A landscape of sandstone formations, woodland, streams and narrow rocky passages.",
+      "lat": 49.786,
+      "lng": 6.31,
+      "source": "https://www.visitluxembourg.com/destinations/mullerthal"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mullerthal is nicknamed Luxembourg's Little Switzerland because of its distinctive rocky landscape.",
+      "source": "https://www.visitluxembourg.com/destinations/mullerthal",
+      "label": "Visit Luxembourg"
+    },
+    {
+      "text": "Vianden Castle was built on foundations that include a Roman fortification and a Carolingian refuge.",
+      "source": "https://www.visitluxembourg.com/place/vianden-castle",
+      "label": "Visit Luxembourg"
+    }
+  ]
+}

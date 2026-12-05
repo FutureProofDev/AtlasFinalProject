@@ -1,0 +1,59 @@
+
+{
+  "tagline": "Island adventures. Living traditions. Stories across the seas.",
+  "intro": "Explore the Philippines through its historic cities, traditional performing arts and remarkable island landscapes. Its heritage reflects centuries of Indigenous traditions, maritime connections and Spanish and Asian cultural influences.",
+  "history": {
+    "title": "The declaration of independence in 1898",
+    "text": "On 12 June 1898, Filipino revolutionary leader Emilio Aguinaldo proclaimed Philippine independence from Spanish colonial rule in Kawit, Cavite. The country later came under American administration before gaining internationally recognised independence in 1946.",
+    "source": "https://www.officialgazette.gov.ph/featured/declaration-of-independence/",
+    "label": "Official Gazette of the Philippines"
+  },
+  "culture": {
+    "title": "The storytelling tradition of Hudhud",
+    "tradition": "Ifugao narrative chants",
+    "text": "The Hudhud are traditional narrative chants performed by the Ifugao people, particularly during rice planting, harvests and funeral ceremonies. The stories preserve ancestral knowledge, customs and community history, with some performances lasting several days. UNESCO recognises the chants as intangible cultural heritage.",
+    "source": "https://ich.unesco.org/en/RL/hudhud-chants-of-the-ifugao-00015",
+    "label": "UNESCO"
+  },
+  "sites": [
+    {
+      "id": "phl-rice-terraces",
+      "name": "Rice Terraces of the Philippine Cordilleras",
+      "category": "Culture",
+      "text": "Ancient mountain rice terraces maintained by Ifugao communities for around 2,000 years. Their design reflects traditional farming knowledge, sustainable land management and a close relationship between people and nature.",
+      "lat": 16.9333,
+      "lng": 121.0667,
+      "source": "https://whc.unesco.org/en/list/722/"
+    },
+    {
+      "id": "phl-vigan",
+      "name": "Historic City of Vigan",
+      "category": "History",
+      "text": "A remarkably preserved historic city featuring Spanish colonial architecture combined with Asian building traditions. Its streets and ancestral houses reflect centuries of cultural and commercial exchange.",
+      "lat": 17.5747,
+      "lng": 120.3869,
+      "source": "https://whc.unesco.org/en/list/502/"
+    },
+    {
+      "id": "phl-tubbataha",
+      "name": "Tubbataha Reefs Natural Park",
+      "category": "Nature",
+      "text": "A protected marine environment in the Sulu Sea, celebrated for its coral reefs, diverse marine life and importance as a habitat for numerous ocean species.",
+      "lat": 8.9500,
+      "lng": 119.8500, 
+      "source": "https://whc.unesco.org/en/list/653/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Philippines has six UNESCO World Heritage properties: three cultural sites and three natural sites.",
+      "source": "https://whc.unesco.org/en/statesparties/PH/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The Hudhud chants of the Ifugao contain more than 200 narrative chants divided into approximately 40 episodes, preserving stories and traditions passed down through generations.",
+      "source": "https://ich.unesco.org/en/RL/hudhud-chants-of-the-ifugao-00015",
+      "label": "UNESCO"
+    }
+  ]
+}
