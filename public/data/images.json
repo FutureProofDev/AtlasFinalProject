@@ -258,5 +258,929 @@
         "credit": "Photograph credit: Wikimedia Commons — NASA Aqua MODIS (Public Domain)"
       }
     }
+  },
+  "ALB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.jpg?width=1280",
+      "alt": "A photograph of Albania",
+      "caption": "Albania",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "alb-butrint": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Butrint_Theatre.jpg?width=1280",
+        "alt": "A photograph of Butrint",
+        "caption": "Butrint",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "alb-berat": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Berat_Albania.jpg?width=1280",
+        "alt": "A photograph of Historic Berat",
+        "caption": "Historic Berat",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "alb-gjirokastra": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gjirokastra_Castle.jpg?width=1280",
+        "alt": "A photograph of Historic Gjirokastra",
+        "caption": "Historic Gjirokastra",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "AND": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andorra_la_Vella_panorama.jpg?width=1280",
+      "alt": "A photograph of Andorra",
+      "caption": "Andorra",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "and-madriu": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Madriu-Perafita-Claror_Valley.jpg?width=1280",
+        "alt": "A photograph of Madriu-Perafita-Claror Valley",
+        "caption": "Madriu-Perafita-Claror Valley",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "and-casa-vall": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_de_la_Vall.jpg?width=1280",
+        "alt": "A photograph of Casa de la Vall",
+        "caption": "Casa de la Vall",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "and-sant-joan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sant_Joan_de_Caselles.jpg?width=1280",
+        "alt": "A photograph of Sant Joan de Caselles",
+        "caption": "Sant Joan de Caselles",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "AUT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_in_Austria.jpg?width=1280",
+      "alt": "A photograph of Austria",
+      "caption": "Austria",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "aut-vienna": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vienna_Schonbrunn_Palace.jpg?width=1280",
+        "alt": "A photograph of Historic Vienna",
+        "caption": "Historic Vienna",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "aut-salzburg": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Salzburg_Panorama.jpg?width=1280",
+        "alt": "A photograph of Historic Salzburg",
+        "caption": "Historic Salzburg",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "aut-hallstatt": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_2.jpg?width=1280",
+        "alt": "A photograph of Hallstatt",
+        "caption": "Hallstatt",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BLR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mir_Castle_2.jpg?width=1280",
+      "alt": "A photograph of Belarus",
+      "caption": "Belarus",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "blr-mir": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mir_Castle_2.jpg?width=1280",
+        "alt": "A photograph of Mir Castle",
+        "caption": "Mir Castle",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "blr-nesvizh": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nesvizh_Castle.jpg?width=1280",
+        "alt": "A photograph of Nesvizh Castle Complex",
+        "caption": "Nesvizh Castle Complex",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "blr-pushcha": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belovezhskaya_Pushcha.jpg?width=1280",
+        "alt": "A photograph of Belovezhskaya Pushcha",
+        "caption": "Belovezhskaya Pushcha",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BEL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brussels_Grand_Place.jpg?width=1280",
+      "alt": "A photograph of Belgium",
+      "caption": "Belgium",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bel-grand-place": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brussels_Grand_Place.jpg?width=1280",
+        "alt": "A photograph of Grand-Place, Brussels",
+        "caption": "Grand-Place, Brussels",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bel-bruges": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruges_Belfry.jpg?width=1280",
+        "alt": "A photograph of Historic Bruges",
+        "caption": "Historic Bruges",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bel-plantin": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantin-Moretus_Museum.jpg?width=1280",
+        "alt": "A photograph of Plantin-Moretus Museum",
+        "caption": "Plantin-Moretus Museum",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BIH": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stari_Most_Mostar.jpg?width=1280",
+      "alt": "A photograph of Bosnia and Herzegovina",
+      "caption": "Bosnia and Herzegovina",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bih-mostar": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stari_Most_Mostar.jpg?width=1280",
+        "alt": "A photograph of Old Bridge Area of Mostar",
+        "caption": "Old Bridge Area of Mostar",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bih-visegrad": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mehmed_Paša_Sokolović_Bridge.jpg?width=1280",
+        "alt": "A photograph of Mehmed Paša Sokolović Bridge",
+        "caption": "Mehmed Paša Sokolović Bridge",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bih-vjetrenica": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vjetrenica_cave.jpg?width=1280",
+        "alt": "A photograph of Vjetrenica Cave",
+        "caption": "Vjetrenica Cave",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BGR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rila_Monastery.jpg?width=1280",
+      "alt": "A photograph of Bulgaria",
+      "caption": "Bulgaria",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "bgr-rila": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rila_Monastery.jpg?width=1280",
+        "alt": "A photograph of Rila Monastery",
+        "caption": "Rila Monastery",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bgr-boyana": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Boyana_Church.jpg?width=1280",
+        "alt": "A photograph of Boyana Church",
+        "caption": "Boyana Church",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "bgr-pirin": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pirin_National_Park.jpg?width=1280",
+        "alt": "A photograph of Pirin National Park",
+        "caption": "Pirin National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "HRV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town.jpg?width=1280",
+      "alt": "A photograph of Croatia",
+      "caption": "Croatia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "hrv-dubrovnik": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Old Dubrovnik",
+        "caption": "Old Dubrovnik",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "hrv-split": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Diocletian_Palace_Split.jpg?width=1280",
+        "alt": "A photograph of Diocletian's Palace and Historic Split",
+        "caption": "Diocletian's Palace and Historic Split",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "hrv-plitvice": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Plitvice_Lakes.jpg?width=1280",
+        "alt": "A photograph of Plitvice Lakes National Park",
+        "caption": "Plitvice Lakes National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CZE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prague_Charles_Bridge.jpg?width=1280",
+      "alt": "A photograph of Czechia",
+      "caption": "Czechia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "cze-prague": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prague_Castle.jpg?width=1280",
+        "alt": "A photograph of Historic Prague",
+        "caption": "Historic Prague",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "cze-krumlov": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cesky_Krumlov.jpg?width=1280",
+        "alt": "A photograph of Český Krumlov",
+        "caption": "Český Krumlov",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "cze-kutna-hora": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kutna_Hora_St_Barbara.jpg?width=1280",
+        "alt": "A photograph of Kutná Hora",
+        "caption": "Kutná Hora",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "DNK": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyhavn_Copenhagen.jpg?width=1280",
+      "alt": "A photograph of Denmark",
+      "caption": "Denmark",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "dnk-jelling": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jelling_Stones.jpg?width=1280",
+        "alt": "A photograph of Jelling Monuments",
+        "caption": "Jelling Monuments",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "dnk-roskilde": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roskilde_Cathedral.jpg?width=1280",
+        "alt": "A photograph of Roskilde Cathedral",
+        "caption": "Roskilde Cathedral",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "dnk-kronborg": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kronborg_Castle.jpg?width=1280",
+        "alt": "A photograph of Kronborg Castle",
+        "caption": "Kronborg Castle",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "EST": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tallinn_Old_Town.jpg?width=1280",
+      "alt": "A photograph of Estonia",
+      "caption": "Estonia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "est-tallinn": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tallinn_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Tallinn Old Town",
+        "caption": "Tallinn Old Town",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "est-tartu": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tartu_Old_Observatory.jpg?width=1280",
+        "alt": "A photograph of Tartu Old Observatory",
+        "caption": "Tartu Old Observatory",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "est-lahemaa": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lahemaa_National_Park.jpg?width=1280",
+        "alt": "A photograph of Lahemaa National Park",
+        "caption": "Lahemaa National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "FIN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Helsinki_Cathedral.jpg?width=1280",
+      "alt": "A photograph of Finland",
+      "caption": "Finland",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "fin-suomenlinna": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Suomenlinna.jpg?width=1280",
+        "alt": "A photograph of Suomenlinna",
+        "caption": "Suomenlinna",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "fin-rauma": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Rauma.jpg?width=1280",
+        "alt": "A photograph of Old Rauma",
+        "caption": "Old Rauma",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "fin-petajavesi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Petäjävesi_Old_Church.jpg?width=1280",
+        "alt": "A photograph of Petäjävesi Old Church",
+        "caption": "Petäjävesi Old Church",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "FRA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eiffel_Tower.jpg?width=1280",
+      "alt": "A photograph of France",
+      "caption": "France",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "fra-mont-michel": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mont_Saint-Michel.jpg?width=1280",
+        "alt": "A photograph of Mont-Saint-Michel and its Bay",
+        "caption": "Mont-Saint-Michel and its Bay",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "fra-versailles": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Versailles.jpg?width=1280",
+        "alt": "A photograph of Palace and Park of Versailles",
+        "caption": "Palace and Park of Versailles",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "fra-pont-gard": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pont_du_Gard.jpg?width=1280",
+        "alt": "A photograph of Pont du Gard",
+        "caption": "Pont du Gard",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "DEU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandenburg_Gate.jpg?width=1280",
+      "alt": "A photograph of Germany",
+      "caption": "Germany",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "deu-aachen": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aachen_Cathedral.jpg?width=1280",
+        "alt": "A photograph of Aachen Cathedral",
+        "caption": "Aachen Cathedral",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "deu-cologne": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cologne_Cathedral.jpg?width=1280",
+        "alt": "A photograph of Cologne Cathedral",
+        "caption": "Cologne Cathedral",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "deu-messel": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Messel_Pit.jpg?width=1280",
+        "alt": "A photograph of Messel Pit Fossil Site",
+        "caption": "Messel Pit Fossil Site",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "GRC": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Santorini_Oia.jpg?width=1280",
+      "alt": "A photograph of Greece",
+      "caption": "Greece",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "grc-acropolis": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Acropolis_of_Athens.jpg?width=1280",
+        "alt": "A photograph of Acropolis of Athens",
+        "caption": "Acropolis of Athens",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "grc-delphi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Delphi_Temple_of_Apollo.jpg?width=1280",
+        "alt": "A photograph of Archaeological Site of Delphi",
+        "caption": "Archaeological Site of Delphi",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "grc-olympia": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympia_Temple_of_Hera.jpg?width=1280",
+        "alt": "A photograph of Archaeological Site of Olympia",
+        "caption": "Archaeological Site of Olympia",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "HUN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungarian_Parliament_Building.jpg?width=1280",
+      "alt": "A photograph of Hungary",
+      "caption": "Hungary",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "hun-budapest": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest_Buda_Castle.jpg?width=1280",
+        "alt": "A photograph of Budapest's Danube and Castle District",
+        "caption": "Budapest's Danube and Castle District",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "hun-holloko": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hollókő.jpg?width=1280",
+        "alt": "A photograph of Old Hollókő",
+        "caption": "Old Hollókő",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "hun-aggtelek": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aggtelek_Caves.jpg?width=1280",
+        "alt": "A photograph of Aggtelek Karst Caves",
+        "caption": "Aggtelek Karst Caves",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ISL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Skógafoss.jpg?width=1280",
+      "alt": "A photograph of Iceland",
+      "caption": "Iceland",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "isl-thingvellir": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thingvellir.jpg?width=1280",
+        "alt": "A photograph of Þingvellir National Park",
+        "caption": "Þingvellir National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "isl-vatnajokull": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vatnajökull_National_Park.jpg?width=1280",
+        "alt": "A photograph of Vatnajökull National Park",
+        "caption": "Vatnajökull National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "isl-gullfoss": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gullfoss.jpg?width=1280",
+        "alt": "A photograph of Gullfoss Waterfall",
+        "caption": "Gullfoss Waterfall",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "IRL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cliffs_of_Moher.jpg?width=1280",
+      "alt": "A photograph of Ireland",
+      "caption": "Ireland",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "irl-boyne": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Newgrange.jpg?width=1280",
+        "alt": "A photograph of Brú na Bóinne",
+        "caption": "Brú na Bóinne",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "irl-skellig": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Skellig_Michael.jpg?width=1280",
+        "alt": "A photograph of Skellig Michael",
+        "caption": "Skellig Michael",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "irl-burren": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Burren_National_Park.jpg?width=1280",
+        "alt": "A photograph of Burren National Park",
+        "caption": "Burren National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ITA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_Rome.jpg?width=1280",
+      "alt": "A photograph of Italy",
+      "caption": "Italy",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ita-rome": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Forum.jpg?width=1280",
+        "alt": "A photograph of Historic Rome",
+        "caption": "Historic Rome",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "ita-pompeii": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pompeii_Forum.jpg?width=1280",
+        "alt": "A photograph of Pompeii",
+        "caption": "Pompeii",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "ita-venice": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_Grand_Canal.jpg?width=1280",
+        "alt": "A photograph of Venice and its Lagoon",
+        "caption": "Venice and its Lagoon",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LVA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riga_Old_Town.jpg?width=1280",
+      "alt": "A photograph of Latvia",
+      "caption": "Latvia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lva-riga": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riga_House_of_the_Blackheads.jpg?width=1280",
+        "alt": "A photograph of Historic Riga",
+        "caption": "Historic Riga",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lva-kuldiga": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuldiga_Venta_Rapid.jpg?width=1280",
+        "alt": "A photograph of Old Kuldīga",
+        "caption": "Old Kuldīga",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lva-gauja": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gauja_National_Park.jpg?width=1280",
+        "alt": "A photograph of Gauja National Park",
+        "caption": "Gauja National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LIE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vaduz_Castle.jpg?width=1280",
+      "alt": "A photograph of Liechtenstein",
+      "caption": "Liechtenstein",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lie-vaduz": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vaduz_Castle.jpg?width=1280",
+        "alt": "A photograph of Vaduz Castle Viewpoint",
+        "caption": "Vaduz Castle Viewpoint",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lie-gutenberg": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gutenberg_Castle_Balzers.jpg?width=1280",
+        "alt": "A photograph of Gutenberg Castle",
+        "caption": "Gutenberg Castle",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lie-malbun": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Malbun.jpg?width=1280",
+        "alt": "A photograph of Malbun",
+        "caption": "Malbun",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LTU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilnius_Gediminas_Tower.jpg?width=1280",
+      "alt": "A photograph of Lithuania",
+      "caption": "Lithuania",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "ltu-vilnius": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilnius_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Vilnius Historic Centre",
+        "caption": "Vilnius Historic Centre",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "ltu-kernave": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kernavė_Mounds.jpg?width=1280",
+        "alt": "A photograph of Kernavė Archaeological Site",
+        "caption": "Kernavė Archaeological Site",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "ltu-curonian": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Curonian_Spit_Nida.jpg?width=1280",
+        "alt": "A photograph of Curonian Spit near Nida",
+        "caption": "Curonian Spit near Nida",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "LUX": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg_City_Grund.jpg?width=1280",
+      "alt": "A photograph of Luxembourg",
+      "caption": "Luxembourg",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "lux-old-town": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg_City_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Luxembourg Old Quarters and Fortifications",
+        "caption": "Luxembourg Old Quarters and Fortifications",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lux-vianden": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vianden_Castle.jpg?width=1280",
+        "alt": "A photograph of Vianden Castle",
+        "caption": "Vianden Castle",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "lux-mullerthal": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mullerthal.jpg?width=1280",
+        "alt": "A photograph of Mullerthal",
+        "caption": "Mullerthal",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MLT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valletta_Grand_Harbour.jpg?width=1280",
+      "alt": "A photograph of Malta",
+      "caption": "Malta",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mlt-valletta": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valletta_skyline.jpg?width=1280",
+        "alt": "A photograph of Valletta",
+        "caption": "Valletta",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mlt-hypogeum": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypogeum_of_Ħal-Saflieni.jpg?width=1280",
+        "alt": "A photograph of Ħal Saflieni Hypogeum",
+        "caption": "Ħal Saflieni Hypogeum",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mlt-hagar-qim": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ħaġar_Qim.jpg?width=1280",
+        "alt": "A photograph of Ħaġar Qim",
+        "caption": "Ħaġar Qim",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MDA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Orhei.jpg?width=1280",
+      "alt": "A photograph of Moldova",
+      "caption": "Moldova",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mda-old-orhei": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Orhei.jpg?width=1280",
+        "alt": "A photograph of Old Orhei",
+        "caption": "Old Orhei",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mda-soroca": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Soroca_Fortress.jpg?width=1280",
+        "alt": "A photograph of Soroca Fortress",
+        "caption": "Soroca Fortress",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mda-rudi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudi_Geodetic_Arc.jpg?width=1280",
+        "alt": "A photograph of Rudi Struve Geodetic Point",
+        "caption": "Rudi Struve Geodetic Point",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MCO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Monaco_Monte_Carlo.jpg?width=1280",
+      "alt": "A photograph of Monaco",
+      "caption": "Monaco",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mco-palace": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_Palace_of_Monaco.jpg?width=1280",
+        "alt": "A photograph of Prince's Palace",
+        "caption": "Prince's Palace",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mco-oceanographic": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Oceanographic_Museum_Monaco.jpg?width=1280",
+        "alt": "A photograph of Oceanographic Museum",
+        "caption": "Oceanographic Museum",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mco-sainte-devote": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sainte_Dévote_Chapel.jpg?width=1280",
+        "alt": "A photograph of Sainte Dévote Church",
+        "caption": "Sainte Dévote Church",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MNE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kotor_Bay.jpg?width=1280",
+      "alt": "A photograph of Montenegro",
+      "caption": "Montenegro",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mne-kotor": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kotor_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Kotor",
+        "caption": "Kotor",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mne-durmitor": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Durmitor_Black_Lake.jpg?width=1280",
+        "alt": "A photograph of Durmitor National Park",
+        "caption": "Durmitor National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mne-cetinje": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cetinje_Monastery.jpg?width=1280",
+        "alt": "A photograph of Cetinje",
+        "caption": "Cetinje",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NLD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam_canals.jpg?width=1280",
+      "alt": "A photograph of Netherlands",
+      "caption": "Netherlands",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "nld-kinderdijk": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinderdijk_windmills.jpg?width=1280",
+        "alt": "A photograph of Kinderdijk",
+        "caption": "Kinderdijk",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "nld-amsterdam": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam_canal_ring.jpg?width=1280",
+        "alt": "A photograph of Amsterdam Canal Ring",
+        "caption": "Amsterdam Canal Ring",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "nld-schroder": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rietveld_Schröderhuis.jpg?width=1280",
+        "alt": "A photograph of Rietveld Schröder House",
+        "caption": "Rietveld Schröder House",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MKD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Ohrid.jpg?width=1280",
+      "alt": "A photograph of North Macedonia",
+      "caption": "North Macedonia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mkd-ohrid-town": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ohrid_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Historic Ohrid",
+        "caption": "Historic Ohrid",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mkd-lake-ohrid": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Ohrid.jpg?width=1280",
+        "alt": "A photograph of Lake Ohrid",
+        "caption": "Lake Ohrid",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mkd-kokino": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokino_observatory.jpg?width=1280",
+        "alt": "A photograph of Kokino",
+        "caption": "Kokino",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NOR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geirangerfjord.jpg?width=1280",
+      "alt": "A photograph of Norway",
+      "caption": "Norway",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "nor-bryggen": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bryggen_Bergen.jpg?width=1280",
+        "alt": "A photograph of Bryggen",
+        "caption": "Bryggen",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "nor-urnes": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Urnes_Stave_Church.jpg?width=1280",
+        "alt": "A photograph of Urnes Stave Church",
+        "caption": "Urnes Stave Church",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "nor-geirangerfjord": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geirangerfjord.jpg?width=1280",
+        "alt": "A photograph of Geirangerfjord",
+        "caption": "Geirangerfjord",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "POL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Krakow_Main_Square.jpg?width=1280",
+      "alt": "A photograph of Poland",
+      "caption": "Poland",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "pol-krakow": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Krakow_Main_Square.jpg?width=1280",
+        "alt": "A photograph of Historic Kraków",
+        "caption": "Historic Kraków",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "pol-wieliczka": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wieliczka_Salt_Mine.jpg?width=1280",
+        "alt": "A photograph of Wieliczka Salt Mine",
+        "caption": "Wieliczka Salt Mine",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "pol-malbork": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Malbork_Castle.jpg?width=1280",
+        "alt": "A photograph of Malbork Castle",
+        "caption": "Malbork Castle",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "PRT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lisbon_Tram_28.jpg?width=1280",
+      "alt": "A photograph of Portugal",
+      "caption": "Portugal",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "prt-belem": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belém_Tower.jpg?width=1280",
+        "alt": "A photograph of Belém Tower",
+        "caption": "Belém Tower",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "prt-batalha": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Batalha_Monastery.jpg?width=1280",
+        "alt": "A photograph of Batalha Monastery",
+        "caption": "Batalha Monastery",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "prt-douro": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Douro_Valley.jpg?width=1280",
+        "alt": "A photograph of Alto Douro Wine Region",
+        "caption": "Alto Douro Wine Region",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "ROU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bran_Castle.jpg?width=1280",
+      "alt": "A photograph of Romania",
+      "caption": "Romania",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "rou-sighisoara": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sighisoara_Clock_Tower.jpg?width=1280",
+        "alt": "A photograph of Historic Sighișoara",
+        "caption": "Historic Sighișoara",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "rou-danube": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Danube_Delta.jpg?width=1280",
+        "alt": "A photograph of Danube Delta",
+        "caption": "Danube Delta",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "rou-hurezi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurezi_Monastery.jpg?width=1280",
+        "alt": "A photograph of Hurezi Monastery",
+        "caption": "Hurezi Monastery",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
   }
 }
