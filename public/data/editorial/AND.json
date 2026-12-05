@@ -1,0 +1,58 @@
+{
+  "tagline": "High valleys. Stone churches. Firelit traditions.",
+  "intro": "Discover Andorra through mountain landscapes, Romanesque churches and the historic meeting place of its parliament.",
+  "history": {
+    "title": "From family home to parliament",
+    "text": "Casa de la Vall began as a late-sixteenth-century family house. It served as Andorra's parliament building from 1702 to 2011.",
+    "source": "https://museus.ad/en/monumentos/casa-de-la-vall2",
+    "label": "Museums of Andorra"
+  },
+  "culture": {
+    "title": "Fire in the summer night",
+    "tradition": "Pyrenean summer solstice festivals",
+    "text": "Andorra shares summer fire traditions with communities in France and Spain. Torches, beacons and communal celebrations connect generations and express local belonging.",
+    "source": "https://ich.unesco.org/en/Decisions/10.COM/10.b.3",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "and-madriu",
+      "name": "Madriu-Perafita-Claror Valley",
+      "category": "Nature",
+      "text": "A mountain cultural landscape with pastures, stone paths and traces of farming and ironworking.",
+      "lat": 42.4906,
+      "lng": 1.5956,
+      "source": "https://whc.unesco.org/en/list/1160/"
+    },
+    {
+      "id": "and-casa-vall",
+      "name": "Casa de la Vall",
+      "category": "History",
+      "text": "A historic house that became the long-serving home of Andorra's parliament.",
+      "lat": 42.5065,
+      "lng": 1.5218,
+      "source": "https://museus.ad/en/monumentos/casa-de-la-vall2"
+    },
+    {
+      "id": "and-sant-joan",
+      "name": "Sant Joan de Caselles",
+      "category": "History",
+      "text": "A Romanesque church with a semicircular apse and Lombard-style bell tower.",
+      "lat": 42.5672,
+      "lng": 1.6077,
+      "source": "https://museus.ad/es/monumentos/sant-joan-de-caselles"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Madriu-Perafita-Claror landscape contains evidence of iron smelting as well as mountain farming.",
+      "source": "https://whc.unesco.org/en/list/1160/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Casa de la Vall was a private family home before it became a parliamentary building.",
+      "source": "https://museus.ad/en/monumentos/casa-de-la-vall2",
+      "label": "Museums of Andorra"
+    }
+  ]
+}
