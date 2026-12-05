@@ -64,6 +64,7 @@
     --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.6);
     --shadow-glow: 0 0 0 1px var(--border-strong), 0 0 60px rgba(255, 255, 255, 0.08);
     --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
     --speed: 180ms;
 
     /* Layout */
@@ -99,8 +100,14 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+@keyframes page-enter {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
 main {
     flex: 1;
+    animation: page-enter 420ms var(--ease-out) both;
 }
 
 /* main grows, pushing footer down */
@@ -144,7 +151,7 @@ a {
     color: var(--accent);
     text-decoration-thickness: 1px;
     text-underline-offset: 3px;
-    transition: color var(--speed) var(--ease);
+    transition: color var(--speed) var(--ease), text-underline-offset var(--speed) var(--ease);
 }
 
 a:hover {
@@ -186,7 +193,8 @@ a:hover {
     cursor: pointer;
     transition: transform var(--speed) var(--ease),
         background var(--speed) var(--ease),
-        border-color var(--speed) var(--ease);
+        border-color var(--speed) var(--ease),
+        box-shadow var(--speed) var(--ease);
 }
 
 .btn:hover {
@@ -194,7 +202,7 @@ a:hover {
 }
 
 .btn:active {
-    transform: translateY(0);
+    transform: translateY(0) scale(0.98);
 }
 
 .btn--primary {
@@ -226,11 +234,11 @@ a:hover {
     border-radius: var(--radius-md);
     padding: var(--space-6);
     box-shadow: var(--shadow-md);
-    transition: transform var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
+    transition: transform 260ms var(--ease-out), border-color var(--speed) var(--ease), box-shadow 260ms var(--ease-out);
 }
 
 .card:hover {
-    transform: none;
+    transform: translateY(-3px);
     border-color: var(--border-strong);
     box-shadow: var(--shadow-glow);
 }
@@ -253,6 +261,7 @@ a:hover {
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
     font: inherit;
+    transition: border-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease), background-color var(--speed) var(--ease);
 }
 
 .field::placeholder {
@@ -262,6 +271,7 @@ a:hover {
 .field:focus {
     outline: none;
     border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12);
 }
 
 
@@ -353,6 +363,7 @@ a:hover {
     text-decoration: none;
     padding-block: var(--space-2);
     border-bottom: 1px solid transparent;
+    transition: color var(--speed) var(--ease), border-color var(--speed) var(--ease);
 }
 .site-nav a:not(.btn):hover,
 .site-nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--text); }
@@ -378,8 +389,11 @@ a:hover {
         background: var(--text);
         content: "";
         position: relative;
+        transition: transform var(--speed) var(--ease-out), top var(--speed) var(--ease-out);
     }
     .nav-toggle__bars::before {top: 6px; position: absolute; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars { transform: rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars::before { top: 0; transform: rotate(90deg); }
 
     .js .site-nav {
         position: absolute;
@@ -388,11 +402,23 @@ a:hover {
         align-items: flex-start;
         gap: var(--space-6);
         padding: var(--space-6) var(--space-4) var(--space-8);
-        background: var(--black);
+        background: rgba(0, 0, 0, 0.96);
+        -webkit-backdrop-filter: blur(16px);
+        backdrop-filter: blur(16px);
         border-bottom: 1px solid var(--border);
-        display: none;    
+        display: flex;
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-8px);
+        pointer-events: none;
+        transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out), visibility 200ms;
     }
-    .js .site-nav.is-open { display: flex; }
+    .js .site-nav.is-open {
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
     .site-nav__list { flex-direction: column; }
 }
 
@@ -437,7 +463,7 @@ button:not([class]) {
     border-radius: var(--radius-pill);
     font: 500 var(--text-sm) var(--font-body);
     cursor: pointer;
-    transition: background var(--speed) var(--ease), color var(--speed) var(--ease);
+    transition: background var(--speed) var(--ease), color var(--speed) var(--ease), transform var(--speed) var(--ease);
 }
 
 button:not([class]):not(:disabled):hover,
@@ -445,6 +471,8 @@ button:not([class])[aria-pressed="true"] {
     background: var(--text);
     color: var(--on-accent);
 }
+
+button:not([class]):not(:disabled):active { transform: scale(0.97); }
 
 button:not([class]):disabled {
     opacity: 0.5;
@@ -458,7 +486,12 @@ select {
     border: 1px solid var(--border-strong);
     border-radius: var(--radius-md);
     font: inherit;
+    transition: border-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
 }
+
+select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12); }
+
+::selection { color: var(--on-accent); background: var(--text); }
 
 select option {
     background: var(--surface);

@@ -82,8 +82,15 @@ border-radius: var(--radius-pill); }
     border-radius: var(--radius-md);
     max-height: 10rem;
     overflow-y: auto;
+    transform-origin: top;
 }
 .search__results[hidden] { display: none; }
+.search__results:not([hidden]) { animation: surface-enter 180ms var(--ease-out) both; }
+
+@keyframes surface-enter {
+    from { opacity: 0; transform: translateY(-4px) scaleY(0.98); }
+    to { opacity: 1; transform: translateY(0) scaleY(1); }
+}
 
 .search__results li {
     display: flex;
@@ -94,6 +101,7 @@ border-radius: var(--radius-pill); }
     border-radius: var(--radius-sm);
     color: var(--text-muted);
     cursor: pointer;
+    transition: background var(--speed) var(--ease), color var(--speed) var(--ease);
 }
 
 .search__results li:hover,
@@ -118,7 +126,7 @@ border-radius: var(--radius-pill); }
     margin-top: var(--space-8);    
 }
 
-.story { display: block; text-decoration: none; color: var(--text); }
+.story { display: block; overflow: hidden; text-decoration: none; color: var(--text); }
 .story h3 {font-size: var(--text-xl); margin-bottom: var(--space-2); }
 .story p {margin: 0; }
 .story__code {
@@ -173,4 +181,11 @@ border-radius: var(--radius-pill); }
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 16px;
+    transition: transform 450ms var(--ease-out), filter 450ms var(--ease-out);
+}
+
+.story:hover .story__image,
+.story:focus-visible .story__image {
+    transform: scale(1.035);
+    filter: brightness(1.08);
 }

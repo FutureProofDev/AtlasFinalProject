@@ -59,6 +59,12 @@ function renderPicture(image) {
   const caption = textElement('figcaption', image.caption);
 
   figure.append(photo, caption);
+  if (image.source && image.credit) {
+    const credit = sourceLink(image.source, image.credit);
+    credit.className = 'image-credit';
+    figure.append(credit);
+  }
+
   return figure;
 }
 
@@ -187,6 +193,13 @@ async function initialise() {
       });
 
       find('#hero-caption').textContent = hero.caption;
+
+      const credit = find('#hero-credit');
+      if (hero.source && hero.credit) {
+        credit.href = hero.source;
+        credit.textContent = hero.credit;
+        credit.hidden = false;
+      }
     }
 
     renderStory('#history-section', 'History', country.editorial?.history);

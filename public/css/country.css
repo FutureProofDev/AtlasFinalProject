@@ -11,6 +11,13 @@
   display: block;
 }
 
+#hero-credit,
+.image-credit {
+  display: block;
+  margin-top: .4rem;
+  font-size: .8rem;
+}
+
 /* Country metadata */
 .metadata {
   display : flex;

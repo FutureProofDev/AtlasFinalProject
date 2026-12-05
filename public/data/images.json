@@ -2056,5 +2056,547 @@
         "credit": "Photograph credit: Wikimedia Commons — Sarah Kelemen (CC BY 2.0)"
       }
     }
+  },
+
+  "AGO": {
+    "hero": {
+      "src": "assets/images/places/ago.jpg",
+      "alt": "Kalandula Falls in Angola",
+      "caption": "Kalandula Falls",
+      "credit": "Zorglub - CC BY-SA 3.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalandula_Falls_C.jpg"
+    }
+  },
+  "ATA": {
+    "hero": {
+      "src": "assets/images/places/ata.jpg",
+      "alt": "Emperor penguins in Antarctica",
+      "caption": "Emperor penguins in Antarctica",
+      "credit": "Ian Duffy from UK - CC BY 2.0 (Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Antarctica_-blzzard-8.jpg"
+    }
+  },
+  "BDI": {
+    "hero": {
+      "src": "assets/images/places/bdi.jpg",
+      "alt": "Fishing boats on Lake Tanganyika in Burundi",
+      "caption": "Fishing on Lake Tanganyika, Burundi",
+      "credit": "FRANCESCA ANSALONI - CC BY 2.0 (Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Burundi_-_Lake_Tanganyika_fisheries.jpg"
+    }
+  },
+  "BEN": {
+    "hero": {
+      "src": "assets/images/places/ben.jpg",
+      "alt": "A view of Royal Palaces of Abomey in Benin",
+      "caption": "Royal Palaces of Abomey",
+      "credit": "Joachim Huber - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Abomey_2006_1.jpg"
+    }
+  },
+  "BFA": {
+    "hero": {
+      "src": "assets/images/places/bfa.jpg",
+      "alt": "A view of Ruins of Loropeni in Burkina Faso",
+      "caption": "Ruins of Loropeni",
+      "credit": "Rik Schuiling / TropCrop-TCS - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg"
+    }
+  },
+  "BWA": {
+    "hero": {
+      "src": "assets/images/places/bwa.jpg",
+      "alt": "A view of Tsodilo in Botswana",
+      "caption": "Tsodilo",
+      "credit": "Joachim Huber - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tsodilo_Hills,_Botswana.jpg"
+    }
+  },
+  "CAF": {
+    "hero": {
+      "src": "assets/images/places/caf.jpg",
+      "alt": "An African elephant in Dzanga-Sangha, Central African Republic",
+      "caption": "African elephant in Dzanga-Sangha",
+      "credit": "U.S. Fish and Wildlife Service Headquarters - Public domain (Wikimedia Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:African_elephant,_Dzanga_Sangha,_Central_African_Republic_(18322370163).jpg"
+    }
+  },
+  "CIV": {
+    "hero": {
+      "src": "assets/images/places/civ.jpg",
+      "alt": "A view of Historic Town of Grand-Bassam in Ivory Coast",
+      "caption": "Historic Town of Grand-Bassam",
+      "credit": "Benoit Soubeyran - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021-08-10_Historic_Town_of_Grand-Bassam_by_Benoit_Soubeyran_10.jpg"
+    }
+  },
+  "CMR": {
+    "hero": {
+      "src": "assets/images/places/cmr.jpg",
+      "alt": "A view of Dja Faunal Reserve in Cameroon",
+      "caption": "Dja Faunal Reserve",
+      "credit": "Sonké, B.; Couvreur, T - CC BY 4.0 (Wikimedia Commons)",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amphimas_pterocarpoides_(Fabaceae)_in_the_Dja_Faunal_Reserve.jpg"
+    }
+  },
+  "COD": {
+    "hero": {
+      "src": "assets/images/places/cod.jpg",
+      "alt": "A view of Virunga National Park in DR Congo",
+      "caption": "Virunga National Park",
+      "credit": "MONUSCO Photos - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lava_field_-_Virunga_National_Park_(21070215891).jpg"
+    }
+  },
+  "COG": {
+    "hero": {
+      "src": "assets/images/places/cog.jpg",
+      "alt": "A view of Forest elephant at Odzala-Kokoua National Park in Congo",
+      "caption": "Forest elephant at Odzala-Kokoua National Park",
+      "credit": "(c) John P Friel, some rights reserved (CC BY) - CC BY 4.0 (Wikimedia Commons)",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg"
+    }
+  },
+  "COM": {
+    "hero": {
+      "src": "assets/images/places/com.png",
+      "alt": "Satellite view of Grande Comore and its volcanic landscape",
+      "caption": "Grande Comore, home to Mount Karthala",
+      "credit": "European Union, Copernicus Sentinel-2 imagery - Attribution required: Contains modified Copernicus Sentinel data 2024 (Wikimedia Commons)",
+      "license": "Attribution required: Contains modified Copernicus Sentinel data 2024",
+      "source": "https://commons.wikimedia.org/wiki/File:Grande_Comore,_the_Comoros_(Copernicus_2025-06-21).png"
+    }
+  },
+  "CPV": {
+    "hero": {
+      "src": "assets/images/places/cpv.jpg",
+      "alt": "A view of Fort Real de Sao Filipe, Cidade Velha in Cape Verde",
+      "caption": "Fort Real de Sao Filipe, Cidade Velha",
+      "credit": "Cayambe - CC BY-SA 3.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Santiago_Fort_Real_de_S_Filipe.jpg"
+    }
+  },
+  "DJI": {
+    "hero": {
+      "src": "assets/images/places/dji.jpg",
+      "alt": "A view of Lake Assal in Djibouti",
+      "caption": "Lake Assal",
+      "credit": "Benlilkon93 - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lac_assal_(cropped).JPG"
+    }
+  },
+  "DZA": {
+    "hero": {
+      "src": "assets/images/places/dza.jpg",
+      "alt": "An ancient cave painting at Sefar in Algeria's Tassili n'Ajjer",
+      "caption": "Sefar cave painting, Tassili n'Ajjer",
+      "credit": "IssamBarhoumi - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_dieu_du_Sefar_02.jpg"
+    }
+  },
+  "EGY": {
+    "hero": {
+      "src": "assets/images/places/egy.jpg",
+      "alt": "A view of Step Pyramid of Djoser at Saqqara in Egypt",
+      "caption": "Step Pyramid of Djoser at Saqqara",
+      "credit": "Berthold Werner - CC BY 3.0 (Wikimedia Commons)",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Saqqara_BW_5.jpg"
+    }
+  },
+  "ERI": {
+    "hero": {
+      "src": "assets/images/places/eri.jpg",
+      "alt": "A view of Ministry of Tourism building in Asmara in Eritrea",
+      "caption": "Ministry of Tourism building in Asmara",
+      "credit": "Sailko - CC BY 3.0 (Wikimedia Commons)",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Asmara_-_edificio_del_Ministero_del_Turismo.jpg"
+    }
+  },
+  "ETH": {
+    "hero": {
+      "src": "assets/images/places/eth.jpg",
+      "alt": "A view of Rock-Hewn Churches of Lalibela in Ethiopia",
+      "caption": "Rock-Hewn Churches of Lalibela",
+      "credit": "Adam Jones from Kelowna, BC, Canada - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Priest_Sits_outside_Northwestern_Cluster_of_Rock-Hewn_Churches_-_Lalibela_-_Ethiopia_(8730960585).jpg"
+    }
+  },
+  "GAB": {
+    "hero": {
+      "src": "assets/images/places/gab.jpg",
+      "alt": "A river panorama in Lope National Park, Gabon",
+      "caption": "River landscape in Lope National Park",
+      "credit": "FX - CC BY 2.0 (Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lop%C3%A9_National_Park_river_panorama.jpg"
+    }
+  },
+  "GIN": {
+    "hero": {
+      "src": "assets/images/places/gin.jpg",
+      "alt": "A view of Mount Nimba Strict Nature Reserve in Guinea",
+      "caption": "Mount Nimba Strict Nature Reserve",
+      "credit": "Gnan MAMY - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Animal_Mont_Nimba.jpg"
+    }
+  },
+  "GMB": {
+    "hero": {
+      "src": "assets/images/places/gmb.jpg",
+      "alt": "A view of Kunta Kinteh Island and Related Sites in Gambia",
+      "caption": "Kunta Kinteh Island and Related Sites",
+      "credit": "tjabeljan - CC BY 2.0 (Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GambiaRoots038_(5418486730).jpg"
+    }
+  },
+  "GNB": {
+    "hero": {
+      "src": "assets/images/places/gnb.jpg",
+      "alt": "A view of Bijagos Archipelago in Guinea-Bissau",
+      "caption": "Bijagos Archipelago",
+      "credit": "NASA Earth Observatory/Lauren Dauphin - Public domain (Wikimedia Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Tide-Fueled_Trove_of_Biodiversity_in_Guinea-Bissau_(1257016).jpg"
+    }
+  },
+  "GNQ": {
+    "hero": {
+      "src": "assets/images/places/gnq.jpg",
+      "alt": "A view of Luba Crater Scientific Reserve in Equatorial Guinea",
+      "caption": "Luba Crater Scientific Reserve",
+      "credit": "Churlos - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lago_Bia%C3%B3.jpg"
+    }
+  },
+  "KEN": {
+    "hero": {
+      "src": "assets/images/places/ken.jpg",
+      "alt": "A view of Sacred Mijikenda Kaya Forests in Kenya",
+      "caption": "Sacred Mijikenda Kaya Forests",
+      "credit": "Victor Ochieng from London, United Kingdom - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaya-skog.jpg"
+    }
+  },
+  "LBR": {
+    "hero": {
+      "src": "assets/images/places/lbr.jpg",
+      "alt": "A view of Providence Island in Liberia",
+      "caption": "Providence Island",
+      "credit": "Fred van der Kraaij - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_021_-_Providence_Island_in_the_Mesurado_river_-_Monrovia,_Mamba_Point,_Montserrado,_Liberia,_1975.tif"
+    }
+  },
+  "LBY": {
+    "hero": {
+      "src": "assets/images/places/lby.jpg",
+      "alt": "A view of Archaeological Site of Leptis Magna in Libya",
+      "caption": "Archaeological Site of Leptis Magna",
+      "credit": "Ali tanumah - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,3.jpg"
+    }
+  },
+  "LSO": {
+    "hero": {
+      "src": "assets/images/places/lso.jpg",
+      "alt": "Maletsunyane Falls in Lesotho",
+      "caption": "Maletsunyane Falls",
+      "credit": "Tim Sandell - CC BY-SA 3.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lesotho_maletsunyane_falls.jpg"
+    }
+  },
+  "MAR": {
+    "hero": {
+      "src": "assets/images/places/mar.jpg",
+      "alt": "A view of Architecture in the Medina of Fez in Morocco",
+      "caption": "Architecture in the Medina of Fez",
+      "credit": "Adam Jones, Ph.D. - CC BY-SA 3.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Workers_and_Architecture_-_Medina_(Old_City)_-_Fez_-_Morocco.jpg"
+    }
+  },
+  "MDG": {
+    "hero": {
+      "src": "assets/images/places/mdg.jpg",
+      "alt": "A view of Tsingy de Bemaraha Strict Nature Reserve in Madagascar",
+      "caption": "Tsingy de Bemaraha Strict Nature Reserve",
+      "credit": "Cactus0625 - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Andamozavaky,_Tsingy_de_Bemaraha,_Madagascar.jpg"
+    }
+  },
+  "MLI": {
+    "hero": {
+      "src": "assets/images/places/mli.jpg",
+      "alt": "Djinguereber Mosque in Timbuktu, Mali",
+      "caption": "Djinguereber Mosque in Timbuktu",
+      "credit": "upyernoz - CC BY 2.0 (Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Djinguereber_Mosque,_Timbuktu.jpg"
+    }
+  },
+  "MOZ": {
+    "hero": {
+      "src": "assets/images/places/moz.jpg",
+      "alt": "A view of Island of Mozambique in Mozambique",
+      "caption": "Island of Mozambique",
+      "credit": "Cornelius Kibelka from Berlin, Germany - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:23_Moschee_auf_der_Ilha_de_Mo%C3%A7ambique_Mosque_on_Ilha_de_Mo%C3%A7ambique_(36259242923).jpg"
+    }
+  },
+  "MRT": {
+    "hero": {
+      "src": "assets/images/places/mrt.jpg",
+      "alt": "A view of Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata in Mauritania",
+      "caption": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+      "credit": "Creator not identified - CC BY-SA 3.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chinguetti_mosquee.jpg"
+    }
+  },
+  "MUS": {
+    "hero": {
+      "src": "assets/images/places/mus.jpg",
+      "alt": "A view of Aapravasi Ghat in Mauritius",
+      "caption": "Aapravasi Ghat",
+      "credit": "Suyash Dwivedi - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aapravasi_Ghat_Museum,_Mauritius_(10).jpg"
+    }
+  },
+  "MWI": {
+    "hero": {
+      "src": "assets/images/places/mwi.jpg",
+      "alt": "Cape McLear on Lake Malawi",
+      "caption": "Cape McLear on Lake Malawi",
+      "credit": "Joachim Huber from Switzerland - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498435659).jpg"
+    }
+  },
+  "NAM": {
+    "hero": {
+      "src": "assets/images/places/nam.jpg",
+      "alt": "Animal rock engravings at Twyfelfontein, Namibia",
+      "caption": "Rock engravings at Twyfelfontein",
+      "credit": "Sonse - CC BY 2.0 (Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Animal_Rock_Engravings_by_Bushmen_(23908707618).jpg"
+    }
+  },
+  "NER": {
+    "hero": {
+      "src": "assets/images/places/ner.jpg",
+      "alt": "A view of Air and T'n'r' Natural Reserves in Niger",
+      "caption": "Air and T'n'r' Natural Reserves",
+      "credit": "Silimane Djibril - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_camp_of_touaregs_breeders_in_the_desert_of_Niger.jpg"
+    }
+  },
+  "NGA": {
+    "hero": {
+      "src": "assets/images/places/nga.jpg",
+      "alt": "A view of Sukur Cultural Landscape in Nigeria",
+      "caption": "Sukur Cultural Landscape",
+      "credit": "Culture Hero - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_storage_at_Sukur_Cultural_Landscape.jpg"
+    }
+  },
+  "RWA": {
+    "hero": {
+      "src": "assets/images/places/rwa.jpg",
+      "alt": "A view of Nyungwe National Park in Rwanda",
+      "caption": "Nyungwe National Park",
+      "credit": "travelmag.com - CC BY 2.0 (Wikimedia Commons)",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_chimpanzee_nest_in_Nyungwe_National_Park,_Rwanda.jpg"
+    }
+  },
+  "SDN": {
+    "hero": {
+      "src": "assets/images/places/sdn.jpg",
+      "alt": "A view of Gebel Barkal and the Sites of the Napatan Region in Sudan",
+      "caption": "Gebel Barkal and the Sites of the Napatan Region",
+      "credit": "LassiHU - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gebel_Barkal.jpg"
+    }
+  },
+  "SEN": {
+    "hero": {
+      "src": "assets/images/places/sen.jpg",
+      "alt": "A view of Djoudj National Bird Sanctuary in Senegal",
+      "caption": "Djoudj National Bird Sanctuary",
+      "credit": "Deedoo696 - CC0 (Wikimedia Commons)",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Djoudj_Nov_2014_01.jpg"
+    }
+  },
+  "SLE": {
+    "hero": {
+      "src": "assets/images/places/sle.jpg",
+      "alt": "The historic Cotton Tree in Freetown, Sierra Leone",
+      "caption": "The Cotton Tree in Freetown",
+      "credit": "David Lienemann - Public domain (Wikimedia Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Jill_Biden_visits_Freetown,_Sierra_Leone_(2014-07)_03.jpg"
+    }
+  },
+  "SOM": {
+    "hero": {
+      "src": "assets/images/places/som.jpg",
+      "alt": "A view of Laas Geel in Somalia",
+      "caption": "Laas Geel",
+      "credit": "Abdullah Geelah - CC BY-SA 3.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Laas_Geel.jpg"
+    }
+  },
+  "SSD": {
+    "hero": {
+      "src": "assets/images/places/ssd.jpg",
+      "alt": "A view of Sudd wetlands in South Sudan",
+      "caption": "Sudd wetlands",
+      "credit": "Bluwoad - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fishing_Families.jpg"
+    }
+  },
+  "STP": {
+    "hero": {
+      "src": "assets/images/places/stp.jpg",
+      "alt": "Allophylus africanus growing in Obo Natural Park, Sao Tome and Principe",
+      "caption": "Allophylus africanus in Obo Natural Park",
+      "credit": "Ji-Elle - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Allophylus_africanus_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg"
+    }
+  },
+  "SWZ": {
+    "hero": {
+      "src": "assets/images/places/swz.jpg",
+      "alt": "A view of Ngwenya Mine in Eswatini",
+      "caption": "Ngwenya Mine",
+      "credit": "Heather Dowd - CC BY-SA 2.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ngwenya_Mine.jpg"
+    }
+  },
+  "SYC": {
+    "hero": {
+      "src": "assets/images/places/syc.jpg",
+      "alt": "A view of Aldabra Atoll in Seychelles",
+      "caption": "Aldabra Atoll",
+      "credit": "Ron Van Oers - CC BY-SA 3.0 igo (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0 igo",
+      "source": "https://commons.wikimedia.org/wiki/File:Aldabra_Atoll-108987.jpg"
+    }
+  },
+  "TCD": {
+    "hero": {
+      "src": "assets/images/places/tcd.jpg",
+      "alt": "A view of Lakes of Ounianga in Chad",
+      "caption": "Lakes of Ounianga",
+      "credit": "NASA - Public domain (Wikimedia Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS-64_Sahara_Desert,_Ounianga,_Chad.jpg"
+    }
+  },
+  "TGO": {
+    "hero": {
+      "src": "assets/images/places/tgo.jpg",
+      "alt": "A view of Koutammakou, the Land of the Batammariba in Togo",
+      "caption": "Koutammakou, the Land of the Batammariba",
+      "credit": "Kalyss - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alyssa_K._Barry_Koutammakou,Togo.jpg"
+    }
+  },
+  "TUN": {
+    "hero": {
+      "src": "assets/images/places/tun.jpg",
+      "alt": "A view of Dougga / Thugga in Tunisia",
+      "caption": "Dougga / Thugga",
+      "credit": "Kritzolina - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_inscriptions_in_Dougga_04.jpg"
+    }
+  },
+  "TZA": {
+    "hero": {
+      "src": "assets/images/places/tza.jpg",
+      "alt": "A view of Serengeti National Park in Tanzania",
+      "caption": "Serengeti National Park",
+      "credit": "Giles Laurent - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+    }
+  },
+  "UGA": {
+    "hero": {
+      "src": "assets/images/places/uga.jpg",
+      "alt": "A view of Bwindi Impenetrable National Park in Uganda",
+      "caption": "Bwindi Impenetrable National Park",
+      "credit": "Giles Laurent - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:064_Mountain_gorilla_climbing_a_tree_at_Bwindi_Impenetrable_Forest_National_Park_(crop)_Photo_by_Giles_Laurent.jpg"
+    }
+  },
+  "ZAF": {
+    "hero": {
+      "src": "assets/images/places/zaf.jpg",
+      "alt": "A view of Robben Island in South Africa",
+      "caption": "Robben Island",
+      "credit": "Moheen Reeyad - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:B-Section,_Maximum_Security_Prison,_Robben_Island_(01).jpg"
+    }
+  },
+  "ZMB": {
+    "hero": {
+      "src": "assets/images/places/zmb.jpg",
+      "alt": "A view of Mosi-oa-Tunya / Victoria Falls in Zambia",
+      "caption": "Mosi-oa-Tunya / Victoria Falls",
+      "credit": "Diego Delso - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_05.jpg"
+    }
+  },
+  "ZWE": {
+    "hero": {
+      "src": "assets/images/places/zwe.jpg",
+      "alt": "Decorative stonework at Naletale Ruins, Zimbabwe",
+      "caption": "Naletale Ruins in Zimbabwe",
+      "credit": "Robert Stewart Burrett - CC BY-SA 4.0 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Decorative_details_of_outer_wall_of_Nalatele_Ruins.jpg"
+    }
   }
+
 }

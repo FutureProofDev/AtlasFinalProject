@@ -23,6 +23,7 @@ require dirname(__DIR__) . '/includes/header.php';
       <figure>
         <img id="hero-image" class="hero-image" alt="">
         <figcaption id="hero-caption"></figcaption>
+        <a id="hero-credit" target="_blank" rel="noopener" hidden></a>
       </figure>
 
       <dl class="metadata">
