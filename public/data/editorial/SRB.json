@@ -1,0 +1,58 @@
+{
+  "tagline": "Painted monasteries. Imperial ruins. The Danube between cliffs.",
+  "intro": "Explore Serbia through Studenica's religious art, the Roman palace of Felix Romuliana and the river landscapes of Đerdap.",
+  "history": {
+    "title": "An emperor's palace and memorial",
+    "text": "Emperor Galerius commissioned Felix Romuliana in the late third and early fourth centuries. Its name honours his mother, Romula.",
+    "source": "https://whc.unesco.org/en/list/1253/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A celebration passed through families",
+    "tradition": "Slava",
+    "text": "Many Serbian Orthodox families celebrate a patron saint's day with ritual bread, candles and a shared meal. Slava connects religious observance with hospitality and family memory.",
+    "source": "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patron-s-day-01010",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "srb-studenica",
+      "name": "Studenica Monastery",
+      "category": "History",
+      "text": "A medieval monastery known for white-marble churches and important Byzantine-style paintings.",
+      "lat": 43.4867,
+      "lng": 20.5311,
+      "source": "https://whc.unesco.org/en/list/389/"
+    },
+    {
+      "id": "srb-romuliana",
+      "name": "Felix Romuliana",
+      "category": "History",
+      "text": "The fortified Roman palace and memorial complex commissioned by Emperor Galerius.",
+      "lat": 43.8992,
+      "lng": 22.185,
+      "source": "https://whc.unesco.org/en/list/1253/"
+    },
+    {
+      "id": "srb-djerdap",
+      "name": "Đerdap National Park",
+      "category": "Nature",
+      "text": "A Danube landscape of forested slopes, dramatic gorges and archaeological heritage.",
+      "lat": 44.64,
+      "lng": 22.0,
+      "source": "https://www.serbia.travel/en/djerdap-national-park/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Felix Romuliana was named after Emperor Galerius's mother.",
+      "source": "https://whc.unesco.org/en/list/1253/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "A specially prepared bread is cut and shared as part of traditional Slava celebrations.",
+      "source": "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patron-s-day-01010",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

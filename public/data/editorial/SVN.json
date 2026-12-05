@@ -1,0 +1,58 @@
+{
+  "tagline": "Underground rivers. Human-sized cities. Stories on beehives.",
+  "intro": "Explore Slovenia through Škocjan's caves, Idrija's mining history and the urban spaces designed by Jože Plečnik.",
+  "history": {
+    "title": "A town built around mercury",
+    "text": "Mercury was discovered at Idrija in 1490. Mining shaped the town's infrastructure, workers' housing and role in international trade.",
+    "source": "https://whc.unesco.org/en/list/1313/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Beekeeping as a way of life",
+    "tradition": "Slovenian beekeeping",
+    "text": "Slovenian beekeeping combines care for honeybees with knowledge, architecture and art. Painted hive panels reflect religious themes, everyday life and storytelling.",
+    "source": "https://ich.unesco.org/en/RL/beekeeping-in-slovenia-a-way-of-life-01857",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "svn-skocjan",
+      "name": "Škocjan Caves",
+      "category": "Nature",
+      "text": "A limestone cave system with underground passages, waterfalls and enormous chambers.",
+      "lat": 45.6631,
+      "lng": 13.9897,
+      "source": "https://whc.unesco.org/en/list/390/"
+    },
+    {
+      "id": "svn-idrija",
+      "name": "Idrija Mining Heritage",
+      "category": "History",
+      "text": "A town preserving buildings and infrastructure connected with historic mercury production.",
+      "lat": 46.0028,
+      "lng": 14.0306,
+      "source": "https://whc.unesco.org/en/list/1313/"
+    },
+    {
+      "id": "svn-plecnik",
+      "name": "Plečnik's Ljubljana",
+      "category": "Culture",
+      "text": "Bridges, public spaces and buildings expressing an approach to architecture centred on everyday urban life.",
+      "lat": 46.0514,
+      "lng": 14.5061,
+      "source": "https://whc.unesco.org/en/list/1643/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Slovenian beehives can carry painted panels depicting religious stories and scenes from everyday life.",
+      "source": "https://ich.unesco.org/en/RL/beekeeping-in-slovenia-a-way-of-life-01857",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "Idrija shares its mercury-mining World Heritage inscription with Almadén in Spain.",
+      "source": "https://whc.unesco.org/en/list/1313/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

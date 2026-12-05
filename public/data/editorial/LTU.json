@@ -1,0 +1,58 @@
+{
+  "tagline": "Baroque streets. Ancient hills. Dunes beside the sea.",
+  "intro": "Explore Lithuania through Vilnius, the archaeological landscape of Kernavė and the dunes of the Curonian Spit.",
+  "history": {
+    "title": "A capital of the Grand Duchy",
+    "text": "Vilnius was the political centre of the Grand Duchy of Lithuania from the thirteenth to the late eighteenth century.",
+    "source": "https://whc.unesco.org/en/list/541/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Melodies that interlock",
+    "tradition": "Sutartinės",
+    "text": "This northeastern Lithuanian tradition combines overlapping musical parts, often sung by women. Songs address work, family, rituals and everyday life.",
+    "source": "https://ich.unesco.org/en/RL/sutartins-lithuanian-multipart-songs-00433",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "ltu-vilnius",
+      "name": "Vilnius Historic Centre",
+      "category": "History",
+      "text": "An old urban centre with Gothic, Renaissance, Baroque and classical architecture.",
+      "lat": 54.682,
+      "lng": 25.2867,
+      "source": "https://whc.unesco.org/en/list/541/"
+    },
+    {
+      "id": "ltu-kernave",
+      "name": "Kernavė Archaeological Site",
+      "category": "History",
+      "text": "A river-valley landscape with hill forts and evidence of settlement across millennia.",
+      "lat": 54.8858,
+      "lng": 24.8539,
+      "source": "https://whc.unesco.org/en/list/1137/"
+    },
+    {
+      "id": "ltu-curonian",
+      "name": "Curonian Spit near Nida",
+      "category": "Nature",
+      "text": "The Lithuanian side of a dune peninsula shaped by wind, water and human conservation efforts.",
+      "lat": 55.3,
+      "lng": 21.0,
+      "source": "https://whc.unesco.org/en/list/994/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Curonian Spit's survival has depended partly on efforts to stabilise dunes and restore vegetation.",
+      "source": "https://whc.unesco.org/en/list/994/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Sutartinės melodies can use only two to five pitches, yet overlapping voices create intricate musical patterns.",
+      "source": "https://ich.unesco.org/en/RL/sutartins-lithuanian-multipart-songs-00433",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}

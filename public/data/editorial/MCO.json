@@ -1,0 +1,58 @@
+{
+  "tagline": "Palace cliffs. Ocean discoveries. Traditions by the harbour.",
+  "intro": "Explore Monaco through its princely palace, maritime science and religious traditions connected with the harbour.",
+  "history": {
+    "title": "A fortress becomes a princely palace",
+    "text": "The palace developed from a Genoese fortress begun in 1215. Its history became connected with the Grimaldi family in 1297.",
+    "source": "https://palais.mc/fr/l-institution/le-palais-des-princes-de-monaco-1-16.html",
+    "label": "Prince's Palace of Monaco"
+  },
+  "culture": {
+    "title": "A boat for Sainte Dévote",
+    "tradition": "Sainte Dévote celebrations",
+    "text": "Monaco honours its patron saint with religious ceremonies and the burning of a symbolic boat. The story of her remains reaching Monaco by boat belongs to religious legend.",
+    "source": "https://www.palais.mc/en/news/h-s-h-prince-albert-ii/article/2019/january/celebrations-of-sainte-devote-2019-3441.html",
+    "label": "Prince's Palace of Monaco"
+  },
+  "sites": [
+    {
+      "id": "mco-palace",
+      "name": "Prince's Palace",
+      "category": "History",
+      "text": "A palace on Monaco's rocky headland with origins in a medieval Genoese fortress.",
+      "lat": 43.7311,
+      "lng": 7.4206,
+      "source": "https://palais.mc/fr/l-institution/le-palais-des-princes-de-monaco-1-16.html"
+    },
+    {
+      "id": "mco-oceanographic",
+      "name": "Oceanographic Museum",
+      "category": "Culture",
+      "text": "A cliffside museum founded by Prince Albert I to share knowledge of the ocean.",
+      "lat": 43.7308,
+      "lng": 7.4256,
+      "source": "https://musee.oceano.org/en/the-virtual-visit-of-the-museum/chapter-1-the-temple-of-the-sea/"
+    },
+    {
+      "id": "mco-sainte-devote",
+      "name": "Sainte Dévote Church",
+      "category": "Culture",
+      "text": "A church closely associated with Monaco's patron saint and annual religious traditions.",
+      "lat": 43.7381,
+      "lng": 7.4206,
+      "source": "https://www.palais.mc/en/news/h-s-h-prince-albert-ii/article/2019/january/celebrations-of-sainte-devote-2019-3441.html"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Oceanographic Museum was inaugurated in 1910 and stands above the Mediterranean on a cliff.",
+      "source": "https://musee.oceano.org/en/the-virtual-visit-of-the-museum/chapter-1-the-temple-of-the-sea/",
+      "label": "Oceanographic Museum of Monaco"
+    },
+    {
+      "text": "Names of scientific ships are carved into the Oceanographic Museum's exterior.",
+      "source": "https://musee.oceano.org/en/the-virtual-visit-of-the-museum/chapter-1-the-temple-of-the-sea/",
+      "label": "Oceanographic Museum of Monaco"
+    }
+  ]
+}

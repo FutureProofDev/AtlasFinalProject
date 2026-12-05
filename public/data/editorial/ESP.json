@@ -1,0 +1,58 @@
+{
+  "tagline": "Palace gardens. Layered cities. Rhythm and expression.",
+  "intro": "Explore Spain through Granada's palace landscape, Córdoba's architectural history and Gaudí's imaginative work in Barcelona.",
+  "history": {
+    "title": "Changing uses in Córdoba",
+    "text": "Córdoba flourished as an important Islamic city from the eighth century. In the thirteenth century, its Great Mosque became a cathedral.",
+    "source": "https://whc.unesco.org/en/list/313/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Song, dance and musicianship",
+    "tradition": "Flamenco",
+    "text": "Flamenco brings together singing, dance and instrumental performance. Andalusia is its main heartland, and Gitano communities have played a central role in its development.",
+    "source": "https://ich.unesco.org/en/lists?RL=00363",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "esp-alhambra",
+      "name": "Alhambra and Generalife",
+      "category": "History",
+      "text": "A palace, fortress and garden landscape associated with the Nasrid rulers of Granada.",
+      "lat": 37.1761,
+      "lng": -3.5881,
+      "source": "https://whc.unesco.org/en/list/314/"
+    },
+    {
+      "id": "esp-cordoba",
+      "name": "Historic Córdoba",
+      "category": "History",
+      "text": "A historic urban centre whose Mosque-Cathedral reflects changing religious and political histories.",
+      "lat": 37.8792,
+      "lng": -4.7794,
+      "source": "https://whc.unesco.org/en/list/313/"
+    },
+    {
+      "id": "esp-sagrada",
+      "name": "Gaudí's Work at the Sagrada Família",
+      "category": "Culture",
+      "text": "The Nativity façade and crypt form part of the World Heritage collection of Gaudí's works.",
+      "lat": 41.4036,
+      "lng": 2.1744,
+      "source": "https://whc.unesco.org/en/list/320/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Flamenco combines three major elements: cante, singing; baile, dance; and toque, instrumental performance.",
+      "source": "https://ich.unesco.org/en/lists?RL=00363",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "Gaudí's World Heritage inscription includes seven properties, rather than the whole of Barcelona.",
+      "source": "https://whc.unesco.org/en/list/320/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "tagline": "Painted ceilings. Monumental spaces. Gardens behind the walls.",
+  "intro": "Discover Vatican City through Saint Peter's Basilica, the Sistine Chapel and gardens shaped by centuries of papal patronage.",
+  "history": {
+    "title": "A chapel transformed by art",
+    "text": "The Sistine Chapel was consecrated in 1483. Michelangelo later painted its ceiling between 1508 and 1512, adding a major chapter to its artistic history.",
+    "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "label": "Vatican Museums"
+  },
+  "culture": {
+    "title": "Music for papal ceremonies",
+    "tradition": "Sistine Chapel Choir",
+    "text": "The Sistine Chapel Choir preserves a tradition of sacred vocal music associated with papal liturgies. Its history connects musical training, religious ceremony and artistic patronage.",
+    "source": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2014/09/16/0638.pdf",
+    "label": "Holy See Press Office"
+  },
+  "sites": [
+    {
+      "id": "vat-basilica",
+      "name": "Saint Peter's Basilica",
+      "category": "History",
+      "text": "A monumental church shaped by major Renaissance and Baroque architects and artists.",
+      "lat": 41.9022,
+      "lng": 12.4539,
+      "source": "https://whc.unesco.org/en/list/286/"
+    },
+    {
+      "id": "vat-sistine",
+      "name": "Sistine Chapel",
+      "category": "Culture",
+      "text": "A papal chapel renowned for Renaissance wall paintings and Michelangelo's ceiling.",
+      "lat": 41.9029,
+      "lng": 12.4545,
+      "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html"
+    },
+    {
+      "id": "vat-gardens",
+      "name": "Vatican Gardens",
+      "category": "Nature",
+      "text": "A designed landscape of gardens, wooded spaces and architectural features within Vatican City.",
+      "lat": 41.9024,
+      "lng": 12.4496,
+      "source": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/giardini/presentazione-giardini/giardini.html"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Vatican Gardens occupy approximately half the territory of Vatican City.",
+      "source": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/giardini/presentazione-giardini/giardini.html",
+      "label": "Vatican Museums"
+    },
+    {
+      "text": "Michelangelo was not the Sistine Chapel's only painter: its walls also contain work by Botticelli, Perugino and others.",
+      "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+      "label": "Vatican Museums"
+    }
+  ]
+}

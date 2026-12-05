@@ -1,0 +1,58 @@
+{
+  "tagline": "Historic skylines. Painted flowers. Stories in stone.",
+  "intro": "Explore Ukraine through Kyiv's religious architecture, Lviv's urban heritage and the architectural ensemble at Chernivtsi.",
+  "history": {
+    "title": "A medieval centre of faith and learning",
+    "text": "Kyiv's Saint-Sophia Cathedral developed in the eleventh century. Together with the Kyiv-Pechersk Lavra, it reflects the city's religious and intellectual importance.",
+    "source": "https://whc.unesco.org/en/list/527/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Flowers with meaning",
+    "tradition": "Petrykivka decorative painting",
+    "text": "Petrykivka painting decorates homes and objects with stylised flowers, birds and other natural forms. Protective meanings associated with the designs belong to folk belief.",
+    "source": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893?lang=en",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "ukr-sophia",
+      "name": "Saint-Sophia Cathedral, Kyiv",
+      "category": "History",
+      "text": "A major monument of medieval religious architecture within a wider monastic heritage ensemble.",
+      "lat": 50.4528,
+      "lng": 30.5144,
+      "source": "https://whc.unesco.org/en/list/527/"
+    },
+    {
+      "id": "ukr-lviv",
+      "name": "Historic Lviv",
+      "category": "History",
+      "text": "A historic urban centre shaped by trading connections and different cultural communities.",
+      "lat": 49.8419,
+      "lng": 24.0316,
+      "source": "https://whc.unesco.org/en/list/865/"
+    },
+    {
+      "id": "ukr-chernivtsi",
+      "name": "Residence of Bukovinian and Dalmatian Metropolitans",
+      "category": "History",
+      "text": "A nineteenth-century architectural ensemble combining several historical styles in Chernivtsi.",
+      "lat": 48.2967,
+      "lng": 25.9247,
+      "source": "https://whc.unesco.org/en/list/1330/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Petrykivka painting draws inspiration from close observation of local plants and animals.",
+      "source": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893?lang=en",
+      "label": "UNESCO Intangible Cultural Heritage"
+    },
+    {
+      "text": "The Chernivtsi metropolitan residence was designed by Czech architect Josef Hlávka and built between 1864 and 1882.",
+      "source": "https://whc.unesco.org/en/list/1330/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

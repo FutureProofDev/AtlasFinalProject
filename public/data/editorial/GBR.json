@@ -1,0 +1,58 @@
+{
+  "tagline": "Stone circles. Roman waters. Cities with layered stories.",
+  "intro": "Explore selected UK heritage through prehistoric Stonehenge, the spa city of Bath and Edinburgh's contrasting historic districts.",
+  "history": {
+    "title": "A spa city across the centuries",
+    "text": "Bath developed as a Roman thermal spa. Its later history brought medieval commerce and eighteenth-century architecture that reshaped the city around its ancient remains.",
+    "source": "https://whc.unesco.org/en/list/428/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Sticks, handkerchiefs and lively steps",
+    "tradition": "English morris dancing",
+    "text": "Morris dancing includes regional styles performed by groups to live music. Some dances use sticks or handkerchiefs. Claims about ancient ritual origins remain uncertain.",
+    "source": "https://www.efdss.org/learning/resources/beginners-guides/47-british-folk-customs-may/3409-sticks-and-bells",
+    "label": "English Folk Dance and Song Society"
+  },
+  "sites": [
+    {
+      "id": "gbr-stonehenge",
+      "name": "Stonehenge",
+      "category": "History",
+      "text": "A prehistoric stone monument within a wider landscape of ceremonial and burial sites.",
+      "lat": 51.1789,
+      "lng": -1.8262,
+      "source": "https://whc.unesco.org/en/list/373/"
+    },
+    {
+      "id": "gbr-bath",
+      "name": "Bath",
+      "category": "History",
+      "text": "A city combining Roman spa heritage with influential eighteenth-century architecture.",
+      "lat": 51.3811,
+      "lng": -2.359,
+      "source": "https://whc.unesco.org/en/list/428/"
+    },
+    {
+      "id": "gbr-edinburgh",
+      "name": "Edinburgh Old and New Towns",
+      "category": "History",
+      "text": "A Scottish capital whose medieval Old Town contrasts with its planned neoclassical New Town.",
+      "lat": 55.9533,
+      "lng": -3.1883,
+      "source": "https://whc.unesco.org/en/list/728/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Edinburgh's Old and New Towns preserve two very different approaches to city building side by side.",
+      "source": "https://whc.unesco.org/en/list/728/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Written evidence of morris dancing reaches back to the fifteenth century.",
+      "source": "https://www.efdss.org/learning/resources/beginners-guides/47-british-folk-customs-may/3409-sticks-and-bells",
+      "label": "English Folk Dance and Song Society"
+    }
+  ]
+}

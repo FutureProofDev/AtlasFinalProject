@@ -1,0 +1,58 @@
+{
+  "tagline": "Mountain towers. Medieval streets. Traditions of a republic.",
+  "intro": "Discover San Marino through Mount Titano's fortifications, the historic capital and traditions connected with civic identity.",
+  "history": {
+    "title": "A republic through the centuries",
+    "text": "San Marino's historic centre and Mount Titano preserve evidence of a republic that maintained its identity from the medieval period onwards.",
+    "source": "https://whc.unesco.org/en/list/1245/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Crossbows, flags and ceremony",
+    "tradition": "Sammarinese crossbow traditions",
+    "text": "Historical performances combine crossbow competitions, flag-waving, costumes and music. The modern Crossbowmen's Federation revived and maintains traditions connected with earlier civic celebrations.",
+    "source": "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/About-San-Marino/TRADIZIONI.html",
+    "label": "Visit San Marino"
+  },
+  "sites": [
+    {
+      "id": "smr-centre",
+      "name": "San Marino Historic Centre",
+      "category": "History",
+      "text": "A hilltop urban landscape of fortifications, religious buildings and civic monuments.",
+      "lat": 43.9367,
+      "lng": 12.4464,
+      "source": "https://whc.unesco.org/en/list/1245/"
+    },
+    {
+      "id": "smr-guaita",
+      "name": "Guaita Tower",
+      "category": "History",
+      "text": "The oldest of San Marino's three towers, built as part of its defensive landscape.",
+      "lat": 43.935,
+      "lng": 12.4497,
+      "source": "https://www.visitsanmarino.com/pub1/VisitSM/en/luogo/Arte-e-cultura/Prima-Torre.html"
+    },
+    {
+      "id": "smr-cesta",
+      "name": "Cesta Tower",
+      "category": "History",
+      "text": "A fortress on Mount Titano associated with medieval defences and historic weapons collections.",
+      "lat": 43.9328,
+      "lng": 12.4517,
+      "source": "https://www.visitsanmarino.com/pub1/VisitSM/en/luogo/Arte-e-cultura/Seconda-Torre.html"
+    }
+  ],
+  "facts": [
+    {
+      "text": "San Marino's three towers are named Guaita, Cesta and Montale.",
+      "source": "https://www.visitsanmarino.com/pub1/VisitSM/en/luogo/Arte-e-cultura/Prima-Torre.html",
+      "label": "Visit San Marino"
+    },
+    {
+      "text": "The path linking Guaita and Cesta is known as the Witches' Pass.",
+      "source": "https://www.visitsanmarino.com/pub1/VisitSM/en/luogo/Arte-e-cultura/Seconda-Torre.html",
+      "label": "Visit San Marino"
+    }
+  ]
+}

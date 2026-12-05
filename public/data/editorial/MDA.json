@@ -1,0 +1,58 @@
+{
+  "tagline": "River fortresses. Rocky monasteries. Threads for spring.",
+  "intro": "Discover Moldova through the landscapes of Old Orhei, Soroca's fortress and a survey marker connected with measuring Earth.",
+  "history": {
+    "title": "A fortress beside the Dniester",
+    "text": "Soroca's fortress developed from a fifteenth-century wooden defence into a sixteenth-century stone stronghold associated with Petru Rareș.",
+    "source": "https://turism.gov.md/en/obiective_turistice/cetatea-soroca/",
+    "label": "Moldova Tourism"
+  },
+  "culture": {
+    "title": "A small gift to welcome spring",
+    "tradition": "Mărțișor",
+    "text": "Red-and-white threads are made, exchanged and worn to mark spring. Moldova shares related March traditions with neighbouring countries; protective meanings belong to folk belief.",
+    "source": "https://ich.unesco.org/en/RL/cultural-practices-associated-to-the-1st-of-march-01287",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "mda-old-orhei",
+      "name": "Old Orhei",
+      "category": "History",
+      "text": "An archaeological and cultural landscape with cliffs, cave monasteries and traces of earlier settlements.",
+      "lat": 47.303,
+      "lng": 28.968,
+      "source": "https://turism.gov.md/en/obiective_turistice/rezervatia-cultural-naturala-orheiul-vechi/"
+    },
+    {
+      "id": "mda-soroca",
+      "name": "Soroca Fortress",
+      "category": "History",
+      "text": "A circular stone fortress beside the Dniester River with five defensive towers.",
+      "lat": 48.161,
+      "lng": 28.305,
+      "source": "https://turism.gov.md/en/obiective_turistice/cetatea-soroca/"
+    },
+    {
+      "id": "mda-rudi",
+      "name": "Rudi Struve Geodetic Point",
+      "category": "History",
+      "text": "A survey point belonging to an international project that helped establish Earth's size and shape.",
+      "lat": 48.3189,
+      "lng": 27.8767,
+      "source": "https://whc.unesco.org/en/list/1187/maps/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Soroca Fortress has a circular plan and five towers rather than the rectangular shape of many castles.",
+      "source": "https://turism.gov.md/en/obiective_turistice/cetatea-soroca/",
+      "label": "Moldova Tourism"
+    },
+    {
+      "text": "Moldova's Rudi marker belongs to the Struve Arc, a chain of measurements stretching across ten countries.",
+      "source": "https://whc.unesco.org/en/list/1187/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

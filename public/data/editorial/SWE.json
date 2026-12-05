@@ -1,0 +1,58 @@
+{
+  "tagline": "Island palaces. Viking trade. Music with keys and strings.",
+  "intro": "Discover Sweden through Drottningholm's royal landscape, Viking-age Birka and the fortified trading town of Visby.",
+  "history": {
+    "title": "Trade across the Viking world",
+    "text": "Birka flourished during the ninth and tenth centuries. Archaeological remains reveal trading connections linking Scandinavia with wider European networks.",
+    "source": "https://whc.unesco.org/en/list/555/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A bowed instrument with keys",
+    "tradition": "Nyckelharpa playing and making",
+    "text": "The nyckelharpa is a bowed instrument with roots in Sweden's Uppland region. Makers and musicians preserve its traditions through teaching, workshops and shared performance.",
+    "source": "https://ich.unesco.org/en/BSP/nyckelharpa-network-an-innovative-dissemination-of-a-music-and-instrument-building-tradition-with-roots-in-sweden-01976",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "swe-drottningholm",
+      "name": "Drottningholm",
+      "category": "History",
+      "text": "A royal residence with gardens, a historic theatre and a Chinese pavilion.",
+      "lat": 59.3217,
+      "lng": 17.8864,
+      "source": "https://whc.unesco.org/en/list/559/"
+    },
+    {
+      "id": "swe-birka",
+      "name": "Birka",
+      "category": "History",
+      "text": "An archaeological site on Björkö Island revealing Viking-age trade and settlement.",
+      "lat": 59.335,
+      "lng": 17.542,
+      "source": "https://whc.unesco.org/en/list/555/"
+    },
+    {
+      "id": "swe-visby",
+      "name": "Visby",
+      "category": "History",
+      "text": "A walled medieval town on Gotland associated with the Hanseatic trading network.",
+      "lat": 57.638,
+      "lng": 18.295,
+      "source": "https://whc.unesco.org/en/list/731/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Drottningholm preserves an eighteenth-century theatre built in 1766.",
+      "source": "https://whc.unesco.org/en/list/559/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Visby's historic buildings include medieval warehouses and merchants' houses as well as its defensive walls.",
+      "source": "https://whc.unesco.org/en/list/731/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

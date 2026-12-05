@@ -1,0 +1,58 @@
+{
+  "tagline": "Historic squares. Wooden churches. A lake of deep time.",
+  "intro": "Explore selected Russian heritage through Moscow's historic centre, Karelia's wooden architecture and Lake Baikal's ancient ecosystem.",
+  "history": {
+    "title": "A centre of political and religious power",
+    "text": "Moscow's Kremlin developed as a fortified residence and religious centre. Its major surviving buildings reflect construction by Russian and foreign architects between the fourteenth and seventeenth centuries.",
+    "source": "https://whc.unesco.org/en/list/545/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Epic worlds told and sung",
+    "tradition": "Sakha Olonkho",
+    "text": "Olonkho is an epic storytelling tradition of the Sakha people in northeastern Russia. Narrators alternate speech and song in tales of warriors, spirits and deities. These are epic traditions, not historical records.",
+    "source": "https://ich.unesco.org/en/RL/olonkho-yakut-heroic-epos-00145?RL=00145&lang=en",
+    "label": "UNESCO Intangible Cultural Heritage"
+  },
+  "sites": [
+    {
+      "id": "rus-kremlin",
+      "name": "Kremlin and Red Square",
+      "category": "History",
+      "text": "A historic Moscow ensemble of fortifications, religious buildings and public space.",
+      "lat": 55.752,
+      "lng": 37.618,
+      "source": "https://whc.unesco.org/en/list/545/"
+    },
+    {
+      "id": "rus-kizhi",
+      "name": "Kizhi Pogost",
+      "category": "History",
+      "text": "An island ensemble of wooden churches and a bell tower in Lake Onega.",
+      "lat": 62.0667,
+      "lng": 35.225,
+      "source": "https://whc.unesco.org/en/list/544/"
+    },
+    {
+      "id": "rus-baikal",
+      "name": "Lake Baikal",
+      "category": "Nature",
+      "text": "An exceptionally ancient, deep freshwater lake with distinctive plants and animals.",
+      "lat": 53.5,
+      "lng": 108.0,
+      "source": "https://whc.unesco.org/en/list/754/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Lake Baikal is the world's deepest lake and is approximately twenty-five million years old.",
+      "source": "https://whc.unesco.org/en/list/754/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "An Olonkho storyteller combines narration, singing, acting and improvisation within a single performance.",
+      "source": "https://ich.unesco.org/en/RL/olonkho-yakut-heroic-epos-00145?RL=00145&lang=en",
+      "label": "UNESCO Intangible Cultural Heritage"
+    }
+  ]
+}
