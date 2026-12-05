@@ -1,0 +1,40 @@
+{
+  "tagline": "Island of the moai. Statues that watch the sky. A culture that carved its own path.",
+  "intro": "Explore Chile through Rapa Nui, the Indigenous name of Easter Island, and the stone statues of the Rapa Nui people. These highlights are a starting point, rather than a complete account of Chile's regions and peoples.",
+  "history": {
+    "title": "A unique cultural phenomenon on Rapa Nui",
+    "text": "Rapa Nui, the Indigenous name of Easter Island, bears witness to a unique cultural phenomenon. Rapa Nui National Park is a protected Chilean area on the island that holds the legacy of Rapa Nui culture, including ceremonial platforms called ahu and colossal moai statues.",
+    "source": "https://whc.unesco.org/en/list/715/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Moai and the ancestors",
+    "tradition": "Rapa Nui carving and ceremonial tradition",
+    "text": "The Rapa Nui people carved colossal moai statues that represent ancestors and placed them on ceremonial platforms called ahu. UNESCO describes this monumental tradition as one of the most remarkable cultural phenomena in the world.",
+    "source": "https://whc.unesco.org/en/list/715/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "chl-rapa-nui",
+      "name": "Rapa Nui National Park",
+      "category": "Culture",
+      "text": "A protected area on Easter Island that holds the island's most important archaeological sites, including ahu and moai.",
+      "lat": -27.1127,
+      "lng": -109.3497,
+      "source": "https://whc.unesco.org/en/list/715/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Rapa Nui National Park was inscribed on the World Heritage List in 1995 on criteria (i), (iii) and (v).",
+      "source": "https://whc.unesco.org/en/decisions/3080",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The World Heritage Committee concluded that Rapa Nui National Park contains one of the most remarkable cultural phenomena in the world.",
+      "source": "https://whc.unesco.org/en/decisions/3080",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

@@ -1,264 +1,4 @@
 {
-  "AUS": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_Australia.jpg?width=1200",
-      "alt": "Sydney Opera House beside the water in Sydney, Australia",
-      "caption": "Sydney Opera House, Australia",
-      "credit": "Photograph credit: Wikimedia Commons — Thomas Schoch (CC BY-SA 2.5)"
-    },
-    "sites": {
-      "aus-opera-house": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_Australia.jpg?width=1200",
-        "alt": "Sydney Opera House architectural landmark on Bennelong Point",
-        "caption": "Sydney Opera House",
-        "credit": "Photograph credit: Wikimedia Commons — Thomas Schoch (CC BY-SA 2.5)"
-      }
-    }
-  },
-  "FJI": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bounty_Island_beach_Fiji.jpg?width=1200",
-      "alt": "Sandy beach and clear water in Fiji",
-      "caption": "Fiji coastline",
-      "credit": "Photograph credit: Wikimedia Commons — JaredWiltshire (CC BY-SA 3.0)"
-    },
-    "sites": {
-      "fji-bounty-beach": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bounty_Island_beach_Fiji.jpg?width=1200",
-        "alt": "Beach in the Mamanuca Islands, Fiji",
-        "caption": "Mamanuca Islands beach",
-        "credit": "Photograph credit: Wikimedia Commons — JaredWiltshire (CC BY-SA 3.0)"
-      },
-      "fji-public-beach": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiji_Public_Beach.jpg?width=1200",
-        "alt": "Coastal shoreline on Viti Levu, Fiji",
-        "caption": "Viti Levu shoreline",
-        "credit": "Photograph credit: Wikimedia Commons — Keith Yahl (CC BY 2.0)"
-      }
-    }
-  },
-  "KIR": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beru_Kiribati.jpg?width=1200",
-      "alt": "Aerial view of Beru atoll in Kiribati",
-      "caption": "Beru, Kiribati",
-      "credit": "Photograph credit: Wikimedia Commons — NASA (Public Domain)"
-    },
-    "sites": {
-      "kir-beru": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beru_Kiribati.jpg?width=1200",
-        "alt": "Beru atoll in the Gilbert Islands, Kiribati",
-        "caption": "Beru Atoll",
-        "credit": "Photograph credit: Wikimedia Commons — NASA (Public Domain)"
-      },
-      "kir-millennium": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Millennium_Island,_Kiribati.jpg?width=1200",
-        "alt": "Satellite view of Millennium Island lagoon and reefs in Kiribati",
-        "caption": "Millennium Island",
-        "credit": "Photograph credit: Wikimedia Commons — NASA Earth Observatory (Public Domain)"
-      }
-    }
-  },
-  "MHL": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Majuro_in_the_marshall_islands_(40325365).jpg?width=1200",
-      "alt": "Coastal view of Majuro in the Marshall Islands",
-      "caption": "Majuro, Marshall Islands",
-      "credit": "Photograph credit: Wikimedia Commons — Christopher Michel (CC BY 2.0)"
-    },
-    "sites": {
-      "mhl-majuro-coast": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Majuro_in_the_marshall_islands_(40325365).jpg?width=1200",
-        "alt": "Majuro atoll shoreline in the Marshall Islands",
-        "caption": "Majuro Atoll",
-        "credit": "Photograph credit: Wikimedia Commons — Christopher Michel (CC BY 2.0)"
-      },
-      "mhl-majuro-lagoon": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Marshall_Islands_-_Majuro_-_Rusty.jpg?width=1200",
-        "alt": "Tropical waters and shore on Majuro, Marshall Islands",
-        "caption": "Majuro Lagoon",
-        "credit": "Photograph credit: Wikimedia Commons — Stefan Lins (CC BY 2.0)"
-      }
-    }
-  },
-  "FSM": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pohnpei_of_Micronesia.jpg?width=1200",
-      "alt": "Landscape view of Pohnpei in the Federated States of Micronesia",
-      "caption": "Pohnpei, Micronesia",
-      "credit": "Photograph credit: Wikimedia Commons — Euniceminjeong (CC BY-SA 4.0)"
-    },
-    "sites": {
-      "fsm-pohnpei": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pohnpei_of_Micronesia.jpg?width=1200",
-        "alt": "Pohnpei island in the Federated States of Micronesia",
-        "caption": "Pohnpei",
-        "credit": "Photograph credit: Wikimedia Commons — Euniceminjeong (CC BY-SA 4.0)"
-      }
-    }
-  },
-  "NRU": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_east_of_Nauru.jpg?width=1200",
-      "alt": "Aerial view of the eastern coast of Nauru",
-      "caption": "Eastern Nauru",
-      "credit": "Photograph credit: Wikimedia Commons — Cedri© (CC BY-SA 2.0)"
-    },
-    "sites": {
-      "nru-east-coast": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_east_of_Nauru.jpg?width=1200",
-        "alt": "Aerial view of Nauru coastline near Anibare",
-        "caption": "East Coast & Anibare",
-        "credit": "Photograph credit: Wikimedia Commons — Cedri© (CC BY-SA 2.0)"
-      },
-      "nru-interior": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_Nauru.jpg?width=1200",
-        "alt": "Aerial view of limestone terrain on Nauru Island",
-        "caption": "Nauru Limestone Interior",
-        "credit": "Photograph credit: Wikimedia Commons — U.S. DOE ARM Program"
-      }
-    }
-  },
-  "NZL": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Cook_NZ.jpg?width=1200",
-      "alt": "Aoraki / Mount Cook near Lake Pukaki in New Zealand",
-      "caption": "Aoraki / Mount Cook, New Zealand",
-      "credit": "Photograph credit: Wikimedia Commons — Krzysztof Golik (CC BY-SA 4.0)"
-    },
-    "sites": {
-      "nzl-mount-cook": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Cook_NZ.jpg?width=1200",
-        "alt": "Aoraki / Mount Cook from Peter's Lookout near Lake Pukaki",
-        "caption": "Aoraki / Mount Cook",
-        "credit": "Photograph credit: Wikimedia Commons — Krzysztof Golik (CC BY-SA 4.0)"
-      },
-      "nzl-rotorua": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geothermal_pools,_Rotorua,_New_Zealand-01.jpg?width=1200",
-        "alt": "Geothermal pool near Rotorua, New Zealand",
-        "caption": "Rotorua Geothermal Pools",
-        "credit": "Photograph credit: Wikimedia Commons — GeeCee75 (CC0)"
-      }
-    }
-  },
-  "PLW": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Islands,_Palau.jpg?width=1200",
-      "alt": "Limestone Rock Islands surrounded by turquoise water in Palau",
-      "caption": "Rock Islands, Palau",
-      "credit": "Photograph credit: Wikimedia Commons — Charles J Sharp (CC BY-SA 4.0)"
-    },
-    "sites": {
-      "plw-rock-islands": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Islands,_Palau.jpg?width=1200",
-        "alt": "Rock Islands in Palau",
-        "caption": "Rock Islands",
-        "credit": "Photograph credit: Wikimedia Commons — Charles J Sharp (CC BY-SA 4.0)"
-      },
-      "plw-lagoon": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg?width=1200",
-        "alt": "Lagoon view of the Rock Islands in Palau",
-        "caption": "Rock Islands Lagoon",
-        "credit": "Photograph credit: Wikimedia Commons — Luka Peternel (CC BY-SA 4.0)"
-      }
-    }
-  },
-  "PNG": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Papua_New_Guinea_(5986599443).jpg?width=1200",
-      "alt": "Mountain highland landscape in Papua New Guinea",
-      "caption": "Highlands, Papua New Guinea",
-      "credit": "Photograph credit: Wikimedia Commons (CC BY)"
-    },
-    "sites": {
-      "png-highlands": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Papua_New_Guinea_(5986599443).jpg?width=1200",
-        "alt": "Highland mountain scenery in Papua New Guinea",
-        "caption": "Papua New Guinea Highlands",
-        "credit": "Photograph credit: Wikimedia Commons (CC BY)"
-      }
-    }
-  },
-  "WSM": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Samoa_beach_fale_2009.jpg?width=1200",
-      "alt": "Traditional beach fale beside the ocean in Samoa",
-      "caption": "Beach fale, Samoa",
-      "credit": "Photograph credit: Wikimedia Commons — Sarah Kelemen (CC BY 2.0)"
-    },
-    "sites": {
-      "wsm-beach-fale": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Samoa_beach_fale_2009.jpg?width=1200",
-        "alt": "Open-sided beach fale in Samoa",
-        "caption": "Samoan Beach Fale",
-        "credit": "Photograph credit: Wikimedia Commons — Sarah Kelemen (CC BY 2.0)"
-      }
-    }
-  },
-  "SLB": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Visale,_Solomon_Islands.JPG?width=1200",
-      "alt": "View of Visale beach on Guadalcanal, Solomon Islands",
-      "caption": "Visale, Solomon Islands",
-      "credit": "Photograph credit: Wikimedia Commons — StewyOz (CC BY-SA 4.0)"
-    },
-    "sites": {
-      "slb-visale": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Visale,_Solomon_Islands.JPG?width=1200",
-        "alt": "Visale beach on Guadalcanal in the Solomon Islands",
-        "caption": "Visale Beach, Guadalcanal",
-        "credit": "Photograph credit: Wikimedia Commons — StewyOz (CC BY-SA 4.0)"
-      }
-    }
-  },
-  "TON": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonga_banner_Beach_with_palms.jpg?width=1200",
-      "alt": "Palm-lined beach near Tongatapu, Tonga",
-      "caption": "Beach with palms, Tonga",
-      "credit": "Photograph credit: Wikimedia Commons — Haanofonua (CC BY-SA 3.0)"
-    },
-    "sites": {
-      "ton-atata-beach": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonga_banner_Beach_with_palms.jpg?width=1200",
-        "alt": "Coastal beach and palms in Tonga",
-        "caption": "Tongan Coastline",
-        "credit": "Photograph credit: Wikimedia Commons — Haanofonua (CC BY-SA 3.0)"
-      }
-    }
-  },
-  "TUV": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll.JPG?width=1200",
-      "alt": "Funafuti atoll in Tuvalu",
-      "caption": "Funafuti Atoll, Tuvalu",
-      "credit": "Photograph credit: Wikimedia Commons — Gabriella Jacobi (CC BY-SA 3.0)"
-    },
-    "sites": {
-      "tuv-funafuti": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll.JPG?width=1200",
-        "alt": "View of Funafuti atoll in Tuvalu",
-        "caption": "Funafuti Atoll",
-        "credit": "Photograph credit: Wikimedia Commons — Gabriella Jacobi (CC BY-SA 3.0)"
-      }
-    }
-  },
-  "VUT": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vog_from_Vanuatu_volcanoes_(MODIS_2017-11-07).jpg?width=1200",
-      "alt": "Satellite view of volcanic activity over Vanuatu",
-      "caption": "Vanuatu volcanic plume",
-      "credit": "Photograph credit: Wikimedia Commons — NASA Aqua MODIS (Public Domain)"
-    },
-    "sites": {
-      "vut-volcanoes": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vog_from_Vanuatu_volcanoes_(MODIS_2017-11-07).jpg?width=1200",
-        "alt": "NASA satellite image showing volcanic emissions over Vanuatu",
-        "caption": "Vanuatu Volcanic Arc",
-        "credit": "Photograph credit: Wikimedia Commons — NASA Aqua MODIS (Public Domain)"
-      }
-    }
-  },
   "ALB": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.jpg?width=1280",
@@ -315,6 +55,54 @@
       }
     }
   },
+  "ARG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG?width=1200",
+      "alt": "Perito Moreno Glacier in Patagonia, Argentina",
+      "caption": "Perito Moreno Glacier, Argentina",
+      "credit": "Photograph credit: Wikimedia Commons — Luca Galuzzi (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "arg-quebrada-de-humahuaca": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Quebrada_de_Humahuaca_(Argentine).JPG?width=1200",
+        "alt": "Quebrada de Humahuaca in Jujuy, Argentina",
+        "caption": "Quebrada de Humahuaca",
+        "credit": "Photograph credit: Wikimedia Commons — Bachelot Pierre J-P"
+      }
+    }
+  },
+  "ATG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/English_Harbour,_Antigua.jpg?width=1200",
+      "alt": "English Harbour in Antigua and Barbuda",
+      "caption": "English Harbour, Antigua and Barbuda",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "atg-nelson-dockyard": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson%27s_Dockyard,_Antigua.jpg?width=1200",
+        "alt": "Nelson's Dockyard in Antigua and Barbuda",
+        "caption": "Nelson's Dockyard",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "AUS": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_Australia.jpg?width=1200",
+      "alt": "Sydney Opera House beside the water in Sydney, Australia",
+      "caption": "Sydney Opera House, Australia",
+      "credit": "Photograph credit: Wikimedia Commons — Thomas Schoch (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "aus-opera-house": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_Australia.jpg?width=1200",
+        "alt": "Sydney Opera House architectural landmark on Bennelong Point",
+        "caption": "Sydney Opera House",
+        "credit": "Photograph credit: Wikimedia Commons — Thomas Schoch (CC BY-SA 2.5)"
+      }
+    }
+  },
   "AUT": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_in_Austria.jpg?width=1280",
@@ -339,34 +127,6 @@
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_2.jpg?width=1280",
         "alt": "A photograph of Hallstatt",
         "caption": "Hallstatt",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      }
-    }
-  },
-  "BLR": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mir_Castle_2.jpg?width=1280",
-      "alt": "A photograph of Belarus",
-      "caption": "Belarus",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-    },
-    "sites": {
-      "blr-mir": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mir_Castle_2.jpg?width=1280",
-        "alt": "A photograph of Mir Castle",
-        "caption": "Mir Castle",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "blr-nesvizh": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nesvizh_Castle.jpg?width=1280",
-        "alt": "A photograph of Nesvizh Castle Complex",
-        "caption": "Nesvizh Castle Complex",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "blr-pushcha": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belovezhskaya_Pushcha.jpg?width=1280",
-        "alt": "A photograph of Belovezhskaya Pushcha",
-        "caption": "Belovezhskaya Pushcha",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
@@ -399,34 +159,6 @@
       }
     }
   },
-  "BIH": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stari_Most_Mostar.jpg?width=1280",
-      "alt": "A photograph of Bosnia and Herzegovina",
-      "caption": "Bosnia and Herzegovina",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-    },
-    "sites": {
-      "bih-mostar": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stari_Most_Mostar.jpg?width=1280",
-        "alt": "A photograph of Old Bridge Area of Mostar",
-        "caption": "Old Bridge Area of Mostar",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "bih-visegrad": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mehmed_Paša_Sokolović_Bridge.jpg?width=1280",
-        "alt": "A photograph of Mehmed Paša Sokolović Bridge",
-        "caption": "Mehmed Paša Sokolović Bridge",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "bih-vjetrenica": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vjetrenica_cave.jpg?width=1280",
-        "alt": "A photograph of Vjetrenica Cave",
-        "caption": "Vjetrenica Cave",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      }
-    }
-  },
   "BGR": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rila_Monastery.jpg?width=1280",
@@ -455,31 +187,253 @@
       }
     }
   },
-  "HRV": {
+  "BHS": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town.jpg?width=1280",
-      "alt": "A photograph of Croatia",
-      "caption": "Croatia",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nassau,_Bahamas.jpg?width=1200",
+      "alt": "Nassau in The Bahamas",
+      "caption": "Nassau, The Bahamas",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "bhs-exuma-cays": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Exuma_Cays,_Bahamas.jpg?width=1200",
+        "alt": "Exuma Cays in The Bahamas",
+        "caption": "Exuma Cays",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "BIH": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stari_Most_Mostar.jpg?width=1280",
+      "alt": "A photograph of Bosnia and Herzegovina",
+      "caption": "Bosnia and Herzegovina",
       "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
     },
     "sites": {
-      "hrv-dubrovnik": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town.jpg?width=1280",
-        "alt": "A photograph of Old Dubrovnik",
-        "caption": "Old Dubrovnik",
+      "bih-mostar": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stari_Most_Mostar.jpg?width=1280",
+        "alt": "A photograph of Old Bridge Area of Mostar",
+        "caption": "Old Bridge Area of Mostar",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "hrv-split": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Diocletian_Palace_Split.jpg?width=1280",
-        "alt": "A photograph of Diocletian's Palace and Historic Split",
-        "caption": "Diocletian's Palace and Historic Split",
+      "bih-visegrad": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mehmed_Paša_Sokolović_Bridge.jpg?width=1280",
+        "alt": "A photograph of Mehmed Paša Sokolović Bridge",
+        "caption": "Mehmed Paša Sokolović Bridge",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "hrv-plitvice": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Plitvice_Lakes.jpg?width=1280",
-        "alt": "A photograph of Plitvice Lakes National Park",
-        "caption": "Plitvice Lakes National Park",
+      "bih-vjetrenica": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vjetrenica_cave.jpg?width=1280",
+        "alt": "A photograph of Vjetrenica Cave",
+        "caption": "Vjetrenica Cave",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BLR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mir_Castle_2.jpg?width=1280",
+      "alt": "A photograph of Belarus",
+      "caption": "Belarus",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "blr-mir": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mir_Castle_2.jpg?width=1280",
+        "alt": "A photograph of Mir Castle",
+        "caption": "Mir Castle",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "blr-nesvizh": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nesvizh_Castle.jpg?width=1280",
+        "alt": "A photograph of Nesvizh Castle Complex",
+        "caption": "Nesvizh Castle Complex",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "blr-pushcha": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belovezhskaya_Pushcha.jpg?width=1280",
+        "alt": "A photograph of Belovezhskaya Pushcha",
+        "caption": "Belovezhskaya Pushcha",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "BLZ": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Blue_Hole.jpg?width=1200",
+      "alt": "Aerial view of the Great Blue Hole, Belize",
+      "caption": "Great Blue Hole, Belize",
+      "credit": "Photograph credit: Wikimedia Commons — U.S. Geological Survey (Public Domain)"
+    },
+    "sites": {
+      "blz-great-blue-hole": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belize_Blue_Hole.jpg?width=1200",
+        "alt": "Great Blue Hole in Belize",
+        "caption": "Great Blue Hole",
+        "credit": "Photograph credit: Wikimedia Commons — The TerraMar Project"
+      }
+    }
+  },
+  "BOL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Watching_Sunset_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006.jpg?width=1200",
+      "alt": "Sunset over the Salar de Uyuni salt flat, Bolivia",
+      "caption": "Salar de Uyuni, Bolivia",
+      "credit": "Photograph credit: Wikimedia Commons — Luca Galuzzi (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "bol-salar-de-uyuni": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Salar_de_Uyuni_-_Bol%C3%ADvia.jpg?width=1200",
+        "alt": "Salar de Uyuni salt flat in Bolivia",
+        "caption": "Salar de Uyuni",
+        "credit": "Photograph credit: Wikimedia Commons — INPE"
+      }
+    }
+  },
+  "BRA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Iguazu_Falls_Cataratas_Brazil_Side_Luca_Galuzzi_2005.jpg?width=1200",
+      "alt": "Iguazu Falls, Brazilian side",
+      "caption": "Iguazu Falls, Brazil",
+      "credit": "Photograph credit: Wikimedia Commons — Luca Galuzzi (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "bra-iguazu-falls": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1_iguazu_falls_brazil_2010.jpg?width=1200",
+        "alt": "Iguazu Falls in Brazil",
+        "caption": "Iguazu Falls",
+        "credit": "Photograph credit: Wikimedia Commons — Chensiyuan"
+      }
+    }
+  },
+  "BRB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgetown,_Barbados.jpg?width=1200",
+      "alt": "Bridgetown in Barbados",
+      "caption": "Bridgetown, Barbados",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "brb-bathsheba": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bathsheba,_Barbados.jpg?width=1200",
+        "alt": "Bathsheba coastline in Barbados",
+        "caption": "Bathsheba",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "CAN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Black_Bear_Quebec_Canada_Luca_Galuzzi_2005.jpg?width=1200",
+      "alt": "American black bear in Quebec, Canada",
+      "caption": "Black bear, Quebec, Canada",
+      "credit": "Photograph credit: Wikimedia Commons — Luca Galuzzi (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "can-banff": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Banff_National_Park,_AB,_Canada.jpg?width=1200",
+        "alt": "Banff National Park in Alberta, Canada",
+        "caption": "Banff National Park",
+        "credit": "Photograph credit: Wikimedia Commons"
+      },
+      "can-jasper": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian_Rockies_-_Jasper_National_Park.jpg?width=1200",
+        "alt": "Jasper National Park in the Canadian Rockies",
+        "caption": "Jasper National Park",
+        "credit": "Photograph credit: Wikimedia Commons — Kedarangirus"
+      }
+    }
+  },
+  "CHE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Matterhorn.jpg?width=1280",
+      "alt": "A photograph of Switzerland",
+      "caption": "Switzerland",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "che-bern": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bern_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Old Bern",
+        "caption": "Old Bern",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "che-st-gall": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbey_of_St_Gall.jpg?width=1280",
+        "alt": "A photograph of Abbey of St Gall",
+        "caption": "Abbey of St Gall",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "che-aletsch": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletsch_Glacier.jpg?width=1280",
+        "alt": "A photograph of Swiss Alps Jungfrau-Aletsch",
+        "caption": "Swiss Alps Jungfrau-Aletsch",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "CHL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Miscanti_Lagoon_near_San_Pedro_de_Atacama_Chile_Luca_Galuzzi_2006.jpg?width=1200",
+      "alt": "Miscanti Lagoon near San Pedro de Atacama, Chile",
+      "caption": "Miscanti Lagoon, Chile",
+      "credit": "Photograph credit: Wikimedia Commons — Luca Galuzzi (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "chl-torres-del-paine": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Torres_del_Paine,_Chile.jpg?width=1200",
+        "alt": "Torres del Paine in Chile",
+        "caption": "Torres del Paine",
+        "credit": "Photograph credit: Wikimedia Commons — Corto Maltese 1999"
+      }
+    }
+  },
+  "COL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cartagena05.jpg?width=1200",
+      "alt": "Cannons at the old fortress of Cartagena, Colombia",
+      "caption": "Fortress of Cartagena, Colombia",
+      "credit": "Photograph credit: Wikimedia Commons — Louise Wolff"
+    },
+    "sites": {
+      "col-cartagena": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cartagena,_Colombia.jpg?width=1200",
+        "alt": "Cartagena, Colombia",
+        "caption": "Cartagena",
+        "credit": "Photograph credit: Wikimedia Commons — Ben Bowes"
+      }
+    }
+  },
+  "CRI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arenal-Volcano.jpg?width=1200",
+      "alt": "Arenal Volcano, Costa Rica",
+      "caption": "Arenal Volcano, Costa Rica",
+      "credit": "Photograph credit: Wikimedia Commons — Shmuel Spiegelman"
+    },
+    "sites": {
+      "cri-arenal-volcano": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arenal_Volcano_as_seen_from_Monteverde.jpg?width=1200",
+        "alt": "Arenal Volcano in Costa Rica",
+        "caption": "Arenal Volcano",
+        "credit": "Photograph credit: Wikimedia Commons — Peter Andersen"
+      }
+    }
+  },
+  "CUB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Havana,_Cuba.jpg?width=1200",
+      "alt": "Old Havana in Cuba",
+      "caption": "Old Havana, Cuba",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "cub-vinales": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vi%C3%B1ales_Valley,_Cuba.jpg?width=1200",
+        "alt": "Viñales Valley in Cuba",
+        "caption": "Viñales Valley",
+        "credit": "Photograph credit: Wikimedia Commons"
       }
     }
   },
@@ -511,6 +465,50 @@
       }
     }
   },
+  "DEU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandenburg_Gate.jpg?width=1280",
+      "alt": "A photograph of Germany",
+      "caption": "Germany",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "deu-aachen": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aachen_Cathedral.jpg?width=1280",
+        "alt": "A photograph of Aachen Cathedral",
+        "caption": "Aachen Cathedral",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "deu-cologne": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cologne_Cathedral.jpg?width=1280",
+        "alt": "A photograph of Cologne Cathedral",
+        "caption": "Cologne Cathedral",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "deu-messel": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Messel_Pit.jpg?width=1280",
+        "alt": "A photograph of Messel Pit Fossil Site",
+        "caption": "Messel Pit Fossil Site",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "DMA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roseau,_Dominica.jpg?width=1200",
+      "alt": "Roseau in Dominica",
+      "caption": "Roseau, Dominica",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "dma-boiling-lake": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Boiling_Lake,_Dominica.jpg?width=1200",
+        "alt": "Boiling Lake in Dominica",
+        "caption": "Boiling Lake",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
   "DNK": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyhavn_Copenhagen.jpg?width=1280",
@@ -535,6 +533,66 @@
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kronborg_Castle.jpg?width=1280",
         "alt": "A photograph of Kronborg Castle",
         "caption": "Kronborg Castle",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "DOM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zona_Colonial,_Santo_Domingo.jpg?width=1200",
+      "alt": "Zona Colonial in Santo Domingo, Dominican Republic",
+      "caption": "Santo Domingo, Dominican Republic",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "dom-samana": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Saman%C3%A1,_Dominican_Republic.jpg?width=1200",
+        "alt": "Samaná Bay in the Dominican Republic",
+        "caption": "Samaná",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "ECU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_11.JPG?width=1200",
+      "alt": "A Galápagos sea lion at Punta Pitt, San Cristóbal Island, Ecuador",
+      "caption": "Galápagos sea lion, Ecuador",
+      "credit": "Photograph credit: Wikimedia Commons — Diego Delso"
+    },
+    "sites": {
+      "ecu-galapagos": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gal%C3%A1pagos_Islands_(Ecuador).jpg?width=1200",
+        "alt": "Galápagos Islands in Ecuador",
+        "caption": "Galápagos Islands",
+        "credit": "Photograph credit: Wikimedia Commons — UNESCO"
+      }
+    }
+  },
+  "ESP": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia.jpg?width=1280",
+      "alt": "A photograph of Spain",
+      "caption": "Spain",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "esp-alhambra": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra_Granada.jpg?width=1280",
+        "alt": "A photograph of Alhambra and Generalife",
+        "caption": "Alhambra and Generalife",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "esp-cordoba": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mezquita_Córdoba.jpg?width=1280",
+        "alt": "A photograph of Historic Córdoba",
+        "caption": "Historic Córdoba",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "esp-sagrada": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia.jpg?width=1280",
+        "alt": "A photograph of Gaudí's Work at the Sagrada Família",
+        "caption": "Gaudí's Work at the Sagrada Família",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
@@ -595,6 +653,28 @@
       }
     }
   },
+  "FJI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bounty_Island_beach_Fiji.jpg?width=1200",
+      "alt": "Sandy beach and clear water in Fiji",
+      "caption": "Fiji coastline",
+      "credit": "Photograph credit: Wikimedia Commons — JaredWiltshire (CC BY-SA 3.0)"
+    },
+    "sites": {
+      "fji-bounty-beach": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bounty_Island_beach_Fiji.jpg?width=1200",
+        "alt": "Beach in the Mamanuca Islands, Fiji",
+        "caption": "Mamanuca Islands beach",
+        "credit": "Photograph credit: Wikimedia Commons — JaredWiltshire (CC BY-SA 3.0)"
+      },
+      "fji-public-beach": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiji_Public_Beach.jpg?width=1200",
+        "alt": "Coastal shoreline on Viti Levu, Fiji",
+        "caption": "Viti Levu shoreline",
+        "credit": "Photograph credit: Wikimedia Commons — Keith Yahl (CC BY 2.0)"
+      }
+    }
+  },
   "FRA": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eiffel_Tower.jpg?width=1280",
@@ -623,30 +703,46 @@
       }
     }
   },
-  "DEU": {
+  "FSM": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandenburg_Gate.jpg?width=1280",
-      "alt": "A photograph of Germany",
-      "caption": "Germany",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pohnpei_of_Micronesia.jpg?width=1200",
+      "alt": "Landscape view of Pohnpei in the Federated States of Micronesia",
+      "caption": "Pohnpei, Micronesia",
+      "credit": "Photograph credit: Wikimedia Commons — Euniceminjeong (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "fsm-pohnpei": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pohnpei_of_Micronesia.jpg?width=1200",
+        "alt": "Pohnpei island in the Federated States of Micronesia",
+        "caption": "Pohnpei",
+        "credit": "Photograph credit: Wikimedia Commons — Euniceminjeong (CC BY-SA 4.0)"
+      }
+    }
+  },
+  "GBR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_Ben_London.jpg?width=1280",
+      "alt": "A photograph of United Kingdom",
+      "caption": "United Kingdom",
       "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
     },
     "sites": {
-      "deu-aachen": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aachen_Cathedral.jpg?width=1280",
-        "alt": "A photograph of Aachen Cathedral",
-        "caption": "Aachen Cathedral",
+      "gbr-stonehenge": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge.jpg?width=1280",
+        "alt": "A photograph of Stonehenge",
+        "caption": "Stonehenge",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "deu-cologne": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cologne_Cathedral.jpg?width=1280",
-        "alt": "A photograph of Cologne Cathedral",
-        "caption": "Cologne Cathedral",
+      "gbr-bath": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Baths_Bath.jpg?width=1280",
+        "alt": "A photograph of Bath",
+        "caption": "Bath",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "deu-messel": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Messel_Pit.jpg?width=1280",
-        "alt": "A photograph of Messel Pit Fossil Site",
-        "caption": "Messel Pit Fossil Site",
+      "gbr-edinburgh": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh_Castle.jpg?width=1280",
+        "alt": "A photograph of Edinburgh Old and New Towns",
+        "caption": "Edinburgh Old and New Towns",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
@@ -679,6 +775,114 @@
       }
     }
   },
+  "GRD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/St._George%27s,_Grenada.jpg?width=1200",
+      "alt": "St. George's harbour in Grenada",
+      "caption": "St. George's, Grenada",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "grd-grand-anse": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Anse_Beach,_Grenada.jpg?width=1200",
+        "alt": "Grand Anse Beach in Grenada",
+        "caption": "Grand Anse Beach",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "GTM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tikal-Plaza-And-North-Acropolis.jpg?width=1200",
+      "alt": "The Great Plaza and North Acropolis at Tikal, Guatemala",
+      "caption": "Tikal, Guatemala",
+      "credit": "Photograph credit: Wikimedia Commons — Bjørn Christian Tørrissen"
+    },
+    "sites": {
+      "gtm-tikal": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tikal,_Guatemala_Laslovarga62.JPG?width=1200",
+        "alt": "Tikal ruins in Guatemala",
+        "caption": "Tikal",
+        "credit": "Photograph credit: Wikimedia Commons — Laslovarga"
+      }
+    }
+  },
+  "GUY": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaieteur_Falls,_Guyana.jpg?width=1200",
+      "alt": "Kaieteur Falls in Guyana",
+      "caption": "Kaieteur Falls, Guyana",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "guy-georgetown": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/St._George%27s_Cathedral,_Georgetown,_Guyana.jpg?width=1200",
+        "alt": "St. George's Cathedral in Georgetown, Guyana",
+        "caption": "Georgetown",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "HND": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cop%C3%A1n_Ballcourt.jpg?width=1200",
+      "alt": "The ball court at the Maya site of Copán, Honduras",
+      "caption": "Copán ball court, Honduras",
+      "credit": "Photograph credit: Wikimedia Commons — Adalberto Hernandez Vega"
+    },
+    "sites": {
+      "hnd-copan": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_village_of_Copan_Honduras.jpg?width=1200",
+        "alt": "Copán in Honduras",
+        "caption": "Copán",
+        "credit": "Photograph credit: Wikimedia Commons — ButteBag"
+      }
+    }
+  },
+  "HRV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town.jpg?width=1280",
+      "alt": "A photograph of Croatia",
+      "caption": "Croatia",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "hrv-dubrovnik": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Old Dubrovnik",
+        "caption": "Old Dubrovnik",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "hrv-split": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Diocletian_Palace_Split.jpg?width=1280",
+        "alt": "A photograph of Diocletian's Palace and Historic Split",
+        "caption": "Diocletian's Palace and Historic Split",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "hrv-plitvice": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Plitvice_Lakes.jpg?width=1280",
+        "alt": "A photograph of Plitvice Lakes National Park",
+        "caption": "Plitvice Lakes National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "HTI": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_Laferri%C3%A8re_Aerial_View.jpg?width=1200",
+      "alt": "Aerial view of the Citadelle Laferrière, Haiti",
+      "caption": "Citadelle Laferrière, Haiti",
+      "credit": "Photograph credit: Wikimedia Commons — SPC Gibran Torres, U.S. Army (Public Domain)"
+    },
+    "sites": {
+      "hti-citadelle-laferriere": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_Laferri%C3%A8re.jpg?width=1200",
+        "alt": "Citadelle Laferrière in Haiti",
+        "caption": "Citadelle Laferrière",
+        "credit": "Photograph credit: Wikimedia Commons — Rémi Kaupp"
+      }
+    }
+  },
   "HUN": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungarian_Parliament_Building.jpg?width=1280",
@@ -703,34 +907,6 @@
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aggtelek_Caves.jpg?width=1280",
         "alt": "A photograph of Aggtelek Karst Caves",
         "caption": "Aggtelek Karst Caves",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      }
-    }
-  },
-  "ISL": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Skógafoss.jpg?width=1280",
-      "alt": "A photograph of Iceland",
-      "caption": "Iceland",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-    },
-    "sites": {
-      "isl-thingvellir": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thingvellir.jpg?width=1280",
-        "alt": "A photograph of Þingvellir National Park",
-        "caption": "Þingvellir National Park",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "isl-vatnajokull": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vatnajökull_National_Park.jpg?width=1280",
-        "alt": "A photograph of Vatnajökull National Park",
-        "caption": "Vatnajökull National Park",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "isl-gullfoss": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gullfoss.jpg?width=1280",
-        "alt": "A photograph of Gullfoss Waterfall",
-        "caption": "Gullfoss Waterfall",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
@@ -763,6 +939,34 @@
       }
     }
   },
+  "ISL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Skógafoss.jpg?width=1280",
+      "alt": "A photograph of Iceland",
+      "caption": "Iceland",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "isl-thingvellir": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thingvellir.jpg?width=1280",
+        "alt": "A photograph of Þingvellir National Park",
+        "caption": "Þingvellir National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "isl-vatnajokull": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vatnajökull_National_Park.jpg?width=1280",
+        "alt": "A photograph of Vatnajökull National Park",
+        "caption": "Vatnajökull National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "isl-gullfoss": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gullfoss.jpg?width=1280",
+        "alt": "A photograph of Gullfoss Waterfall",
+        "caption": "Gullfoss Waterfall",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
   "ITA": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_Rome.jpg?width=1280",
@@ -791,31 +995,73 @@
       }
     }
   },
-  "LVA": {
+  "JAM": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riga_Old_Town.jpg?width=1280",
-      "alt": "A photograph of Latvia",
-      "caption": "Latvia",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dunn%27s_River_Falls,_Jamaica.jpg?width=1200",
+      "alt": "Dunn's River Falls in Jamaica",
+      "caption": "Dunn's River Falls, Jamaica",
+      "credit": "Photograph credit: Wikimedia Commons"
     },
     "sites": {
-      "lva-riga": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riga_House_of_the_Blackheads.jpg?width=1280",
-        "alt": "A photograph of Historic Riga",
-        "caption": "Historic Riga",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "jam-blue-mountains": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Mountains,_Jamaica.jpg?width=1200",
+        "alt": "Blue Mountains in Jamaica",
+        "caption": "Blue Mountains",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "KIR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beru_Kiribati.jpg?width=1200",
+      "alt": "Aerial view of Beru atoll in Kiribati",
+      "caption": "Beru, Kiribati",
+      "credit": "Photograph credit: Wikimedia Commons — NASA (Public Domain)"
+    },
+    "sites": {
+      "kir-beru": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beru_Kiribati.jpg?width=1200",
+        "alt": "Beru atoll in the Gilbert Islands, Kiribati",
+        "caption": "Beru Atoll",
+        "credit": "Photograph credit: Wikimedia Commons — NASA (Public Domain)"
       },
-      "lva-kuldiga": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuldiga_Venta_Rapid.jpg?width=1280",
-        "alt": "A photograph of Old Kuldīga",
-        "caption": "Old Kuldīga",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "lva-gauja": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gauja_National_Park.jpg?width=1280",
-        "alt": "A photograph of Gauja National Park",
-        "caption": "Gauja National Park",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "kir-millennium": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Millennium_Island,_Kiribati.jpg?width=1200",
+        "alt": "Satellite view of Millennium Island lagoon and reefs in Kiribati",
+        "caption": "Millennium Island",
+        "credit": "Photograph credit: Wikimedia Commons — NASA Earth Observatory (Public Domain)"
+      }
+    }
+  },
+  "KNA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brimstone_Hill_Fortress,_Saint_Kitts.jpg?width=1200",
+      "alt": "Brimstone Hill Fortress on Saint Kitts",
+      "caption": "Brimstone Hill Fortress, Saint Kitts and Nevis",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "kna-basseterre": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Basseterre,_Saint_Kitts.jpg?width=1200",
+        "alt": "Basseterre in Saint Kitts and Nevis",
+        "caption": "Basseterre",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "LCA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pitons,_Saint_Lucia.jpg?width=1200",
+      "alt": "The Pitons in Saint Lucia",
+      "caption": "The Pitons, Saint Lucia",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "lca-soufriere": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Soufri%C3%A8re,_Saint_Lucia.jpg?width=1200",
+        "alt": "Soufrière in Saint Lucia",
+        "caption": "Soufrière",
+        "credit": "Photograph credit: Wikimedia Commons"
       }
     }
   },
@@ -903,58 +1149,30 @@
       }
     }
   },
-  "MLT": {
+  "LVA": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valletta_Grand_Harbour.jpg?width=1280",
-      "alt": "A photograph of Malta",
-      "caption": "Malta",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riga_Old_Town.jpg?width=1280",
+      "alt": "A photograph of Latvia",
+      "caption": "Latvia",
       "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
     },
     "sites": {
-      "mlt-valletta": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valletta_skyline.jpg?width=1280",
-        "alt": "A photograph of Valletta",
-        "caption": "Valletta",
+      "lva-riga": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riga_House_of_the_Blackheads.jpg?width=1280",
+        "alt": "A photograph of Historic Riga",
+        "caption": "Historic Riga",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "mlt-hypogeum": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypogeum_of_Ħal-Saflieni.jpg?width=1280",
-        "alt": "A photograph of Ħal Saflieni Hypogeum",
-        "caption": "Ħal Saflieni Hypogeum",
+      "lva-kuldiga": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuldiga_Venta_Rapid.jpg?width=1280",
+        "alt": "A photograph of Old Kuldīga",
+        "caption": "Old Kuldīga",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "mlt-hagar-qim": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ħaġar_Qim.jpg?width=1280",
-        "alt": "A photograph of Ħaġar Qim",
-        "caption": "Ħaġar Qim",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      }
-    }
-  },
-  "MDA": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Orhei.jpg?width=1280",
-      "alt": "A photograph of Moldova",
-      "caption": "Moldova",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-    },
-    "sites": {
-      "mda-old-orhei": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Orhei.jpg?width=1280",
-        "alt": "A photograph of Old Orhei",
-        "caption": "Old Orhei",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "mda-soroca": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Soroca_Fortress.jpg?width=1280",
-        "alt": "A photograph of Soroca Fortress",
-        "caption": "Soroca Fortress",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "mda-rudi": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudi_Geodetic_Arc.jpg?width=1280",
-        "alt": "A photograph of Rudi Struve Geodetic Point",
-        "caption": "Rudi Struve Geodetic Point",
+      "lva-gauja": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gauja_National_Park.jpg?width=1280",
+        "alt": "A photograph of Gauja National Park",
+        "caption": "Gauja National Park",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
@@ -987,59 +1205,69 @@
       }
     }
   },
-  "MNE": {
+  "MDA": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kotor_Bay.jpg?width=1280",
-      "alt": "A photograph of Montenegro",
-      "caption": "Montenegro",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Orhei.jpg?width=1280",
+      "alt": "A photograph of Moldova",
+      "caption": "Moldova",
       "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
     },
     "sites": {
-      "mne-kotor": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kotor_Old_Town.jpg?width=1280",
-        "alt": "A photograph of Kotor",
-        "caption": "Kotor",
+      "mda-old-orhei": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Orhei.jpg?width=1280",
+        "alt": "A photograph of Old Orhei",
+        "caption": "Old Orhei",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "mne-durmitor": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Durmitor_Black_Lake.jpg?width=1280",
-        "alt": "A photograph of Durmitor National Park",
-        "caption": "Durmitor National Park",
+      "mda-soroca": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Soroca_Fortress.jpg?width=1280",
+        "alt": "A photograph of Soroca Fortress",
+        "caption": "Soroca Fortress",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       },
-      "mne-cetinje": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cetinje_Monastery.jpg?width=1280",
-        "alt": "A photograph of Cetinje",
-        "caption": "Cetinje",
+      "mda-rudi": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudi_Geodetic_Arc.jpg?width=1280",
+        "alt": "A photograph of Rudi Struve Geodetic Point",
+        "caption": "Rudi Struve Geodetic Point",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
       }
     }
   },
-  "NLD": {
+  "MEX": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam_canals.jpg?width=1280",
-      "alt": "A photograph of Netherlands",
-      "caption": "Netherlands",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Teotihuac%C3%A1n-5973.JPG?width=1200",
+      "alt": "The Avenue of the Dead and the Pyramid of the Moon at Teotihuacán, Mexico",
+      "caption": "Teotihuacán, Mexico",
+      "credit": "Photograph credit: Wikimedia Commons — Ricardo David Sanchez"
     },
     "sites": {
-      "nld-kinderdijk": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinderdijk_windmills.jpg?width=1280",
-        "alt": "A photograph of Kinderdijk",
-        "caption": "Kinderdijk",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "mex-chichen-itza": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chichen_Itza_ruins_in_Mexico.jpg?width=1200",
+        "alt": "Chichén Itzá ruins in Mexico",
+        "caption": "Chichén Itzá",
+        "credit": "Photograph credit: Wikimedia Commons — John Romkey"
+      }
+    }
+  },
+  "MHL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Majuro_in_the_marshall_islands_(40325365).jpg?width=1200",
+      "alt": "Coastal view of Majuro in the Marshall Islands",
+      "caption": "Majuro, Marshall Islands",
+      "credit": "Photograph credit: Wikimedia Commons — Christopher Michel (CC BY 2.0)"
+    },
+    "sites": {
+      "mhl-majuro-coast": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Majuro_in_the_marshall_islands_(40325365).jpg?width=1200",
+        "alt": "Majuro atoll shoreline in the Marshall Islands",
+        "caption": "Majuro Atoll",
+        "credit": "Photograph credit: Wikimedia Commons — Christopher Michel (CC BY 2.0)"
       },
-      "nld-amsterdam": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam_canal_ring.jpg?width=1280",
-        "alt": "A photograph of Amsterdam Canal Ring",
-        "caption": "Amsterdam Canal Ring",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "nld-schroder": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rietveld_Schröderhuis.jpg?width=1280",
-        "alt": "A photograph of Rietveld Schröder House",
-        "caption": "Rietveld Schröder House",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "mhl-majuro-lagoon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Marshall_Islands_-_Majuro_-_Rusty.jpg?width=1200",
+        "alt": "Tropical waters and shore on Majuro, Marshall Islands",
+        "caption": "Majuro Lagoon",
+        "credit": "Photograph credit: Wikimedia Commons — Stefan Lins (CC BY 2.0)"
       }
     }
   },
@@ -1071,6 +1299,106 @@
       }
     }
   },
+  "MLT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valletta_Grand_Harbour.jpg?width=1280",
+      "alt": "A photograph of Malta",
+      "caption": "Malta",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mlt-valletta": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valletta_skyline.jpg?width=1280",
+        "alt": "A photograph of Valletta",
+        "caption": "Valletta",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mlt-hypogeum": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypogeum_of_Ħal-Saflieni.jpg?width=1280",
+        "alt": "A photograph of Ħal Saflieni Hypogeum",
+        "caption": "Ħal Saflieni Hypogeum",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mlt-hagar-qim": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ħaġar_Qim.jpg?width=1280",
+        "alt": "A photograph of Ħaġar Qim",
+        "caption": "Ħaġar Qim",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "MNE": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kotor_Bay.jpg?width=1280",
+      "alt": "A photograph of Montenegro",
+      "caption": "Montenegro",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "mne-kotor": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kotor_Old_Town.jpg?width=1280",
+        "alt": "A photograph of Kotor",
+        "caption": "Kotor",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mne-durmitor": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Durmitor_Black_Lake.jpg?width=1280",
+        "alt": "A photograph of Durmitor National Park",
+        "caption": "Durmitor National Park",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "mne-cetinje": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cetinje_Monastery.jpg?width=1280",
+        "alt": "A photograph of Cetinje",
+        "caption": "Cetinje",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NIC": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Granada,_Nicaragua.jpg?width=1200",
+      "alt": "Granada in Nicaragua",
+      "caption": "Granada, Nicaragua",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "nic-ometepe": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ometepe,_Nicaragua.jpg?width=1200",
+        "alt": "Ometepe Island in Nicaragua",
+        "caption": "Ometepe Island",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "NLD": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam_canals.jpg?width=1280",
+      "alt": "A photograph of Netherlands",
+      "caption": "Netherlands",
+      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+    },
+    "sites": {
+      "nld-kinderdijk": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinderdijk_windmills.jpg?width=1280",
+        "alt": "A photograph of Kinderdijk",
+        "caption": "Kinderdijk",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "nld-amsterdam": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam_canal_ring.jpg?width=1280",
+        "alt": "A photograph of Amsterdam Canal Ring",
+        "caption": "Amsterdam Canal Ring",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      },
+      "nld-schroder": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rietveld_Schröderhuis.jpg?width=1280",
+        "alt": "A photograph of Rietveld Schröder House",
+        "caption": "Rietveld Schröder House",
+        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
   "NOR": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geirangerfjord.jpg?width=1280",
@@ -1096,6 +1424,120 @@
         "alt": "A photograph of Geirangerfjord",
         "caption": "Geirangerfjord",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "NRU": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_east_of_Nauru.jpg?width=1200",
+      "alt": "Aerial view of the eastern coast of Nauru",
+      "caption": "Eastern Nauru",
+      "credit": "Photograph credit: Wikimedia Commons — Cedri© (CC BY-SA 2.0)"
+    },
+    "sites": {
+      "nru-east-coast": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_east_of_Nauru.jpg?width=1200",
+        "alt": "Aerial view of Nauru coastline near Anibare",
+        "caption": "East Coast & Anibare",
+        "credit": "Photograph credit: Wikimedia Commons — Cedri© (CC BY-SA 2.0)"
+      },
+      "nru-interior": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_Nauru.jpg?width=1200",
+        "alt": "Aerial view of limestone terrain on Nauru Island",
+        "caption": "Nauru Limestone Interior",
+        "credit": "Photograph credit: Wikimedia Commons — U.S. DOE ARM Program"
+      }
+    }
+  },
+  "NZL": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Cook_NZ.jpg?width=1200",
+      "alt": "Aoraki / Mount Cook near Lake Pukaki in New Zealand",
+      "caption": "Aoraki / Mount Cook, New Zealand",
+      "credit": "Photograph credit: Wikimedia Commons — Krzysztof Golik (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "nzl-mount-cook": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Cook_NZ.jpg?width=1200",
+        "alt": "Aoraki / Mount Cook from Peter's Lookout near Lake Pukaki",
+        "caption": "Aoraki / Mount Cook",
+        "credit": "Photograph credit: Wikimedia Commons — Krzysztof Golik (CC BY-SA 4.0)"
+      },
+      "nzl-rotorua": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geothermal_pools,_Rotorua,_New_Zealand-01.jpg?width=1200",
+        "alt": "Geothermal pool near Rotorua, New Zealand",
+        "caption": "Rotorua Geothermal Pools",
+        "credit": "Photograph credit: Wikimedia Commons — GeeCee75 (CC0)"
+      }
+    }
+  },
+  "PAN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Panama_Canal,_Miraflores_Locks.jpg?width=1200",
+      "alt": "Miraflores Locks on the Panama Canal",
+      "caption": "Panama Canal, Panama",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "pan-casco-viejo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Casco_Viejo,_Panama_City.jpg?width=1200",
+        "alt": "Casco Viejo in Panama City",
+        "caption": "Casco Viejo",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "PER": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Machu_Picchu,_Peru.jpg?width=1200",
+      "alt": "Machu Picchu in Peru",
+      "caption": "Machu Picchu, Peru",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "per-sacred-valley": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacred_Valley,_Peru.jpg?width=1200",
+        "alt": "Sacred Valley of the Incas in Peru",
+        "caption": "Sacred Valley",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "PLW": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Islands,_Palau.jpg?width=1200",
+      "alt": "Limestone Rock Islands surrounded by turquoise water in Palau",
+      "caption": "Rock Islands, Palau",
+      "credit": "Photograph credit: Wikimedia Commons — Charles J Sharp (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "plw-rock-islands": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Islands,_Palau.jpg?width=1200",
+        "alt": "Rock Islands in Palau",
+        "caption": "Rock Islands",
+        "credit": "Photograph credit: Wikimedia Commons — Charles J Sharp (CC BY-SA 4.0)"
+      },
+      "plw-lagoon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg?width=1200",
+        "alt": "Lagoon view of the Rock Islands in Palau",
+        "caption": "Rock Islands Lagoon",
+        "credit": "Photograph credit: Wikimedia Commons — Luka Peternel (CC BY-SA 4.0)"
+      }
+    }
+  },
+  "PNG": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Papua_New_Guinea_(5986599443).jpg?width=1200",
+      "alt": "Mountain highland landscape in Papua New Guinea",
+      "caption": "Highlands, Papua New Guinea",
+      "credit": "Photograph credit: Wikimedia Commons (CC BY)"
+    },
+    "sites": {
+      "png-highlands": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Papua_New_Guinea_(5986599443).jpg?width=1200",
+        "alt": "Highland mountain scenery in Papua New Guinea",
+        "caption": "Papua New Guinea Highlands",
+        "credit": "Photograph credit: Wikimedia Commons (CC BY)"
       }
     }
   },
@@ -1155,6 +1597,22 @@
       }
     }
   },
+  "PRY": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Asunci%C3%B3n,_Paraguay.jpg?width=1200",
+      "alt": "Asunción in Paraguay",
+      "caption": "Asunción, Paraguay",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "pry-trinidad-ruins": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1.jpg?width=1200",
+        "alt": "La Santísima Trinidad de Paraná Jesuit ruins in Paraguay",
+        "caption": "Jesuit Missions of Trinidad",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
   "ROU": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bran_Castle.jpg?width=1280",
@@ -1208,6 +1666,38 @@
         "alt": "A photograph of Lake Baikal",
         "caption": "Lake Baikal",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "SLB": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Visale,_Solomon_Islands.JPG?width=1200",
+      "alt": "View of Visale beach on Guadalcanal, Solomon Islands",
+      "caption": "Visale, Solomon Islands",
+      "credit": "Photograph credit: Wikimedia Commons — StewyOz (CC BY-SA 4.0)"
+    },
+    "sites": {
+      "slb-visale": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Visale,_Solomon_Islands.JPG?width=1200",
+        "alt": "Visale beach on Guadalcanal in the Solomon Islands",
+        "caption": "Visale Beach, Guadalcanal",
+        "credit": "Photograph credit: Wikimedia Commons — StewyOz (CC BY-SA 4.0)"
+      }
+    }
+  },
+  "SLV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Ana_Volcano,_El_Salvador.jpg?width=1200",
+      "alt": "Santa Ana Volcano in El Salvador",
+      "caption": "Santa Ana Volcano, El Salvador",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "slv-ruta-de-las-flores": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ataco,_El_Salvador.jpg?width=1200",
+        "alt": "Concepción de Ataco in El Salvador",
+        "caption": "Concepción de Ataco",
+        "credit": "Photograph credit: Wikimedia Commons"
       }
     }
   },
@@ -1267,6 +1757,22 @@
       }
     }
   },
+  "SUR": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paramaribo,_Suriname.jpg?width=1200",
+      "alt": "Paramaribo in Suriname",
+      "caption": "Paramaribo, Suriname",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "sur-brownsberg": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brownsberg,_Suriname.jpg?width=1200",
+        "alt": "Brownsberg Nature Park in Suriname",
+        "caption": "Brownsberg",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
   "SVK": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_Castle.jpg?width=1280",
@@ -1323,34 +1829,6 @@
       }
     }
   },
-  "ESP": {
-    "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia.jpg?width=1280",
-      "alt": "A photograph of Spain",
-      "caption": "Spain",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-    },
-    "sites": {
-      "esp-alhambra": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra_Granada.jpg?width=1280",
-        "alt": "A photograph of Alhambra and Generalife",
-        "caption": "Alhambra and Generalife",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "esp-cordoba": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mezquita_Córdoba.jpg?width=1280",
-        "alt": "A photograph of Historic Córdoba",
-        "caption": "Historic Córdoba",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "esp-sagrada": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia.jpg?width=1280",
-        "alt": "A photograph of Gaudí's Work at the Sagrada Família",
-        "caption": "Gaudí's Work at the Sagrada Família",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      }
-    }
-  },
   "SWE": {
     "hero": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stockholm_Gamla_Stan.jpg?width=1280",
@@ -1379,31 +1857,51 @@
       }
     }
   },
-  "CHE": {
+  "TON": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Matterhorn.jpg?width=1280",
-      "alt": "A photograph of Switzerland",
-      "caption": "Switzerland",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonga_banner_Beach_with_palms.jpg?width=1200",
+      "alt": "Palm-lined beach near Tongatapu, Tonga",
+      "caption": "Beach with palms, Tonga",
+      "credit": "Photograph credit: Wikimedia Commons — Haanofonua (CC BY-SA 3.0)"
     },
     "sites": {
-      "che-bern": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bern_Old_Town.jpg?width=1280",
-        "alt": "A photograph of Old Bern",
-        "caption": "Old Bern",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "che-st-gall": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbey_of_St_Gall.jpg?width=1280",
-        "alt": "A photograph of Abbey of St Gall",
-        "caption": "Abbey of St Gall",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "che-aletsch": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletsch_Glacier.jpg?width=1280",
-        "alt": "A photograph of Swiss Alps Jungfrau-Aletsch",
-        "caption": "Swiss Alps Jungfrau-Aletsch",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "ton-atata-beach": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonga_banner_Beach_with_palms.jpg?width=1200",
+        "alt": "Coastal beach and palms in Tonga",
+        "caption": "Tongan Coastline",
+        "credit": "Photograph credit: Wikimedia Commons — Haanofonua (CC BY-SA 3.0)"
+      }
+    }
+  },
+  "TTO": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maracas_Bay,_Trinidad.jpg?width=1200",
+      "alt": "Maracas Bay in Trinidad and Tobago",
+      "caption": "Maracas Bay, Trinidad and Tobago",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "tto-pigeon-point": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pigeon_Point,_Tobago.jpg?width=1200",
+        "alt": "Pigeon Point in Tobago",
+        "caption": "Pigeon Point",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "TUV": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll.JPG?width=1200",
+      "alt": "Funafuti atoll in Tuvalu",
+      "caption": "Funafuti Atoll, Tuvalu",
+      "credit": "Photograph credit: Wikimedia Commons — Gabriella Jacobi (CC BY-SA 3.0)"
+    },
+    "sites": {
+      "tuv-funafuti": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuvalu_Funafuti_Atoll.JPG?width=1200",
+        "alt": "View of Funafuti atoll in Tuvalu",
+        "caption": "Funafuti Atoll",
+        "credit": "Photograph credit: Wikimedia Commons — Gabriella Jacobi (CC BY-SA 3.0)"
       }
     }
   },
@@ -1435,31 +1933,35 @@
       }
     }
   },
-  "GBR": {
+  "URY": {
     "hero": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_Ben_London.jpg?width=1280",
-      "alt": "A photograph of United Kingdom",
-      "caption": "United Kingdom",
-      "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonia_del_Sacramento,_Uruguay.jpg?width=1200",
+      "alt": "Colonia del Sacramento in Uruguay",
+      "caption": "Colonia del Sacramento, Uruguay",
+      "credit": "Photograph credit: Wikimedia Commons"
     },
     "sites": {
-      "gbr-stonehenge": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge.jpg?width=1280",
-        "alt": "A photograph of Stonehenge",
-        "caption": "Stonehenge",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "gbr-bath": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Baths_Bath.jpg?width=1280",
-        "alt": "A photograph of Bath",
-        "caption": "Bath",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
-      },
-      "gbr-edinburgh": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh_Castle.jpg?width=1280",
-        "alt": "A photograph of Edinburgh Old and New Towns",
-        "caption": "Edinburgh Old and New Towns",
-        "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      "ury-montevideo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Montevideo,_Uruguay.jpg?width=1200",
+        "alt": "Montevideo waterfront in Uruguay",
+        "caption": "Montevideo",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "USA": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/USA_09983_Grand_Canyon_Luca_Galuzzi_2007.jpg?width=1200",
+      "alt": "The Grand Canyon, USA",
+      "caption": "Grand Canyon, USA",
+      "credit": "Photograph credit: Wikimedia Commons — Luca Galuzzi (CC BY-SA 2.5)"
+    },
+    "sites": {
+      "usa-grand-canyon": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Canyon,_Arizona,_USA.jpg?width=1200",
+        "alt": "Grand Canyon in Arizona, USA",
+        "caption": "Grand Canyon",
+        "credit": "Photograph credit: Wikimedia Commons — Pom'"
       }
     }
   },
@@ -1488,6 +1990,70 @@
         "alt": "A photograph of Vatican Gardens",
         "caption": "Vatican Gardens",
         "credit": "Photograph credit: Wikimedia Commons (see the file page for author and licence)"
+      }
+    }
+  },
+  "VCT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kingstown,_Saint_Vincent.jpg?width=1200",
+      "alt": "Kingstown in Saint Vincent and the Grenadines",
+      "caption": "Kingstown, Saint Vincent and the Grenadines",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "vct-tobaga-cays": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobago_Cays,_Saint_Vincent_and_the_Grenadines.jpg?width=1200",
+        "alt": "Tobago Cays in Saint Vincent and the Grenadines",
+        "caption": "Tobago Cays",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "VEN": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Angel_Falls,_Venezuela.jpg?width=1200",
+      "alt": "Angel Falls in Venezuela",
+      "caption": "Angel Falls, Venezuela",
+      "credit": "Photograph credit: Wikimedia Commons"
+    },
+    "sites": {
+      "ven-los-roques": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Los_Roques,_Venezuela.jpg?width=1200",
+        "alt": "Los Roques archipelago in Venezuela",
+        "caption": "Los Roques",
+        "credit": "Photograph credit: Wikimedia Commons"
+      }
+    }
+  },
+  "VUT": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vog_from_Vanuatu_volcanoes_(MODIS_2017-11-07).jpg?width=1200",
+      "alt": "Satellite view of volcanic activity over Vanuatu",
+      "caption": "Vanuatu volcanic plume",
+      "credit": "Photograph credit: Wikimedia Commons — NASA Aqua MODIS (Public Domain)"
+    },
+    "sites": {
+      "vut-volcanoes": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vog_from_Vanuatu_volcanoes_(MODIS_2017-11-07).jpg?width=1200",
+        "alt": "NASA satellite image showing volcanic emissions over Vanuatu",
+        "caption": "Vanuatu Volcanic Arc",
+        "credit": "Photograph credit: Wikimedia Commons — NASA Aqua MODIS (Public Domain)"
+      }
+    }
+  },
+  "WSM": {
+    "hero": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Samoa_beach_fale_2009.jpg?width=1200",
+      "alt": "Traditional beach fale beside the ocean in Samoa",
+      "caption": "Beach fale, Samoa",
+      "credit": "Photograph credit: Wikimedia Commons — Sarah Kelemen (CC BY 2.0)"
+    },
+    "sites": {
+      "wsm-beach-fale": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Samoa_beach_fale_2009.jpg?width=1200",
+        "alt": "Open-sided beach fale in Samoa",
+        "caption": "Samoan Beach Fale",
+        "credit": "Photograph credit: Wikimedia Commons — Sarah Kelemen (CC BY 2.0)"
       }
     }
   }

@@ -1,0 +1,40 @@
+{
+  "tagline": "First capital. Baroque churches. Three cultures, one city.",
+  "intro": "Explore Brazil through Salvador de Bahia, its first colonial capital, where European, African and Indigenous cultures met. These highlights are a starting point, rather than a complete account of Brazil's regions and peoples.",
+  "history": {
+    "title": "The first capital of Portuguese America",
+    "text": "Salvador de Bahia was founded in 1549 on a small peninsula between Todos os Santos Bay and the Atlantic on Brazil's north-east coast. It became the first capital of Portuguese America and remained so until 1763.",
+    "source": "https://whc.unesco.org/en/list/309/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A meeting of cultures",
+    "tradition": "Afro-Brazilian, Indigenous and European heritage",
+    "text": "Salvador de Bahia is one of the major points where European, African and American Indian cultures came together between the 16th and 18th centuries. The Church of Nosso Senhor do Bonfim is described as a symbol of the city's religious syncretism.",
+    "source": "https://artsandculture.google.com/story/historic-centre-of-salvador-de-bahia-brazil-unesco/PAVhywVNu8BXLg?hl=en",
+    "label": "Google Arts & Culture / UNESCO World Heritage"
+  },
+  "sites": [
+    {
+      "id": "bra-salvador-de-bahia",
+      "name": "Historic Centre of Salvador de Bahia",
+      "category": "History",
+      "text": "A colonial city centre on Brazil's north-east coast, known for its Baroque churches and the Pelourinho district.",
+      "lat": -12.9714,
+      "lng": -38.5124,
+      "source": "https://whc.unesco.org/en/list/309/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Historic Centre of Salvador de Bahia was inscribed on the UNESCO World Heritage List in 1985.",
+      "source": "https://artsandculture.google.com/story/historic-centre-of-salvador-de-bahia-brazil-unesco/PAVhywVNu8BXLg?hl=en",
+      "label": "Google Arts & Culture / UNESCO World Heritage"
+    },
+    {
+      "text": "From 1558, Salvador was the first slave market in the New World, and the city's heritage still carries echoes of that multicultural past.",
+      "source": "https://artsandculture.google.com/story/historic-centre-of-salvador-de-bahia-brazil-unesco/PAVhywVNu8BXLg?hl=en",
+      "label": "Google Arts & Culture / UNESCO World Heritage"
+    }
+  ]
+}

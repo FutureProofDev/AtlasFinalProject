@@ -1,0 +1,40 @@
+{
+  "tagline": "City of the gods. Pyramids of the sun and moon. Myths older than empires.",
+  "intro": "Explore Mexico through the ancient city of Teotihuacan and the creation story that later peoples told about it. This short guide pairs a documented place with a traditional narrative, keeping myth distinct from historical fact.",
+  "history": {
+    "title": "Teotihuacan enters the World Heritage record",
+    "text": "Teotihuacan lies about 50 km north-east of Mexico City and was built between the 1st and 7th centuries AD. UNESCO describes it as unique testimony to the pre-urban structures of ancient Mexico.",
+    "source": "https://whc.unesco.org/en/list/414/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "The Legend of the Fifth Sun",
+    "tradition": "Aztec (Mexica) tradition",
+    "text": "In the Aztec legend of the Fifth Sun, the gods gather at Teotihuacan to decide how to bring the sun to life and begin a new age. The story explains the Aztec view of creation and renewal. It is a myth, not a historical account.",
+    "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/legend-fifth-sun-mesoamerican-myth",
+    "label": "EBSCO Research Starters"
+  },
+  "sites": [
+    {
+      "id": "mex-teotihuacan",
+      "name": "Pre-Hispanic City of Teotihuacan",
+      "category": "History",
+      "text": "An ancient Mesoamerican city north-east of Mexico City, built between the 1st and 7th centuries AD.",
+      "lat": 19.6917,
+      "lng": -98.8417,
+      "source": "https://whc.unesco.org/en/list/414/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Pre-Hispanic City of Teotihuacan was inscribed on the UNESCO World Heritage List in 1987.",
+      "source": "https://whc.unesco.org/en/list/414/documents",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "In the Aztec legend of the Fifth Sun, the gods meet at Teotihuacan to discuss how to reanimate the sun.",
+      "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/legend-fifth-sun-mesoamerican-myth",
+      "label": "EBSCO Research Starters"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tagline": "Haida Gwaii. Standing poles. A village that remembers.",
+  "intro": "Explore Canada through SGang Gwaay, a Haida village site on the west coast. These highlights are a starting point, rather than a complete account of the many Indigenous and settler cultures of Canada.",
+  "history": {
+    "title": "A Haida village on Haida Gwaii",
+    "text": "SGang Gwaay (Ninstints) is the site of a village on a small island off the west coast of Haida Gwaii, formerly the Queen Charlotte Islands. The remains of houses, totem poles and mortuary poles show the art and way of life of the Haida people.",
+    "source": "https://whc.unesco.org/en/list/157/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Poles that stand watch",
+    "tradition": "Haida carving tradition",
+    "text": "Carved poles at SGang Gwaay show figures such as bears, eagles, ravens and thunderbirds, lining the beach in the Haida tradition of pole carving. The poles are living records of Haida art and heritage.",
+    "source": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/activ/villages-village",
+    "label": "Parks Canada"
+  },
+  "sites": [
+    {
+      "id": "can-sgang-gwaay",
+      "name": "SGang Gwaay",
+      "category": "Culture",
+      "text": "A Haida village site on a small island of Haida Gwaii, known for its weathered carved poles and house remains.",
+      "lat": 52.0958,
+      "lng": -131.2181,
+      "source": "https://whc.unesco.org/en/list/157/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "SGang Gwaay was designated a National Historic Site of Canada and inscribed on the UNESCO World Heritage List in 1981.",
+      "source": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/sgang-gwaay-ninstints/",
+      "label": "EBSCO Research Starters"
+    },
+    {
+      "text": "SGang Gwaay is managed in cooperation with the Haida Nation.",
+      "source": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/sgang-gwaay-ninstints/",
+      "label": "EBSCO Research Starters"
+    }
+  ]
+}

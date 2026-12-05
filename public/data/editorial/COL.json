@@ -1,0 +1,40 @@
+{
+  "tagline": "Walled city. Caribbean fortresses. A port on the old route of the West Indies.",
+  "intro": "Explore Colombia through Cartagena, a walled Caribbean port with the most extensive fortifications in South America. These highlights are a starting point, rather than a complete account of Colombia's regions and cultures.",
+  "history": {
+    "title": "A key port on the West Indies route",
+    "text": "Cartagena, together with Havana and San Juan, Puerto Rico, was an essential link in the route of the West Indies. UNESCO says it has the most extensive fortifications in South America, and the Committee inscribed it on the World Heritage List in 1984.",
+    "source": "https://whc.unesco.org/en/list/285/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "The walled city and Getsemaní",
+    "tradition": "Colonial Caribbean city life",
+    "text": "The narrow streets of the colonial walled city hold civil, religious and residential monuments. UNESCO describes Getsemaní as the popular quarter of the city.",
+    "source": "https://whc.unesco.org/en/list/285/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "col-cartagena",
+      "name": "Port, Fortresses and Group of Monuments, Cartagena",
+      "category": "History",
+      "text": "A colonial walled port city on Colombia's Caribbean coast, with extensive fortifications and historic monuments.",
+      "lat": 10.4167,
+      "lng": -75.5333,
+      "source": "https://whc.unesco.org/en/list/285/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Cartagena has the most extensive fortifications in South America.",
+      "source": "https://whc.unesco.org/en/list/285/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Cartagena was inscribed on the UNESCO World Heritage List in 1984.",
+      "source": "https://whc.unesco.org/ES/list/285",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
