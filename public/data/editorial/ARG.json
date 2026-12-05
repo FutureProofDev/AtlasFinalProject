@@ -1,0 +1,40 @@
+{
+  "tagline": "Painted mountains. An ancient trade road. Andean traditions that endure.",
+  "intro": "Explore Argentina through the Quebrada de Humahuaca, a mountain valley in the north-west shaped by thousands of years of travel and settlement. These highlights are a starting point, rather than a complete account of Argentina's regions and peoples.",
+  "history": {
+    "title": "A valley used as a trade route for 10,000 years",
+    "text": "The Quebrada de Humahuaca, in the Andes of north-west Argentina, has been used as an important trade route for the last 10,000 years. UNESCO says its position encouraged settlement, agriculture and trade, and it is part of the Inca road route that follows the Rio Grande.",
+    "source": "https://whc.unesco.org/en/list/1116/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Living traditions in a cultural landscape",
+    "tradition": "Andean living traditions",
+    "text": "UNESCO notes that the current population of the Quebrada de Humahuaca keeps its traditions within an outstanding cultural landscape. Indigenous settlements along the valley show its long role as a route for people.",
+    "source": "https://whc.unesco.org/document/217628",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "arg-quebrada-de-humahuaca",
+      "name": "Quebrada de Humahuaca",
+      "category": "Culture",
+      "text": "A long mountain valley in Jujuy Province, carved by the Rio Grande and used as a route for people for thousands of years.",
+      "lat": -23.1999,
+      "lng": -65.3489,
+      "source": "https://whc.unesco.org/en/list/1116/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The World Heritage Committee inscribed the Quebrada de Humahuaca on the World Heritage List in 2003, on cultural criteria (ii), (iv) and (v).",
+      "source": "https://whc.unesco.org/en/decisions/712",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "The valley has been used as an important trade route for the last 10,000 years.",
+      "source": "https://whc.unesco.org/en/list/1116/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}

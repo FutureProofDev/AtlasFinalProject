@@ -1,0 +1,40 @@
+{
+  "tagline": "Cliff dwellings. Canyon mesas. Ancestral Pueblo homes in stone.",
+  "intro": "Explore the United States through Mesa Verde, a landscape of ancestral Pueblo dwellings in south-west Colorado. These highlights are a starting point, rather than a complete account of the many peoples and places of the country.",
+  "history": {
+    "title": "Mesa Verde joins the first World Heritage list",
+    "text": "Ancestral Pueblo dwellings built from the 6th to the 12th century stand on the Mesa Verde plateau in south-west Colorado, at an altitude of more than 2,600 m. UNESCO inscribed Mesa Verde National Park in 1978.",
+    "source": "https://whc.unesco.org/en/list/27/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "Homes built under the cliffs",
+    "tradition": "Ancestral Pueblo building tradition",
+    "text": "Ancestral Pueblo people built stone dwellings beneath rock overhangs in the cliffs of Mesa Verde. Mesa Verde was inscribed on the World Heritage List as an outstanding example of Ancestral Puebloan culture.",
+    "source": "https://www.nps.gov/articles/000/mesa-verde-national-park-colorado.htm",
+    "label": "US National Park Service"
+  },
+  "sites": [
+    {
+      "id": "usa-mesa-verde",
+      "name": "Mesa Verde National Park",
+      "category": "History",
+      "text": "A plateau in south-west Colorado holding one of the largest concentrations of ancestral Pueblo dwellings.",
+      "lat": 37.2617,
+      "lng": -108.4618,
+      "source": "https://whc.unesco.org/en/list/27/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mesa Verde was part of the first group of World Heritage Sites, inscribed in 1978.",
+      "source": "https://www.nps.gov/meve/learn/management/worldheritage_meve.htm",
+      "label": "US National Park Service"
+    },
+    {
+      "text": "Mesa Verde became a national park in 1906.",
+      "source": "https://www.nps.gov/meve/learn/management/worldheritage_meve.htm",
+      "label": "US National Park Service"
+    }
+  ]
+}

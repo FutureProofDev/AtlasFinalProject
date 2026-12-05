@@ -1,0 +1,40 @@
+{
+  "tagline": "Temples above the canopy. A Maya city in the jungle. Kings recorded in stone.",
+  "intro": "Explore Guatemala through Tikal, one of the major sites of Maya civilisation, set in the rainforest of Petén. These highlights are a starting point, rather than a complete account of Guatemala's regions and peoples.",
+  "history": {
+    "title": "A Maya city in the heart of the jungle",
+    "text": "Tikal was inhabited from the 6th century BC to the 10th century AD. Its ceremonial centre has temples, palaces and public squares reached by ramps, and remains of dwellings are scattered through the surrounding countryside.",
+    "source": "https://whc.unesco.org/en/list/64/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "culture": {
+    "title": "A dynasty written in stone",
+    "tradition": "Maya dynastic record",
+    "text": "Tikal holds records that illustrate the historic, mythical and biographic data of its dynastic sequence. They span 1,161 years, from 292 BC to 869 AD, and register the lives of 33 rulers.",
+    "source": "https://whc.unesco.org/en/list/064/",
+    "label": "UNESCO World Heritage Centre"
+  },
+  "sites": [
+    {
+      "id": "gtm-tikal",
+      "name": "Tikal National Park",
+      "category": "History",
+      "text": "A major Maya archaeological complex in the forests of Petén, with temples, palaces, plazas and ball courts.",
+      "lat": 17.222,
+      "lng": -89.6237,
+      "source": "https://whc.unesco.org/en/list/64/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Tikal National Park was inscribed on the World Heritage List in 1979.",
+      "source": "https://whc.unesco.org/en/list/64/",
+      "label": "UNESCO World Heritage Centre"
+    },
+    {
+      "text": "Tikal National Park covers 57,600 hectares and is listed for both its natural and its cultural value.",
+      "source": "https://whc.unesco.org/en/list/064/",
+      "label": "UNESCO World Heritage Centre"
+    }
+  ]
+}
