@@ -3386,6 +3386,32 @@
       "credit": "Zorglub - CC BY-SA 3.0 (Wikimedia Commons)",
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kalandula_Falls_C.jpg"
+    },
+    "sites": {
+      "ago-landmark-1": {
+        "src": "assets/images/places/africa-gallery/ago-01-sao-miguel-fortress-luanda.jpg",
+        "alt": "View of Sao Miguel Fortress, Luanda in Angola.",
+        "caption": "Sao Miguel Fortress, Luanda",
+        "credit": "Photo: Erik Cleves Kristensen / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Luanda-SMiguelFort1.jpg"
+      },
+      "ago-landmark-2": {
+        "src": "assets/images/places/africa-gallery/ago-02-tundavala-gap.jpg",
+        "alt": "View of Tundavala Gap in Angola.",
+        "caption": "Tundavala Gap",
+        "credit": "Photo: SangeevP / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_Escarpment_banner_Tundavala_Gap.jpg"
+      },
+      "ago-landmark-3": {
+        "src": "assets/images/places/africa-gallery/ago-03-mbanza-kongo-historical-view-1668.webp",
+        "alt": "View of Mbanza Kongo, historical view (1668) in Angola.",
+        "caption": "Mbanza Kongo, historical view (1668)",
+        "credit": "Photo: JIBLAND2000 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mbanza_Kongo_(Kongo_capital)_in_1668,_also_known_as_Sao_Salvador..webp"
+      }
     }
   },
   "ATA": {
@@ -3406,6 +3432,32 @@
       "credit": "FRANCESCA ANSALONI - CC BY 2.0 (Wikimedia Commons)",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Burundi_-_Lake_Tanganyika_fisheries.jpg"
+    },
+    "sites": {
+      "bdi-landmark-1": {
+        "src": "assets/images/places/africa-gallery/bdi-01-gishora-drum-sanctuary.jpg",
+        "alt": "View of Gishora Drum Sanctuary in Burundi.",
+        "caption": "Gishora Drum Sanctuary",
+        "credit": "Photo: Kundabose / Wikimedia Commons (CC0)",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mumuryango.jpg"
+      },
+      "bdi-landmark-2": {
+        "src": "assets/images/places/africa-gallery/bdi-02-rusizi-national-park.jpg",
+        "alt": "View of Rusizi National Park in Burundi.",
+        "caption": "Rusizi National Park",
+        "credit": "Photo: Rodnib / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rivi%C3%A8re_Rusizi_dans_le_Parc_national_de_la_Rusizi.jpg"
+      },
+      "bdi-landmark-3": {
+        "src": "assets/images/places/africa-gallery/bdi-03-kibira-national-park.jpg",
+        "alt": "View of Kibira National Park in Burundi.",
+        "caption": "Kibira National Park",
+        "credit": "Photo: NZISABIRA Léopold / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kibira_National_Parc.jpg"
+      }
     }
   },
   "BEN": {
@@ -3416,6 +3468,32 @@
       "credit": "Joachim Huber - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Abomey_2006_1.jpg"
+    },
+    "sites": {
+      "ben-landmark-1": {
+        "src": "assets/images/places/africa-gallery/ben-01-ganvie-stilt-village.jpg",
+        "alt": "View of Ganvie stilt village in Benin.",
+        "caption": "Ganvie stilt village",
+        "credit": "Photo: Creator not identified / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Huizen_van_het_paalwoningendorp_Ganvie_TMnr_20007971.jpg"
+      },
+      "ben-landmark-2": {
+        "src": "assets/images/places/africa-gallery/ben-02-door-of-no-return-ouidah.jpg",
+        "alt": "View of Door of No Return, Ouidah in Benin.",
+        "caption": "Door of No Return, Ouidah",
+        "credit": "Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Door_of_No_Return_(22031005649).jpg"
+      },
+      "ben-landmark-3": {
+        "src": "assets/images/places/africa-gallery/ben-03-pendjari-national-park.jpg",
+        "alt": "View of Pendjari National Park in Benin.",
+        "caption": "Pendjari National Park",
+        "credit": "Photo: Farid AMADOU BAHLEMAN / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chamaeleo_senegalensis_autour_de_la_Pendjari_02.jpg"
+      }
     }
   },
   "BFA": {
@@ -3426,6 +3504,32 @@
       "credit": "Rik Schuiling / TropCrop-TCS - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg"
+    },
+    "sites": {
+      "bfa-landmark-1": {
+        "src": "assets/images/places/africa-gallery/bfa-01-sindou-peaks.jpg",
+        "alt": "View of Sindou Peaks in Burkina Faso.",
+        "caption": "Sindou Peaks",
+        "credit": "Photo: Rwhaun / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_Pics_de_Sindou,_Burkina_Faso.jpg"
+      },
+      "bfa-landmark-2": {
+        "src": "assets/images/places/africa-gallery/bfa-02-grand-mosque-bobo-dioulasso.jpg",
+        "alt": "View of Grand Mosque Bobo Dioulasso in Burkina Faso.",
+        "caption": "Grand Mosque Bobo Dioulasso",
+        "credit": "Photo: Jurgen / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bobo-Dioulasso_Mosque.jpg"
+      },
+      "bfa-landmark-3": {
+        "src": "assets/images/places/africa-gallery/bfa-03-tiebele-traditional-houses.jpg",
+        "alt": "View of Tiebele traditional houses in Burkina Faso.",
+        "caption": "Tiebele traditional houses",
+        "credit": "Photo: Alexander Leisser / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tiebele_village_in_Burkina_Faso_02.jpg"
+      }
     }
   },
   "BWA": {
@@ -3436,6 +3540,32 @@
       "credit": "Joachim Huber - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tsodilo_Hills,_Botswana.jpg"
+    },
+    "sites": {
+      "bwa-landmark-1": {
+        "src": "assets/images/places/africa-gallery/bwa-01-okavango-delta.jpg",
+        "alt": "View of Okavango Delta in Botswana.",
+        "caption": "Okavango Delta",
+        "credit": "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ant%C3%ADlopes_lechwes_(Kobus_leche),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_27.jpg"
+      },
+      "bwa-landmark-2": {
+        "src": "assets/images/places/africa-gallery/bwa-02-chobe-national-park.jpg",
+        "alt": "View of Chobe National Park in Botswana.",
+        "caption": "Chobe National Park",
+        "credit": "Photo: Christoph Strässler / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brown-hooded_Kingfisher,_Chobe_National_Park,_Botswana.jpg"
+      },
+      "bwa-landmark-3": {
+        "src": "assets/images/places/africa-gallery/bwa-03-makgadikgadi-pans.jpg",
+        "alt": "View of Makgadikgadi Pans in Botswana.",
+        "caption": "Makgadikgadi Pans",
+        "credit": "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata),_parque_nacional_Makgadikgadi_Pans,_Botsuana,_2018-07-30,_DD_02.jpg"
+      }
     }
   },
   "CAF": {
@@ -3446,6 +3576,32 @@
       "credit": "U.S. Fish and Wildlife Service Headquarters - Public domain (Wikimedia Commons)",
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:African_elephant,_Dzanga_Sangha,_Central_African_Republic_(18322370163).jpg"
+    },
+    "sites": {
+      "caf-landmark-1": {
+        "src": "assets/images/places/africa-gallery/caf-01-boali-falls.jpg",
+        "alt": "View of Boali Falls in Central African Republic.",
+        "caption": "Boali Falls",
+        "credit": "Photo: Kondotikodro / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chute_boali.jpg"
+      },
+      "caf-landmark-2": {
+        "src": "assets/images/places/africa-gallery/caf-02-dzanga-bai.jpg",
+        "alt": "View of Dzanga Bai in Central African Republic.",
+        "caption": "Dzanga Bai",
+        "credit": "Photo: JosepMGracia / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:African_buffalo_at_Dzanga_Bai,_Central_African_Republic.jpg"
+      },
+      "caf-landmark-3": {
+        "src": "assets/images/places/africa-gallery/caf-03-bangui-city-centre.jpg",
+        "alt": "View of Bangui city centre in Central African Republic.",
+        "caption": "Bangui city centre",
+        "credit": "Photo: Alllexxxis / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bangui_City_Centre.jpg"
+      }
     }
   },
   "CIV": {
@@ -3456,6 +3612,32 @@
       "credit": "Benoit Soubeyran - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:2021-08-10_Historic_Town_of_Grand-Bassam_by_Benoit_Soubeyran_10.jpg"
+    },
+    "sites": {
+      "civ-landmark-1": {
+        "src": "assets/images/places/africa-gallery/civ-01-basilica-of-our-lady-of-peace-yamoussoukro.jpg",
+        "alt": "View of Basilica of Our Lady of Peace Yamoussoukro in Cote d'Ivoire.",
+        "caption": "Basilica of Our Lady of Peace Yamoussoukro",
+        "credit": "Photo: Didierwiki / Wikimedia Commons (CC0)",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Basilique_notre_Dame_de_la_Paix_de_Yamoussoukro_(2).jpg"
+      },
+      "civ-landmark-2": {
+        "src": "assets/images/places/africa-gallery/civ-02-banco-national-park-forest.jpg",
+        "alt": "View of Banco National Park forest in Cote d'Ivoire.",
+        "caption": "Banco National Park forest",
+        "credit": "Photo: Emmanuel Grebo / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_du_banco_(_C%C3%B4te_d%27Ivoire_).jpg"
+      },
+      "civ-landmark-3": {
+        "src": "assets/images/places/africa-gallery/civ-03-comoe-national-park-ivory-coast.jpg",
+        "alt": "View of Comoe National Park Ivory Coast in Cote d'Ivoire.",
+        "caption": "Comoe National Park Ivory Coast",
+        "credit": "Photo: ETF89 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Comoe_Bushbuck.jpg"
+      }
     }
   },
   "CMR": {
@@ -3466,6 +3648,32 @@
       "credit": "Sonké, B.; Couvreur, T - CC BY 4.0 (Wikimedia Commons)",
       "license": "CC BY 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Amphimas_pterocarpoides_(Fabaceae)_in_the_Dja_Faunal_Reserve.jpg"
+    },
+    "sites": {
+      "cmr-landmark-1": {
+        "src": "assets/images/places/africa-gallery/cmr-01-mount-cameroon.jpg",
+        "alt": "View of Mount Cameroon in Cameroon.",
+        "caption": "Mount Cameroon",
+        "credit": "Photo: JayManSnaps / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon,_Buea_in_the_wee_hours_of_a_clear_morning.jpg"
+      },
+      "cmr-landmark-2": {
+        "src": "assets/images/places/africa-gallery/cmr-02-waza-national-park.jpg",
+        "alt": "View of Waza National Park in Cameroon.",
+        "caption": "Waza National Park",
+        "credit": "Photo: Adesolive / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_01.jpg"
+      },
+      "cmr-landmark-3": {
+        "src": "assets/images/places/africa-gallery/cmr-03-foumban-royal-palace.jpg",
+        "alt": "View of Foumban Royal Palace in Cameroon.",
+        "caption": "Foumban Royal Palace",
+        "credit": "Photo: Creator not identified / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamun_Sultan%27s_Palace_2.jpg"
+      }
     }
   },
   "COD": {
@@ -3476,6 +3684,32 @@
       "credit": "MONUSCO Photos - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lava_field_-_Virunga_National_Park_(21070215891).jpg"
+    },
+    "sites": {
+      "cod-landmark-1": {
+        "src": "assets/images/places/africa-gallery/cod-01-kahuzi-biega-national-park-drc.jpg",
+        "alt": "View of Kahuzi Biega National Park DRC in Democratic Republic of the Congo.",
+        "caption": "Kahuzi Biega National Park DRC",
+        "credit": "Photo: Cedrickarungu921 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_l%27interieur_du_parc_nationnal_de_kahuzi_biega_en_RDCongo.jpg"
+      },
+      "cod-landmark-2": {
+        "src": "assets/images/places/africa-gallery/cod-02-mount-nyiragongo-congo.jpg",
+        "alt": "View of Mount Nyiragongo Congo in Democratic Republic of the Congo.",
+        "caption": "Mount Nyiragongo Congo",
+        "credit": "Photo: MONUSCO / Neil Wetmore / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg"
+      },
+      "cod-landmark-3": {
+        "src": "assets/images/places/africa-gallery/cod-03-lola-ya-bonobo-sanctuary-kinshasa.jpg",
+        "alt": "View of Lola ya Bonobo sanctuary Kinshasa in Democratic Republic of the Congo.",
+        "caption": "Lola ya Bonobo sanctuary Kinshasa",
+        "credit": "Photo: Christina Bergey / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bonobo_(Pan_paniscus)_at_Lola_Ya_Bonobo_-_1.JPG"
+      }
     }
   },
   "COG": {
@@ -3486,6 +3720,32 @@
       "credit": "(c) John P Friel, some rights reserved (CC BY) - CC BY 4.0 (Wikimedia Commons)",
       "license": "CC BY 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg"
+    },
+    "sites": {
+      "cog-landmark-1": {
+        "src": "assets/images/places/africa-gallery/cog-01-diosso-gorge.jpg",
+        "alt": "View of Diosso Gorge in Republic of the Congo.",
+        "caption": "Diosso Gorge",
+        "credit": "Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Diosso_Gorge_(20196218901).jpg"
+      },
+      "cog-landmark-2": {
+        "src": "assets/images/places/africa-gallery/cog-02-odzala-kokoua-national-park.jpg",
+        "alt": "View of Odzala-Kokoua National Park in Republic of the Congo.",
+        "caption": "Odzala-Kokoua National Park",
+        "credit": "Photo: Matt Muir / Wikimedia Commons (CC BY 4.0)",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Odzala-Kokoua_NP_banner.jpg"
+      },
+      "cog-landmark-3": {
+        "src": "assets/images/places/africa-gallery/cog-03-basilica-of-saint-anne-brazzaville.jpg",
+        "alt": "View of Basilica of Saint Anne, Brazzaville in Republic of the Congo.",
+        "caption": "Basilica of Saint Anne, Brazzaville",
+        "credit": "Photo: Kani Beat / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Basilique_Sainte-anne.jpg"
+      }
     }
   },
   "COM": {
@@ -3496,6 +3756,32 @@
       "credit": "European Union, Copernicus Sentinel-2 imagery - Attribution required: Contains modified Copernicus Sentinel data 2024 (Wikimedia Commons)",
       "license": "Attribution required: Contains modified Copernicus Sentinel data 2024",
       "source": "https://commons.wikimedia.org/wiki/File:Grande_Comore,_the_Comoros_(Copernicus_2025-06-21).png"
+    },
+    "sites": {
+      "com-landmark-1": {
+        "src": "assets/images/places/africa-gallery/com-01-mount-karthala-crater.jpg",
+        "alt": "View of Mount Karthala crater in Comoros.",
+        "caption": "Mount Karthala crater",
+        "credit": "Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg"
+      },
+      "com-landmark-2": {
+        "src": "assets/images/places/africa-gallery/com-02-friday-mosque-moroni.jpg",
+        "alt": "View of Friday Mosque Moroni in Comoros.",
+        "caption": "Friday Mosque Moroni",
+        "credit": "Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancienne_Mosquee_du_Vendredi_(10886895544).jpg"
+      },
+      "com-landmark-3": {
+        "src": "assets/images/places/africa-gallery/com-03-moheli-marine-park.jpg",
+        "alt": "View of Moheli Marine Park in Comoros.",
+        "caption": "Moheli Marine Park",
+        "credit": "Photo: alKomor.com / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Moh%C3%A9li-Beach.jpg"
+      }
     }
   },
   "CPV": {
@@ -3506,6 +3792,32 @@
       "credit": "Cayambe - CC BY-SA 3.0 (Wikimedia Commons)",
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Santiago_Fort_Real_de_S_Filipe.jpg"
+    },
+    "sites": {
+      "cpv-landmark-1": {
+        "src": "assets/images/places/africa-gallery/cpv-01-pico-do-fogo.jpg",
+        "alt": "View of Pico do Fogo in Cape Verde.",
+        "caption": "Pico do Fogo",
+        "credit": "Photo: Cayambe / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Fogo_landscape_with_Pico_do_Fogo_road.jpg"
+      },
+      "cpv-landmark-2": {
+        "src": "assets/images/places/africa-gallery/cpv-02-pedra-de-lume-salt-crater.jpg",
+        "alt": "View of Pedra de Lume salt crater in Cape Verde.",
+        "caption": "Pedra de Lume salt crater",
+        "credit": "Photo: Daniel Åhs Karlsson / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Cape_Verde._Sal._Saltkratern_(1).JPEG"
+      },
+      "cpv-landmark-3": {
+        "src": "assets/images/places/africa-gallery/cpv-03-tarrafal-concentration-camp.jpg",
+        "alt": "View of Tarrafal concentration camp in Cape Verde.",
+        "caption": "Tarrafal concentration camp",
+        "credit": "Photo: Gagum / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarrafal_Concentration_Camp_-_Kitchen_entrance.jpg"
+      }
     }
   },
   "DJI": {
@@ -3516,6 +3828,32 @@
       "credit": "Benlilkon93 - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lac_assal_(cropped).JPG"
+    },
+    "sites": {
+      "dji-landmark-1": {
+        "src": "assets/images/places/africa-gallery/dji-01-lake-abbe.jpg",
+        "alt": "View of Lake Abbe in Djibouti.",
+        "caption": "Lake Abbe",
+        "credit": "Photo: Jbcombes / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Abbe-8.jpg"
+      },
+      "dji-landmark-2": {
+        "src": "assets/images/places/africa-gallery/dji-02-day-forest-national-park.jpg",
+        "alt": "View of Day Forest National Park in Djibouti.",
+        "caption": "Day Forest National Park",
+        "credit": "Photo: Skilla1st / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Airolaf_near_the_Day_Forest_National_Park.jpg"
+      },
+      "dji-landmark-3": {
+        "src": "assets/images/places/africa-gallery/dji-03-hamoudi-mosque.jpg",
+        "alt": "View of Hamoudi Mosque in Djibouti.",
+        "caption": "Hamoudi Mosque",
+        "credit": "Photo: Tyke / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Djibouti_mosque.JPG"
+      }
     }
   },
   "DZA": {
@@ -3526,6 +3864,32 @@
       "credit": "IssamBarhoumi - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_dieu_du_Sefar_02.jpg"
+    },
+    "sites": {
+      "dza-landmark-1": {
+        "src": "assets/images/places/africa-gallery/dza-01-roman-ruins-at-timgad.jpg",
+        "alt": "View of Roman ruins at Timgad in Algeria.",
+        "caption": "Roman ruins at Timgad",
+        "credit": "Photo: LBM1948 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ruinas_Timgad_3.jpg"
+      },
+      "dza-landmark-2": {
+        "src": "assets/images/places/africa-gallery/dza-02-roman-ruins-at-djemila.jpg",
+        "alt": "View of Roman ruins at Djemila in Algeria.",
+        "caption": "Roman ruins at Djemila",
+        "credit": "Photo: harmony lameche / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Djemila_-_Algeria_-_roman_ruins.jpg"
+      },
+      "dza-landmark-3": {
+        "src": "assets/images/places/africa-gallery/dza-03-m-zab-valley.jpg",
+        "alt": "View of M'Zab Valley in Algeria.",
+        "caption": "M'Zab Valley",
+        "credit": "Photo: Camille Gillet / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ghardaia_depuis_Melika.jpg"
+      }
     }
   },
   "EGY": {
@@ -3536,6 +3900,32 @@
       "credit": "Berthold Werner - CC BY 3.0 (Wikimedia Commons)",
       "license": "CC BY 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Saqqara_BW_5.jpg"
+    },
+    "sites": {
+      "egy-landmark-1": {
+        "src": "assets/images/places/africa-gallery/egy-01-pyramids-of-giza.jpg",
+        "alt": "View of Pyramids of Giza in Egypt.",
+        "caption": "Pyramids of Giza",
+        "credit": "Photo: Ricardo Liberato / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+      },
+      "egy-landmark-2": {
+        "src": "assets/images/places/africa-gallery/egy-02-abu-simbel-temples.jpg",
+        "alt": "View of Abu Simbel temples in Egypt.",
+        "caption": "Abu Simbel temples",
+        "credit": "Photo: Ввласенко / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Guardsman_of_Ramses._Abu_Simbel_temple,_Egypt.jpg"
+      },
+      "egy-landmark-3": {
+        "src": "assets/images/places/africa-gallery/egy-03-karnak-temple.jpg",
+        "alt": "View of Karnak Temple in Egypt.",
+        "caption": "Karnak Temple",
+        "credit": "Photo: Marc Ryckaert (MJJR) / Wikimedia Commons (CC BY 3.0)",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Karnak_Khonsu_Temple_R01.jpg"
+      }
     }
   },
   "ERI": {
@@ -3546,6 +3936,32 @@
       "credit": "Sailko - CC BY 3.0 (Wikimedia Commons)",
       "license": "CC BY 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Asmara_-_edificio_del_Ministero_del_Turismo.jpg"
+    },
+    "sites": {
+      "eri-landmark-1": {
+        "src": "assets/images/places/africa-gallery/eri-01-historic-centre-of-massawa.jpg",
+        "alt": "View of Historic centre of Massawa in Eritrea.",
+        "caption": "Historic centre of Massawa",
+        "credit": "Photo: Reinhard Dietrich / Wikimedia Commons (CC0)",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Historic_Center_Massawa_Panorama.JPG"
+      },
+      "eri-landmark-2": {
+        "src": "assets/images/places/africa-gallery/eri-02-dahlak-islands.jpg",
+        "alt": "View of Dahlak Islands in Eritrea.",
+        "caption": "Dahlak Islands",
+        "credit": "Photo: Amod Photography / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coral_reef_on_Dahlak_Island_(Eritrea),_Red_Sea.jpg"
+      },
+      "eri-landmark-3": {
+        "src": "assets/images/places/africa-gallery/eri-03-cinema-impero-asmara.jpg",
+        "alt": "View of Cinema Impero Asmara in Eritrea.",
+        "caption": "Cinema Impero Asmara",
+        "credit": "Photo: sailko / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Asmara,_cinema_impero,_01.JPG"
+      }
     }
   },
   "ETH": {
@@ -3556,6 +3972,32 @@
       "credit": "Adam Jones from Kelowna, BC, Canada - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Priest_Sits_outside_Northwestern_Cluster_of_Rock-Hewn_Churches_-_Lalibela_-_Ethiopia_(8730960585).jpg"
+    },
+    "sites": {
+      "eth-landmark-1": {
+        "src": "assets/images/places/africa-gallery/eth-01-aksum-obelisks.jpg",
+        "alt": "View of Aksum obelisks in Ethiopia.",
+        "caption": "Aksum obelisks",
+        "credit": "Photo: Michel Ravassard / Wikimedia Commons (CC BY-SA 3.0 igo)",
+        "license": "CC BY-SA 3.0 igo",
+        "source": "https://commons.wikimedia.org/wiki/File:Aksum-107549.jpg"
+      },
+      "eth-landmark-2": {
+        "src": "assets/images/places/africa-gallery/eth-02-simien-mountains-national-park.jpg",
+        "alt": "View of Simien Mountains National Park in Ethiopia.",
+        "caption": "Simien Mountains National Park",
+        "credit": "Photo: Leonard A. Floyd / Wikimedia Commons (CC0)",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gelada_Baboon,_Simien_Mountains_National_Park,_Ethiopian_Highlands_(32747669150).jpg"
+      },
+      "eth-landmark-3": {
+        "src": "assets/images/places/africa-gallery/eth-03-fasil-ghebbi-gondar.jpg",
+        "alt": "View of Fasil Ghebbi Gondar in Ethiopia.",
+        "caption": "Fasil Ghebbi Gondar",
+        "credit": "Photo: Adam Jones from Kelowna, BC, Canada / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Architecture_in_Royal_Enclosure_(Fasil_Ghebbi)_-_Gondar_-_Ethiopia_-_02_(8686408858).jpg"
+      }
     }
   },
   "GAB": {
@@ -3566,6 +4008,32 @@
       "credit": "FX - CC BY 2.0 (Wikimedia Commons)",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lop%C3%A9_National_Park_river_panorama.jpg"
+    },
+    "sites": {
+      "gab-landmark-1": {
+        "src": "assets/images/places/africa-gallery/gab-01-loango-national-park.jpg",
+        "alt": "View of Loango National Park in Gabon.",
+        "caption": "Loango National Park",
+        "credit": "Photo: Kurt Dundy at English Wikipedia / Wikimedia Commons (CC BY 3.0)",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gabon_Loango_National_Park_Elephant_with_GPS_tracker_fitted.jpeg"
+      },
+      "gab-landmark-2": {
+        "src": "assets/images/places/africa-gallery/gab-02-kongou-falls-ivindo.jpg",
+        "alt": "View of Kongou Falls Ivindo in Gabon.",
+        "caption": "Kongou Falls Ivindo",
+        "credit": "Photo: Lengai101 / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DIGITAL_CROSSING_-_KONGOU_03.jpg"
+      },
+      "gab-landmark-3": {
+        "src": "assets/images/places/africa-gallery/gab-03-forest-elephant-in-pongara-national-park.jpg",
+        "alt": "View of Forest elephant in Pongara National Park in Gabon.",
+        "caption": "Forest elephant in Pongara National Park",
+        "credit": "Photo: Nick Helme / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis_238804628.jpg"
+      }
     }
   },
   "GHA": {
@@ -3600,6 +4068,32 @@
       "credit": "Gnan MAMY - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Animal_Mont_Nimba.jpg"
+    },
+    "sites": {
+      "gin-landmark-1": {
+        "src": "assets/images/places/africa-gallery/gin-01-fouta-djallon-waterfalls.jpg",
+        "alt": "View of Fouta Djallon waterfalls in Guinea.",
+        "caption": "Fouta Djallon waterfalls",
+        "credit": "Photo: Maarten van der Bent / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chute_de_Ditinn_%C3%A0_Dalaba.jpg"
+      },
+      "gin-landmark-2": {
+        "src": "assets/images/places/africa-gallery/gin-02-grand-mosque-conakry.jpg",
+        "alt": "View of Grand Mosque Conakry in Guinea.",
+        "caption": "Grand Mosque Conakry",
+        "credit": "Photo: Thierno ismaël jallow / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%27%C3%A9tait_le_1%C3%A8re_jour_de_l%27ayde_elfitre_au_mosqu%C3%A9e_turque_de_koloma.jpg"
+      },
+      "gin-landmark-3": {
+        "src": "assets/images/places/africa-gallery/gin-03-roume-island-beach-iles-de-los.jpg",
+        "alt": "View of Roume Island beach, Iles de Los in Guinea.",
+        "caption": "Roume Island beach, Iles de Los",
+        "credit": "Photo: Flucco / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plage_de_Roume.jpg"
+      }
     }
   },
   "GMB": {
@@ -3610,6 +4104,32 @@
       "credit": "tjabeljan - CC BY 2.0 (Wikimedia Commons)",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:GambiaRoots038_(5418486730).jpg"
+    },
+    "sites": {
+      "gmb-landmark-1": {
+        "src": "assets/images/places/africa-gallery/gmb-01-wassu-stone-circles.jpg",
+        "alt": "View of Wassu stone circles in Gambia.",
+        "caption": "Wassu stone circles",
+        "credit": "Photo: uploader Atamari has eMail-contact with the photograph „sachara“ / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1014099-Wassu_stone_circles-The_Gambia.jpg"
+      },
+      "gmb-landmark-2": {
+        "src": "assets/images/places/africa-gallery/gmb-02-arch-22-banjul.jpg",
+        "alt": "View of Arch 22 Banjul in Gambia.",
+        "caption": "Arch 22 Banjul",
+        "credit": "Photo: Travel Local / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arch-banjul-gambia-SS_(48264046021).jpg"
+      },
+      "gmb-landmark-3": {
+        "src": "assets/images/places/africa-gallery/gmb-03-bijilo-forest-park.jpg",
+        "alt": "View of Bijilo Forest Park in Gambia.",
+        "caption": "Bijilo Forest Park",
+        "credit": "Photo: Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bijilo-Portrait-of-a-Callithrix-Monkey.jpg"
+      }
     }
   },
   "GNB": {
@@ -3620,6 +4140,32 @@
       "credit": "NASA Earth Observatory/Lauren Dauphin - Public domain (Wikimedia Commons)",
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:A_Tide-Fueled_Trove_of_Biodiversity_in_Guinea-Bissau_(1257016).jpg"
+    },
+    "sites": {
+      "gnb-landmark-1": {
+        "src": "assets/images/places/africa-gallery/gnb-01-hippopotamuses-in-orango-national-park.jpg",
+        "alt": "View of Hippopotamuses in Orango National Park in Guinea-Bissau.",
+        "caption": "Hippopotamuses in Orango National Park",
+        "credit": "Photo: Joehawkins / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lagoa_com_hipop%C3%B3tamos_01.jpg"
+      },
+      "gnb-landmark-2": {
+        "src": "assets/images/places/africa-gallery/gnb-02-ponta-lighthouse-bolama-island.jpg",
+        "alt": "View of Ponta lighthouse, Bolama Island in Guinea-Bissau.",
+        "caption": "Ponta lighthouse, Bolama Island",
+        "credit": "Photo: Arquivo Científico Tropical / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:ACTD003166_-_Farolim_Ponta_W._de_Bolama_-_visto_de_N..jpg"
+      },
+      "gnb-landmark-3": {
+        "src": "assets/images/places/africa-gallery/gnb-03-cacheu-fort.jpg",
+        "alt": "View of Cacheu fort in Guinea-Bissau.",
+        "caption": "Cacheu fort",
+        "credit": "Photo: (WT-en) Pis bus at English Wikivoyage / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Cacheu.jpg"
+      }
     }
   },
   "GNQ": {
@@ -3630,6 +4176,32 @@
       "credit": "Churlos - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lago_Bia%C3%B3.jpg"
+    },
+    "sites": {
+      "gnq-landmark-1": {
+        "src": "assets/images/places/africa-gallery/gnq-01-pico-basile.jpg",
+        "alt": "View of Pico Basile in Equatorial Guinea.",
+        "caption": "Pico Basile",
+        "credit": "Photo: Serge Moons / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pico_Basil%C3%A9.jpg"
+      },
+      "gnq-landmark-2": {
+        "src": "assets/images/places/africa-gallery/gnq-02-moka-lakes-bioko.jpg",
+        "alt": "View of Moka lakes Bioko in Equatorial Guinea.",
+        "caption": "Moka lakes Bioko",
+        "credit": "Photo: Francesca Calisti / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Biao.jpg"
+      },
+      "gnq-landmark-3": {
+        "src": "assets/images/places/africa-gallery/gnq-03-malabo-cathedral.jpg",
+        "alt": "View of Malabo Cathedral in Equatorial Guinea.",
+        "caption": "Malabo Cathedral",
+        "credit": "Photo: Denis Barthel / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KathedraleMalaboInnen2.jpg"
+      }
     }
   },
   "KEN": {
@@ -3640,6 +4212,32 @@
       "credit": "Victor Ochieng from London, United Kingdom - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kaya-skog.jpg"
+    },
+    "sites": {
+      "ken-landmark-1": {
+        "src": "assets/images/places/africa-gallery/ken-01-maasai-mara-national-reserve.jpg",
+        "alt": "View of Maasai Mara National Reserve in Kenya.",
+        "caption": "Maasai Mara National Reserve",
+        "credit": "Photo: Nina R from Africa / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maasai_Mara_National_Reserve,_Kenya_(53335938670).jpg"
+      },
+      "ken-landmark-2": {
+        "src": "assets/images/places/africa-gallery/ken-02-mount-kenya.jpg",
+        "alt": "View of Mount Kenya in Kenya.",
+        "caption": "Mount Kenya",
+        "credit": "Photo: John Mynaar / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MOUNT_KENYA_IN_THE_MORNING_01.jpg"
+      },
+      "ken-landmark-3": {
+        "src": "assets/images/places/africa-gallery/ken-03-historic-streets-of-lamu.jpg",
+        "alt": "View of Historic streets of Lamu in Kenya.",
+        "caption": "Historic streets of Lamu",
+        "credit": "Photo: Huseinali22 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lamu_old_street.jpg"
+      }
     }
   },
   "LBR": {
@@ -3650,6 +4248,32 @@
       "credit": "Fred van der Kraaij - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_021_-_Providence_Island_in_the_Mesurado_river_-_Monrovia,_Mamba_Point,_Montserrado,_Liberia,_1975.tif"
+    },
+    "sites": {
+      "lbr-landmark-1": {
+        "src": "assets/images/places/africa-gallery/lbr-01-robertsport-beach.jpg",
+        "alt": "View of Robertsport Beach in Liberia.",
+        "caption": "Robertsport Beach",
+        "credit": "Photo: Bethel. Anthony Chisom / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robertsport_Beach,_Cape_Mount_County.jpg"
+      },
+      "lbr-landmark-2": {
+        "src": "assets/images/places/africa-gallery/lbr-02-capitol-building-monrovia.jpg",
+        "alt": "View of Capitol Building Monrovia in Liberia.",
+        "caption": "Capitol Building Monrovia",
+        "credit": "Photo: U.S. Embassy Monrovia, Liberia / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ambassador_Mark_Toner_meets_Speaker_J._Fonati_Koffa_at_the_Capitol_Building_in_Monrovia.jpg"
+      },
+      "lbr-landmark-3": {
+        "src": "assets/images/places/africa-gallery/lbr-03-providence-island-in-mesurado-lagoon-historic-view.jpg",
+        "alt": "View of Providence Island in Mesurado Lagoon (historic view) in Liberia.",
+        "caption": "Providence Island in Mesurado Lagoon (historic view)",
+        "credit": "Photo: Johnston, Harry Hamilton, Sir, 1858-1927; Royal Geographical Society (Great Britain) / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:JOHNSTON(1907)_Providence_Island_in_Mesurado_Lagoon.jpg"
+      }
     }
   },
   "LBY": {
@@ -3660,6 +4284,32 @@
       "credit": "Ali tanumah - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,3.jpg"
+    },
+    "sites": {
+      "lby-landmark-1": {
+        "src": "assets/images/places/africa-gallery/lby-01-sabratha-ruins.jpg",
+        "alt": "View of Sabratha ruins in Libya.",
+        "caption": "Sabratha ruins",
+        "credit": "Photo: Rortie / Wikimedia Commons (CC BY 4.0)",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancient_Ruins_of_Sabratha,_Libya.jpg"
+      },
+      "lby-landmark-2": {
+        "src": "assets/images/places/africa-gallery/lby-02-ghadames-old-town.jpg",
+        "alt": "View of Ghadames old town in Libya.",
+        "caption": "Ghadames old town",
+        "credit": "Photo: Franzfoto / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ghadames_-_Altstadt,_Thermalquelle.jpg"
+      },
+      "lby-landmark-3": {
+        "src": "assets/images/places/africa-gallery/lby-03-cyrene-ruins.jpg",
+        "alt": "View of Cyrene ruins in Libya.",
+        "caption": "Cyrene ruins",
+        "credit": "Photo: Alkhnsaa / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancient_Glory_of_Cyrene-libya.jpg"
+      }
     }
   },
   "LSO": {
@@ -3670,6 +4320,32 @@
       "credit": "Tim Sandell - CC BY-SA 3.0 (Wikimedia Commons)",
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lesotho_maletsunyane_falls.jpg"
+    },
+    "sites": {
+      "lso-landmark-1": {
+        "src": "assets/images/places/africa-gallery/lso-01-thaba-bosiu.jpg",
+        "alt": "View of Thaba Bosiu in Lesotho.",
+        "caption": "Thaba Bosiu",
+        "credit": "Photo: Marduk / Wikimedia Commons (CC0)",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:685_Thaba_Bosiu.jpg"
+      },
+      "lso-landmark-2": {
+        "src": "assets/images/places/africa-gallery/lso-02-katse-dam.jpg",
+        "alt": "View of Katse Dam in Lesotho.",
+        "caption": "Katse Dam",
+        "credit": "Photo: Graham Maclachlan / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_Katse_Dam_-_panoramio.jpg"
+      },
+      "lso-landmark-3": {
+        "src": "assets/images/places/africa-gallery/lso-03-sehlabathebe-national-park.jpg",
+        "alt": "View of Sehlabathebe National Park in Lesotho.",
+        "caption": "Sehlabathebe National Park",
+        "credit": "Photo: Graham Maclachlan / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Early_Morning_view_from_Sehlabathebe_House_-_panoramio.jpg"
+      }
     }
   },
   "MAR": {
@@ -3680,6 +4356,32 @@
       "credit": "Adam Jones, Ph.D. - CC BY-SA 3.0 (Wikimedia Commons)",
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Construction_Workers_and_Architecture_-_Medina_(Old_City)_-_Fez_-_Morocco.jpg"
+    },
+    "sites": {
+      "mar-landmark-1": {
+        "src": "assets/images/places/africa-gallery/mar-01-hassan-ii-mosque-casablanca.jpg",
+        "alt": "View of Hassan II Mosque Casablanca in Morocco.",
+        "caption": "Hassan II Mosque Casablanca",
+        "credit": "Photo: Werner100359 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hassan_II._Moschee_11.jpg"
+      },
+      "mar-landmark-2": {
+        "src": "assets/images/places/africa-gallery/mar-02-ait-benhaddou.jpg",
+        "alt": "View of Ait Benhaddou in Morocco.",
+        "caption": "Ait Benhaddou",
+        "credit": "Photo: C messier / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg"
+      },
+      "mar-landmark-3": {
+        "src": "assets/images/places/africa-gallery/mar-03-chefchaouen.jpg",
+        "alt": "View of Chefchaouen in Morocco.",
+        "caption": "Chefchaouen",
+        "credit": "Photo: Fbrandao.1963 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg"
+      }
     }
   },
   "MDG": {
@@ -3690,6 +4392,32 @@
       "credit": "Cactus0625 - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Andamozavaky,_Tsingy_de_Bemaraha,_Madagascar.jpg"
+    },
+    "sites": {
+      "mdg-landmark-1": {
+        "src": "assets/images/places/africa-gallery/mdg-01-avenue-of-the-baobabs.jpg",
+        "alt": "View of Avenue of the Baobabs in Madagascar.",
+        "caption": "Avenue of the Baobabs",
+        "credit": "Photo: Bernard DUPONT from FRANCE / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%22_Avenue_of_the_Baobabs_%22_(Adansonia_grandidieri)_(9576865450).jpg"
+      },
+      "mdg-landmark-2": {
+        "src": "assets/images/places/africa-gallery/mdg-02-ranomafana-national-park.jpg",
+        "alt": "View of Ranomafana National Park in Madagascar.",
+        "caption": "Ranomafana National Park",
+        "credit": "Photo: Frank Vassen from Brussels, Belgium / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atelornis_pittoides,_Ranomafana_NP,_Madagascar_1.jpg"
+      },
+      "mdg-landmark-3": {
+        "src": "assets/images/places/africa-gallery/mdg-03-isalo-national-park.jpg",
+        "alt": "View of Isalo National Park in Madagascar.",
+        "caption": "Isalo National Park",
+        "credit": "Photo: Antony Stanley from Gloucester, UK / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boab_Tree,_Isalo_National_Park_(3955537200).jpg"
+      }
     }
   },
   "MLI": {
@@ -3700,6 +4428,32 @@
       "credit": "upyernoz - CC BY 2.0 (Wikimedia Commons)",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Djinguereber_Mosque,_Timbuktu.jpg"
+    },
+    "sites": {
+      "mli-landmark-1": {
+        "src": "assets/images/places/africa-gallery/mli-01-great-mosque-of-djenne.jpg",
+        "alt": "View of Great Mosque of Djenne in Mali.",
+        "caption": "Great Mosque of Djenne",
+        "credit": "Photo: Ralf Steinberger from Northern Italy and Berlin / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Annual_repair_of_the_world%27s_largest_mud_brick_building_the_Great_Mosque_of_Djenn%C3%A9_in_Mali._(32088227574).jpg"
+      },
+      "mli-landmark-2": {
+        "src": "assets/images/places/africa-gallery/mli-02-tomb-of-askia-gao.jpg",
+        "alt": "View of Tomb of Askia Gao in Mali.",
+        "caption": "Tomb of Askia Gao",
+        "credit": "Photo: Alexis Amarante / Wikimedia Commons (CC0)",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:2014.11.29_-_Tombeau_des_Askia.jpg"
+      },
+      "mli-landmark-3": {
+        "src": "assets/images/places/africa-gallery/mli-03-bandiagara-escarpment-dogon.jpg",
+        "alt": "View of Bandiagara Escarpment Dogon in Mali.",
+        "caption": "Bandiagara Escarpment Dogon",
+        "credit": "Photo: Ferdinand Reus from Arnhem, the Netherlands / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandiagara_escarpment_1.jpg"
+      }
     }
   },
   "MOZ": {
@@ -3710,6 +4464,32 @@
       "credit": "Cornelius Kibelka from Berlin, Germany - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:23_Moschee_auf_der_Ilha_de_Mo%C3%A7ambique_Mosque_on_Ilha_de_Mo%C3%A7ambique_(36259242923).jpg"
+    },
+    "sites": {
+      "moz-landmark-1": {
+        "src": "assets/images/places/africa-gallery/moz-01-aloe-flower-in-gorongosa-national-park.jpg",
+        "alt": "View of Aloe flower in Gorongosa National Park in Mozambique.",
+        "caption": "Aloe flower in Gorongosa National Park",
+        "credit": "Photo: Judy Gallagher / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aloe_flower,_Gorongosa_National_Park,_Mozambique_(41782586264).jpg"
+      },
+      "moz-landmark-2": {
+        "src": "assets/images/places/africa-gallery/moz-02-bazaruto-island-east-coast.jpg",
+        "alt": "View of Bazaruto Island east coast in Mozambique.",
+        "caption": "Bazaruto Island east coast",
+        "credit": "Photo: Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bazaruto-Island-East-Coast-From-South.jpg"
+      },
+      "moz-landmark-3": {
+        "src": "assets/images/places/africa-gallery/moz-03-maputo-railway-station.jpg",
+        "alt": "View of Maputo railway station in Mozambique.",
+        "caption": "Maputo railway station",
+        "credit": "Photo: Dumplestilskin at English Wikipedia / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Caminhos_de_Ferro_de_Mocambique,_Railway_Station_in_Maputo,_Mozambique.jpg"
+      }
     }
   },
   "MRT": {
@@ -3720,6 +4500,32 @@
       "credit": "Creator not identified - CC BY-SA 3.0 (Wikimedia Commons)",
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Chinguetti_mosquee.jpg"
+    },
+    "sites": {
+      "mrt-landmark-1": {
+        "src": "assets/images/places/africa-gallery/mrt-01-richat-structure.jpg",
+        "alt": "View of Richat Structure in Mauritania.",
+        "caption": "Richat Structure",
+        "credit": "Photo: European Space Agency / Wikimedia Commons (Attribution required: Contains modified Copernicus Sentinel data 2025)",
+        "license": "Attribution required: Contains modified Copernicus Sentinel data 2025",
+        "source": "https://commons.wikimedia.org/wiki/File:Earth_from_Space-_Eye_of_the_Sahara_ESA515004_-_The_Richat_Structure_in_Mauritania.jpg"
+      },
+      "mrt-landmark-2": {
+        "src": "assets/images/places/africa-gallery/mrt-02-ouadane-old-town.jpg",
+        "alt": "View of Ouadane old town in Mauritania.",
+        "caption": "Ouadane old town",
+        "credit": "Photo: LBM1948 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mauritania,_panor%C3%A1micas_(1997)_02.jpg"
+      },
+      "mrt-landmark-3": {
+        "src": "assets/images/places/africa-gallery/mrt-03-banc-darguin-national-park.jpg",
+        "alt": "View of Banc dArguin National Park in Mauritania.",
+        "caption": "Banc dArguin National Park",
+        "credit": "Photo: NASA Earth Observatory / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bancdarguin_oli_2019362.jpg"
+      }
     }
   },
   "MUS": {
@@ -3730,6 +4536,32 @@
       "credit": "Suyash Dwivedi - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Aapravasi_Ghat_Museum,_Mauritius_(10).jpg"
+    },
+    "sites": {
+      "mus-landmark-1": {
+        "src": "assets/images/places/africa-gallery/mus-01-le-morne-brabant.jpg",
+        "alt": "View of Le Morne Brabant in Mauritius.",
+        "caption": "Le Morne Brabant",
+        "credit": "Photo: \"dronepicr\" / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_southwest_of_Mauritius_(53698214005).jpg"
+      },
+      "mus-landmark-2": {
+        "src": "assets/images/places/africa-gallery/mus-02-chamarel-seven-coloured-earth.jpg",
+        "alt": "View of Chamarel Seven Coloured Earth in Mauritius.",
+        "caption": "Chamarel Seven Coloured Earth",
+        "credit": "Photo: CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mauritius_Seven-Coloured-Earths-01.jpg"
+      },
+      "mus-landmark-3": {
+        "src": "assets/images/places/africa-gallery/mus-03-black-river-gorges-national-park.jpg",
+        "alt": "View of Black River Gorges National Park in Mauritius.",
+        "caption": "Black River Gorges National Park",
+        "credit": "Photo: Mauritiustrip / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:BlackRiverGorges.jpg"
+      }
     }
   },
   "MWI": {
@@ -3740,6 +4572,32 @@
       "credit": "Joachim Huber from Switzerland - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498435659).jpg"
+    },
+    "sites": {
+      "mwi-landmark-1": {
+        "src": "assets/images/places/africa-gallery/mwi-01-chongoni-rock-art.jpg",
+        "alt": "View of Chongoni rock art in Malawi.",
+        "caption": "Chongoni rock art",
+        "credit": "Photo: Lazare Eloundou Assomo / Wikimedia Commons (CC BY-SA 3.0 igo)",
+        "license": "CC BY-SA 3.0 igo",
+        "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110124.jpg"
+      },
+      "mwi-landmark-2": {
+        "src": "assets/images/places/africa-gallery/mwi-02-elephants-in-liwonde-national-park.jpg",
+        "alt": "View of Elephants in Liwonde National Park in Malawi.",
+        "caption": "Elephants in Liwonde National Park",
+        "credit": "Photo: Brian Dell / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephants_in_Liwonde_National_Park.JPG"
+      },
+      "mwi-landmark-3": {
+        "src": "assets/images/places/africa-gallery/mwi-03-zomba-plateau.jpg",
+        "alt": "View of Zomba Plateau in Malawi.",
+        "caption": "Zomba Plateau",
+        "credit": "Photo: Felefuchs / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mulunguzi_dam_on_Zomba_Plateau.jpg"
+      }
     }
   },
   "NAM": {
@@ -3750,6 +4608,32 @@
       "credit": "Sonse - CC BY 2.0 (Wikimedia Commons)",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Animal_Rock_Engravings_by_Bushmen_(23908707618).jpg"
+    },
+    "sites": {
+      "nam-landmark-1": {
+        "src": "assets/images/places/africa-gallery/nam-01-sossusvlei.jpg",
+        "alt": "View of Sossusvlei in Namibia.",
+        "caption": "Sossusvlei",
+        "credit": "Photo: Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg"
+      },
+      "nam-landmark-2": {
+        "src": "assets/images/places/africa-gallery/nam-02-etosha-national-park.jpg",
+        "alt": "View of Etosha National Park in Namibia.",
+        "caption": "Etosha National Park",
+        "credit": "Photo: Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:150_Purple_roller_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+      },
+      "nam-landmark-3": {
+        "src": "assets/images/places/africa-gallery/nam-03-fish-river-canyon.jpg",
+        "alt": "View of Fish River Canyon in Namibia.",
+        "caption": "Fish River Canyon",
+        "credit": "Photo: Bries / Wikimedia Commons (CC BY-SA 2.5)",
+        "license": "CC BY-SA 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Fish-River-Canyon-1.jpg"
+      }
     }
   },
   "NER": {
@@ -3760,6 +4644,32 @@
       "credit": "Silimane Djibril - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:A_camp_of_touaregs_breeders_in_the_desert_of_Niger.jpg"
+    },
+    "sites": {
+      "ner-landmark-1": {
+        "src": "assets/images/places/africa-gallery/ner-01-agadez-mosque.jpg",
+        "alt": "View of Agadez Mosque in Niger.",
+        "caption": "Agadez Mosque",
+        "credit": "Photo: Dan Lundberg / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1997_277-9A_Agadez_mosque_cropped.jpg"
+      },
+      "ner-landmark-2": {
+        "src": "assets/images/places/africa-gallery/ner-02-air-mountains.jpg",
+        "alt": "View of Air Mountains in Niger.",
+        "caption": "Air Mountains",
+        "credit": "Photo: Phuong Tran /Voice of America / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Abandoned_village_Air_Mountains_Niger_2008.jpg"
+      },
+      "ner-landmark-3": {
+        "src": "assets/images/places/africa-gallery/ner-03-w-national-park.jpg",
+        "alt": "View of W National Park in Niger.",
+        "caption": "W National Park",
+        "credit": "Photo: Júlio Reis (User:Tintazul) / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bends_in_the_River_Niger_which_give_W_National_Park_its_distinctive_name.jpg"
+      }
     }
   },
   "NGA": {
@@ -3770,6 +4680,32 @@
       "credit": "Culture Hero - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ancient_storage_at_Sukur_Cultural_Landscape.jpg"
+    },
+    "sites": {
+      "nga-landmark-1": {
+        "src": "assets/images/places/africa-gallery/nga-01-osun-osogbo-sacred-grove.jpg",
+        "alt": "View of Osun Osogbo Sacred Grove in Nigeria.",
+        "caption": "Osun Osogbo Sacred Grove",
+        "credit": "Photo: Cheeka 2.0 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:First_palace_of_the_king_osogbo_at_the_osun-osogbo_sacred_grove.jpg"
+      },
+      "nga-landmark-2": {
+        "src": "assets/images/places/africa-gallery/nga-02-zuma-rock.jpg",
+        "alt": "View of Zuma Rock in Nigeria.",
+        "caption": "Zuma Rock",
+        "credit": "Photo: Fatima / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_incredible_rock._Zuma_Rock.jpg"
+      },
+      "nga-landmark-3": {
+        "src": "assets/images/places/africa-gallery/nga-03-kano-city-walls.jpg",
+        "alt": "View of Kano city walls in Nigeria.",
+        "caption": "Kano city walls",
+        "credit": "Photo: Solasly / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_part_of_the_Kano_City_Wall_from_Medieval_times.jpg"
+      }
     }
   },
   "RWA": {
@@ -3780,6 +4716,32 @@
       "credit": "travelmag.com - CC BY 2.0 (Wikimedia Commons)",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:A_chimpanzee_nest_in_Nyungwe_National_Park,_Rwanda.jpg"
+    },
+    "sites": {
+      "rwa-landmark-1": {
+        "src": "assets/images/places/africa-gallery/rwa-01-mount-sabyinyo-in-volcanoes-national-park.jpg",
+        "alt": "View of Mount Sabyinyo in Volcanoes National Park in Rwanda.",
+        "caption": "Mount Sabyinyo in Volcanoes National Park",
+        "credit": "Photo: Maxime Ishmax / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sabyinyo_volcanoe_view_from_Kinigi_sector,_Musanze_district,_Rwanda.jpg"
+      },
+      "rwa-landmark-2": {
+        "src": "assets/images/places/africa-gallery/rwa-02-lake-kivu-near-kibuye.png",
+        "alt": "View of Lake Kivu near Kibuye in Rwanda.",
+        "caption": "Lake Kivu near Kibuye",
+        "credit": "Photo: Score Beethoven / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Environs_de_Kibuye.png"
+      },
+      "rwa-landmark-3": {
+        "src": "assets/images/places/africa-gallery/rwa-03-kigali-genocide-memorial.jpg",
+        "alt": "View of Kigali Genocide Memorial in Rwanda.",
+        "caption": "Kigali Genocide Memorial",
+        "credit": "Photo: Jenny Paul / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gravesite_at_the_Genocide_Memorial_in_Kigali.jpg"
+      }
     }
   },
   "SDN": {
@@ -3790,6 +4752,32 @@
       "credit": "LassiHU - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Gebel_Barkal.jpg"
+    },
+    "sites": {
+      "sdn-landmark-1": {
+        "src": "assets/images/places/africa-gallery/sdn-01-meroe-pyramids.png",
+        "alt": "View of Meroe pyramids in Sudan.",
+        "caption": "Meroe pyramids",
+        "credit": "Photo: Ola.m tbe / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_wonderful_picture_of_the_pyramids_of_Meroe_in_Sudan.png"
+      },
+      "sdn-landmark-2": {
+        "src": "assets/images/places/africa-gallery/sdn-02-nuri-pyramids.jpg",
+        "alt": "View of Nuri pyramids in Sudan.",
+        "caption": "Nuri pyramids",
+        "credit": "Photo: Sue Fleckney / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aspelta%27s_pyramid,_Nuri,_Sudan,_North-east_Africa.jpg"
+      },
+      "sdn-landmark-3": {
+        "src": "assets/images/places/africa-gallery/sdn-03-old-dongola.jpg",
+        "alt": "View of Old Dongola in Sudan.",
+        "caption": "Old Dongola",
+        "credit": "Photo: Hans Birger Nilsen / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Dongola_(34665801522).jpg"
+      }
     }
   },
   "SEN": {
@@ -3800,6 +4788,32 @@
       "credit": "Deedoo696 - CC0 (Wikimedia Commons)",
       "license": "CC0",
       "source": "https://commons.wikimedia.org/wiki/File:Djoudj_Nov_2014_01.jpg"
+    },
+    "sites": {
+      "sen-landmark-1": {
+        "src": "assets/images/places/africa-gallery/sen-01-goree-island.jpg",
+        "alt": "View of Goree Island in Senegal.",
+        "caption": "Goree Island",
+        "credit": "Photo: Fawaz.tairou / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4tes_de_l%27%C3%AEle_de_Gor%C3%A9e_au_S%C3%A9n%C3%A9gal_05.jpg"
+      },
+      "sen-landmark-2": {
+        "src": "assets/images/places/africa-gallery/sen-02-african-renaissance-monument-dakar.jpg",
+        "alt": "View of African Renaissance Monument Dakar in Senegal.",
+        "caption": "African Renaissance Monument Dakar",
+        "credit": "Photo: Jeff Attaway / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:African_Renaissance_Monument_(5502494604).jpg"
+      },
+      "sen-landmark-3": {
+        "src": "assets/images/places/africa-gallery/sen-03-lake-retba.jpg",
+        "alt": "View of Lake Retba in Senegal.",
+        "caption": "Lake Retba",
+        "credit": "Photo: Issiaga0 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lac_Retba_S%C3%A9n%C3%A9gal_01.jpg"
+      }
     }
   },
   "SLE": {
@@ -3810,6 +4824,32 @@
       "credit": "David Lienemann - Public domain (Wikimedia Commons)",
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Jill_Biden_visits_Freetown,_Sierra_Leone_(2014-07)_03.jpg"
+    },
+    "sites": {
+      "sle-landmark-1": {
+        "src": "assets/images/places/africa-gallery/sle-01-bunce-island-historical-watercolor-1805.jpg",
+        "alt": "View of Bunce Island, historical watercolor (1805) in Sierra Leone.",
+        "caption": "Bunce Island, historical watercolor (1805)",
+        "credit": "Photo: From an original watercolor by Joseph Corry, 1805 / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bunce_Island_1805.jpg"
+      },
+      "sle-landmark-2": {
+        "src": "assets/images/places/africa-gallery/sle-02-tiwai-island.jpg",
+        "alt": "View of Tiwai Island in Sierra Leone.",
+        "caption": "Tiwai Island",
+        "credit": "Photo: Dorothy Voorhees / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tiwa_Island_-_flickr.jpg"
+      },
+      "sle-landmark-3": {
+        "src": "assets/images/places/africa-gallery/sle-03-chimpanzees-at-tacugama-sanctuary.jpg",
+        "alt": "View of Chimpanzees at Tacugama Sanctuary in Sierra Leone.",
+        "caption": "Chimpanzees at Tacugama Sanctuary",
+        "credit": "Photo: Jeremy Weate from Abuja, Nigeria / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chimpas_at_Tacugama_Sanctuary,_near_Freetown.jpg"
+      }
     }
   },
   "SOM": {
@@ -3820,6 +4860,32 @@
       "credit": "Abdullah Geelah - CC BY-SA 3.0 (Wikimedia Commons)",
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Laas_Geel.jpg"
+    },
+    "sites": {
+      "som-landmark-1": {
+        "src": "assets/images/places/africa-gallery/som-01-lido-beach-mogadishu.jpg",
+        "alt": "View of Lido Beach Mogadishu in Somalia.",
+        "caption": "Lido Beach Mogadishu",
+        "credit": "Photo: Dan Sloan / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lido_Beach_2023.jpg"
+      },
+      "som-landmark-2": {
+        "src": "assets/images/places/africa-gallery/som-02-fakr-ad-din-mosque-mogadishu-historic-view.jpg",
+        "alt": "View of Fakr ad-Din Mosque, Mogadishu (historic view) in Somalia.",
+        "caption": "Fakr ad-Din Mosque, Mogadishu (historic view)",
+        "credit": "Photo: Creator not identified / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Fakr_Ud_Din_Mosque.jpg"
+      },
+      "som-landmark-3": {
+        "src": "assets/images/places/africa-gallery/som-03-zeila-ruins.jpg",
+        "alt": "View of Zeila historic coastal town in Somalia.",
+        "caption": "Zeila historic coastal town",
+        "credit": "Photo: Mubarik Mario Vlogs / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Saylac_Somaliland.jpg"
+      }
     }
   },
   "SSD": {
@@ -3830,6 +4896,32 @@
       "credit": "Bluwoad - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fishing_Families.jpg"
+    },
+    "sites": {
+      "ssd-landmark-1": {
+        "src": "assets/images/places/africa-gallery/ssd-01-sunset-at-nimule-south-sudan.jpg",
+        "alt": "View of Sunset at Nimule, South Sudan in South Sudan.",
+        "caption": "Sunset at Nimule, South Sudan",
+        "credit": "Photo: Amoko Joseph / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:South_Sudan_sunset,_Nimule.jpg"
+      },
+      "ssd-landmark-2": {
+        "src": "assets/images/places/africa-gallery/ssd-02-juba-cathedral.jpg",
+        "alt": "View of Juba Cathedral in South Sudan.",
+        "caption": "Juba Cathedral",
+        "credit": "Photo: USAID Africa Bureau / Wikimedia Commons (Public domain)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:John_Kerry_at_southern_Sudan_referendum_mass.jpg"
+      },
+      "ssd-landmark-3": {
+        "src": "assets/images/places/africa-gallery/ssd-03-juba-cityscape.jpg",
+        "alt": "View of Juba cityscape in South Sudan.",
+        "caption": "Juba cityscape",
+        "credit": "Photo: Rigan123 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Juba_City.jpg"
+      }
     }
   },
   "STP": {
@@ -3840,6 +4932,32 @@
       "credit": "Ji-Elle - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Allophylus_africanus_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg"
+    },
+    "sites": {
+      "stp-landmark-1": {
+        "src": "assets/images/places/africa-gallery/stp-01-pico-cao-grande-sao-tome.jpg",
+        "alt": "View of Pico Cao Grande Sao Tome in Sao Tome and Principe.",
+        "caption": "Pico Cao Grande Sao Tome",
+        "credit": "Photo: Helena Van Eykeren from Gent, Belgium / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2012SaoTome-302_(8042910990).jpg"
+      },
+      "stp-landmark-2": {
+        "src": "assets/images/places/africa-gallery/stp-02-sao-sebastiao-fort-sao-tome.jpg",
+        "alt": "View of Sao Sebastiao Fort Sao Tome in Sao Tome and Principe.",
+        "caption": "Sao Sebastiao Fort Sao Tome",
+        "credit": "Photo: Ji-Elle / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_S%C3%A3o_Sebasti%C3%A3o_(S%C3%A3o_Tom%C3%A9)_(10).jpg"
+      },
+      "stp-landmark-3": {
+        "src": "assets/images/places/africa-gallery/stp-03-ilheu-das-rolas-sao-tome.jpg",
+        "alt": "View of Ilheu das Rolas Sao Tome in Sao Tome and Principe.",
+        "caption": "Ilheu das Rolas Sao Tome",
+        "credit": "Photo: Maria Cartas from Porto, Portugal / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ilheu_das_Rolas_(4056240841).jpg"
+      }
     }
   },
   "SWZ": {
@@ -3850,6 +4968,32 @@
       "credit": "Heather Dowd - CC BY-SA 2.0 (Wikimedia Commons)",
       "license": "CC BY-SA 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ngwenya_Mine.jpg"
+    },
+    "sites": {
+      "swz-landmark-1": {
+        "src": "assets/images/places/africa-gallery/swz-01-hippo-pool-hide-in-hlane-royal-national-park.jpg",
+        "alt": "View of Hippo Pool hide in Hlane Royal National Park in Eswatini.",
+        "caption": "Hippo Pool hide in Hlane Royal National Park",
+        "credit": "Photo: Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hlane-Basic-Hide-At-Hippo-Pool.JPG"
+      },
+      "swz-landmark-2": {
+        "src": "assets/images/places/africa-gallery/swz-02-mlilwane-wildlife-sanctuary.jpg",
+        "alt": "View of Mlilwane Wildlife Sanctuary in Eswatini.",
+        "caption": "Mlilwane Wildlife Sanctuary",
+        "credit": "Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Causus_rhombeatus_in_Mlilwane_Wildlife_Sanctuary_02.jpg"
+      },
+      "swz-landmark-3": {
+        "src": "assets/images/places/africa-gallery/swz-03-mantenga-cultural-village.jpg",
+        "alt": "View of Mantenga Cultural Village in Eswatini.",
+        "caption": "Mantenga Cultural Village",
+        "credit": "Photo: thomas / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mantenga_Cultural_Village_(6899343892)_(4).jpg"
+      }
     }
   },
   "SYC": {
@@ -3860,6 +5004,32 @@
       "credit": "Ron Van Oers - CC BY-SA 3.0 igo (Wikimedia Commons)",
       "license": "CC BY-SA 3.0 igo",
       "source": "https://commons.wikimedia.org/wiki/File:Aldabra_Atoll-108987.jpg"
+    },
+    "sites": {
+      "syc-landmark-1": {
+        "src": "assets/images/places/africa-gallery/syc-01-vallee-de-mai.jpg",
+        "alt": "View of Vallee de Mai in Seychelles.",
+        "caption": "Vallee de Mai",
+        "credit": "Photo: Radosław Botev / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vallee_de_Mai_Praslin_Seychelles.jpg"
+      },
+      "syc-landmark-2": {
+        "src": "assets/images/places/africa-gallery/syc-02-anse-source-dargent.jpg",
+        "alt": "View of Anse Source dArgent in Seychelles.",
+        "caption": "Anse Source dArgent",
+        "credit": "Photo: Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Anse_Source_dArgent_on_La_Digue_2015.JPG"
+      },
+      "syc-landmark-3": {
+        "src": "assets/images/places/africa-gallery/syc-03-morne-seychellois-national-park.jpg",
+        "alt": "View of Morne Seychellois National Park in Seychelles.",
+        "caption": "Morne Seychellois National Park",
+        "credit": "Photo: David Stanley / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Copolia_Trail_Mahe_Seychelles.jpg"
+      }
     }
   },
   "TCD": {
@@ -3870,6 +5040,32 @@
       "credit": "NASA - Public domain (Wikimedia Commons)",
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:ISS-64_Sahara_Desert,_Ounianga,_Chad.jpg"
+    },
+    "sites": {
+      "tcd-landmark-1": {
+        "src": "assets/images/places/africa-gallery/tcd-01-ennedi-plateau.jpg",
+        "alt": "View of Ennedi Plateau in Chad.",
+        "caption": "Ennedi Plateau",
+        "credit": "Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Acacia_Trees_in_the_Ennedi_Mountains_-_northeastern_Chad_2015.jpg"
+      },
+      "tcd-landmark-2": {
+        "src": "assets/images/places/africa-gallery/tcd-02-tiang-antelope-in-zakouma-national-park.jpg",
+        "alt": "View of Tiang antelope in Zakouma National Park in Chad.",
+        "caption": "Tiang antelope in Zakouma National Park",
+        "credit": "Photo: John Weir / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tiang_(Damaliscus_lunatus_tiang).jpg"
+      },
+      "tcd-landmark-3": {
+        "src": "assets/images/places/africa-gallery/tcd-03-elephant-rock-ennedi.jpg",
+        "alt": "View of Elephant Rock Ennedi in Chad.",
+        "caption": "Elephant Rock Ennedi",
+        "credit": "Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephant_Rock_(24112218442).jpg"
+      }
     }
   },
   "TGO": {
@@ -3880,6 +5076,32 @@
       "credit": "Kalyss - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Alyssa_K._Barry_Koutammakou,Togo.jpg"
+    },
+    "sites": {
+      "tgo-landmark-1": {
+        "src": "assets/images/places/africa-gallery/tgo-01-togoville-voodoo-altar.jpg",
+        "alt": "View of Togoville voodoo altar in Togo.",
+        "caption": "Togoville voodoo altar",
+        "credit": "Photo: Ypirétis / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Autel-vaudou-Togoville-2017.jpg"
+      },
+      "tgo-landmark-2": {
+        "src": "assets/images/places/africa-gallery/tgo-02-kpime-waterfalls.jpg",
+        "alt": "View of Kpime waterfalls in Togo.",
+        "caption": "Kpime waterfalls",
+        "credit": "Photo: Visitezkpalimetg / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CASCADE_DE_KPIME.jpg"
+      },
+      "tgo-landmark-3": {
+        "src": "assets/images/places/africa-gallery/tgo-03-independence-monument-lome.jpg",
+        "alt": "View of Independence Monument, Lome in Togo.",
+        "caption": "Independence Monument, Lome",
+        "credit": "Photo: guy @ Mapillary.com / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Independence_Monument_and_palace_in_Lom%C3%A9_-_Mapillary_(H7eM25eBr5ilEZ4GxhZrrw).jpg"
+      }
     }
   },
   "TUN": {
@@ -3890,6 +5112,32 @@
       "credit": "Kritzolina - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_inscriptions_in_Dougga_04.jpg"
+    },
+    "sites": {
+      "tun-landmark-1": {
+        "src": "assets/images/places/africa-gallery/tun-01-el-jem-amphitheatre.jpg",
+        "alt": "View of El Jem Amphitheatre in Tunisia.",
+        "caption": "El Jem Amphitheatre",
+        "credit": "Photo: Agnieszka Wolska / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amphitheater_at_El_Djem.jpg"
+      },
+      "tun-landmark-2": {
+        "src": "assets/images/places/africa-gallery/tun-02-carthage-ruins.jpg",
+        "alt": "View of Carthage ruins in Tunisia.",
+        "caption": "Carthage ruins",
+        "credit": "Photo: Silar / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:01996_01434_Ruins_of_Antonine_Baths_at_Carthage.jpg"
+      },
+      "tun-landmark-3": {
+        "src": "assets/images/places/africa-gallery/tun-03-great-mosque-of-kairouan.jpg",
+        "alt": "View of Great Mosque of Kairouan in Tunisia.",
+        "caption": "Great Mosque of Kairouan",
+        "credit": "Photo: Monaam Ben Fredj / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arcades_of_the_Great_Mosque_Okba_of_Kairouan.jpg"
+      }
     }
   },
   "TZA": {
@@ -3900,6 +5148,32 @@
       "credit": "Giles Laurent - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    "sites": {
+      "tza-landmark-1": {
+        "src": "assets/images/places/africa-gallery/tza-01-mount-kilimanjaro.jpg",
+        "alt": "View of Mount Kilimanjaro in Tanzania.",
+        "caption": "Mount Kilimanjaro",
+        "credit": "Photo: Altezzatravel / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Climbers_Barranco_Wall_Kilimanjaro_Tanzania.jpg"
+      },
+      "tza-landmark-2": {
+        "src": "assets/images/places/africa-gallery/tza-02-ngorongoro-crater-panorama.jpg",
+        "alt": "View of Ngorongoro Crater panorama in Tanzania.",
+        "caption": "Ngorongoro Crater panorama",
+        "credit": "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A1ter_volc%C3%A1nico,_zona_de_conservaci%C3%B3n_de_Ngorongoro,_Tanzania,_2024-05-27,_DD_13-18_PAN.jpg"
+      },
+      "tza-landmark-3": {
+        "src": "assets/images/places/africa-gallery/tza-03-old-fort-of-zanzibar-stone-town.jpg",
+        "alt": "View of Old Fort of Zanzibar, Stone Town in Tanzania.",
+        "caption": "Old Fort of Zanzibar, Stone Town",
+        "credit": "Photo: Erasmus Kamugisha / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Fort_of_Zanzibar_in_Stone_town_area.jpg"
+      }
     }
   },
   "UGA": {
@@ -3910,6 +5184,32 @@
       "credit": "Giles Laurent - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:064_Mountain_gorilla_climbing_a_tree_at_Bwindi_Impenetrable_Forest_National_Park_(crop)_Photo_by_Giles_Laurent.jpg"
+    },
+    "sites": {
+      "uga-landmark-1": {
+        "src": "assets/images/places/africa-gallery/uga-01-murchison-falls.jpg",
+        "alt": "View of Murchison Falls in Uganda.",
+        "caption": "Murchison Falls",
+        "credit": "Photo: NANTUMBWEJ / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Murchison_Falls,_Uganda_01.jpg"
+      },
+      "uga-landmark-2": {
+        "src": "assets/images/places/africa-gallery/uga-02-kasubi-tombs.jpg",
+        "alt": "View of Kasubi Tombs in Uganda.",
+        "caption": "Kasubi Tombs",
+        "credit": "Photo: not not phil from SF, CA, US / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kampala_Kasubi_Tombs.jpg"
+      },
+      "uga-landmark-3": {
+        "src": "assets/images/places/africa-gallery/uga-03-rwenzori-mountains.jpg",
+        "alt": "View of Rwenzori Mountains in Uganda.",
+        "caption": "Rwenzori Mountains",
+        "credit": "Photo: Nick06 / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1172_ruwenzori.jpg"
+      }
     }
   },
   "ZAF": {
@@ -3920,6 +5220,32 @@
       "credit": "Moheen Reeyad - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:B-Section,_Maximum_Security_Prison,_Robben_Island_(01).jpg"
+    },
+    "sites": {
+      "zaf-landmark-1": {
+        "src": "assets/images/places/africa-gallery/zaf-01-table-mountain-cape-town.jpg",
+        "alt": "View of Table Mountain, Cape Town in South Africa.",
+        "caption": "Table Mountain, Cape Town",
+        "credit": "Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Table_Mountain_--_2024_--_2821.jpg"
+      },
+      "zaf-landmark-2": {
+        "src": "assets/images/places/africa-gallery/zaf-02-kruger-national-park.jpg",
+        "alt": "View of Kruger National Park in South Africa.",
+        "caption": "Kruger National Park",
+        "credit": "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carraca_lila_(Coracias_caudata),_parque_nacional_Kruger,_Sud%C3%A1frica,_2018-07-26,_DD_17.jpg"
+      },
+      "zaf-landmark-3": {
+        "src": "assets/images/places/africa-gallery/zaf-03-cape-point.jpg",
+        "alt": "View of Cape Point in South Africa.",
+        "caption": "Cape Point",
+        "credit": "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_Point,_Sud%C3%A1frica,_2018-07-23,_DD_105.jpg"
+      }
     }
   },
   "ZMB": {
@@ -3930,6 +5256,32 @@
       "credit": "Diego Delso - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_05.jpg"
+    },
+    "sites": {
+      "zmb-landmark-1": {
+        "src": "assets/images/places/africa-gallery/zmb-01-south-luangwa-national-park.jpg",
+        "alt": "View of South Luangwa National Park in Zambia.",
+        "caption": "South Luangwa National Park",
+        "credit": "Photo: Timothy A / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lion_Cub_Scratching_Tree_Luangwa_Zambia_Jul23_A7C_06354.jpg"
+      },
+      "zmb-landmark-2": {
+        "src": "assets/images/places/africa-gallery/zmb-02-lower-zambezi-national-park.jpg",
+        "alt": "View of Lower Zambezi National Park in Zambia.",
+        "caption": "Lower Zambezi National Park",
+        "credit": "Photo: Paul Kane / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chiawa_Camp_Lower_Zambezi.jpg"
+      },
+      "zmb-landmark-3": {
+        "src": "assets/images/places/africa-gallery/zmb-03-shiwa-ngandu.jpg",
+        "alt": "View of Shiwa Ngandu in Zambia.",
+        "caption": "Shiwa Ngandu",
+        "credit": "Photo: Marcus Rozbitsky / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HouseatShiwaNgandu.jpg"
+      }
     }
   },
   "ZWE": {
@@ -3940,6 +5292,32 @@
       "credit": "Robert Stewart Burrett - CC BY-SA 4.0 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Decorative_details_of_outer_wall_of_Nalatele_Ruins.jpg"
+    },
+    "sites": {
+      "zwe-landmark-1": {
+        "src": "assets/images/places/africa-gallery/zwe-01-great-zimbabwe-ruins.jpg",
+        "alt": "View of Great Zimbabwe ruins in Zimbabwe.",
+        "caption": "Great Zimbabwe ruins",
+        "credit": "Photo: Aart Rietveld / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Rietveld_Collection_-_East_Africa_1975_-_05_-_033_-_A_wall_of_the_ruins_of_Great_Zimbabwe_-_Masvingo,_Zimbabwe.jpg"
+      },
+      "zwe-landmark-2": {
+        "src": "assets/images/places/africa-gallery/zwe-02-mother-and-child-balancing-rocks-matobo.jpg",
+        "alt": "View of Mother and Child balancing rocks, Matobo in Zimbabwe.",
+        "caption": "Mother and Child balancing rocks, Matobo",
+        "credit": "Photo: Susan Adams / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Balancing_Rocks_in_Matopos_National_Park.jpg"
+      },
+      "zwe-landmark-3": {
+        "src": "assets/images/places/africa-gallery/zwe-03-zambezi-river-landscape-in-mana-pools.jpg",
+        "alt": "View of Zambezi River landscape in Mana Pools in Zimbabwe.",
+        "caption": "Zambezi River landscape in Mana Pools",
+        "credit": "Photo: Craig Chipperfield / Wikimedia Commons (CC0)",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Mana_Pools_National_Park_Zambezi_river_landscape.jpg"
+      }
     }
   }
 }
